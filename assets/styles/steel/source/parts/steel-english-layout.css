@@ -30,3 +30,6 @@ html[lang=en] .response-summary h3{margin-top:26px}
 html[lang=en] .response-summary .response-note{margin-top:14px}
 html[lang=en] .learning-loop-node-title{font-size:28px;letter-spacing:0}
 html[lang=en] .learning-loop-core{font-size:28px;letter-spacing:0;top:566px}
+
+/* Page 21: English labels are longer, so the connector dots start right of them and the centre label is smaller so "Judgment" stays inside the red disc. */
+.steel-judgment .judgment-core-label{top:554px;font-size:37px;letter-spacing:-.005em}

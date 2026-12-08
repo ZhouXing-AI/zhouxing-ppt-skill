@@ -56,7 +56,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 Cool grey paper, ink black and one vermilion accent; bold headlines beside machined silver sculptures; flat, precise charts. For project reviews, proposals and design retrospectives.
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
-<img src="assets/styles/steel/previews/slide-18.webp" alt="Steel page 18" width="32%" /> <img src="assets/styles/steel/previews/slide-21.webp" alt="Steel page 21" width="32%" /> <img src="assets/styles/steel/previews/slide-30.webp" alt="Steel page 30" width="32%" />
+<img src="assets/styles/steel/previews/slide-18.webp" alt="Steel page 18" width="32%" /> <img src="assets/styles/steel/previews/slide-21.webp" alt="Steel page 21" width="32%" /> <img src="assets/styles/steel/previews/slide-24.webp" alt="Steel page 24" width="32%" />
 
 ### [2. Warm](references/warm.md)
 
