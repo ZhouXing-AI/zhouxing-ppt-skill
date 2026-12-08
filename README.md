@@ -10,7 +10,7 @@
 
 ## 功能
 
-- **五套主题**：Steel 精钢、Warm 暖意、Overprint 叠印、Pinboard 共创、Assembly 构合
+- **五套主题**：Steel 精钢、Warm 暖意、Overprint 叠印、Assembly 构合、Pinboard 共创
 - **每套 30 页样稿**：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
 - **每套 30 幅原创 SVG 配图**，播放时可一键替换
 - **中英文两份模板**，字号、字距分别调过；字体全部内嵌，断网也能打开
@@ -72,19 +72,19 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
-### [4、Pinboard · 共创](references/pinboard.md)
-
-暖纸与苔绿：印刷纹理、便签和纸胶带拼贴，图表种类最多。适合工作坊、共创讨论、项目复盘、研究发现。
-
-<img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
-<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-16.webp" alt="Pinboard page 16" width="32%" /> <img src="assets/styles/pinboard/previews/slide-30.webp" alt="Pinboard page 30" width="32%" />
-
-### [5、Assembly · 构合](references/assembly.md)
+### [4、Assembly · 构合](references/assembly.md)
 
 暖纸与朱红：技术结构插画、衬线标题、多维图表。适合方法论、系统设计、流程改进、研究分析。
 
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
 <img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
+
+### [5、Pinboard · 共创](references/pinboard.md)
+
+暖纸与苔绿：印刷纹理、便签和纸胶带拼贴，图表种类最多。适合工作坊、共创讨论、项目复盘、研究发现。
+
+<img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
+<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-16.webp" alt="Pinboard page 16" width="32%" /> <img src="assets/styles/pinboard/previews/slide-30.webp" alt="Pinboard page 30" width="32%" />
 
 截图是英文样稿；每套也有同样 30 页的中文样稿。
 

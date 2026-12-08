@@ -10,7 +10,7 @@
 
 ## Features
 
-- **Five themes**: Steel, Warm, Overprint, Pinboard and Assembly
+- **Five themes**: Steel, Warm, Overprint, Assembly and Pinboard
 - **30 sample pages per theme**: covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
 - **30 original SVG illustrations per theme**, swappable while presenting
 - **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
@@ -72,19 +72,19 @@ Two-colour overprinting on cream paper: condensed poster headlines, paper grain,
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
-### [4. Pinboard](references/pinboard.md)
-
-Warm paper and moss green: print textures, sticky notes and tape collage, and the widest range of charts. For workshops, co-creation sessions, retrospectives and research findings.
-
-<img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
-<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-16.webp" alt="Pinboard page 16" width="32%" /> <img src="assets/styles/pinboard/previews/slide-30.webp" alt="Pinboard page 30" width="32%" />
-
-### [5. Assembly](references/assembly.md)
+### [4. Assembly](references/assembly.md)
 
 Warm paper and vermilion: technical structure drawings, serif headlines and multi-dimensional charts. For methods, system design, process improvement and research analysis.
 
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
 <img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
+
+### [5. Pinboard](references/pinboard.md)
+
+Warm paper and moss green: print textures, sticky notes and tape collage, and the widest range of charts. For workshops, co-creation sessions, retrospectives and research findings.
+
+<img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
+<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-16.webp" alt="Pinboard page 16" width="32%" /> <img src="assets/styles/pinboard/previews/slide-30.webp" alt="Pinboard page 30" width="32%" />
 
 Screenshots show the English samples; every theme also ships the same 30 pages in Chinese.
 

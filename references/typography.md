@@ -15,8 +15,8 @@
 | Steel | Instrument Sans（`SteelSans`，400–700，标题 500）；DM Mono（`SteelMono`，页脚短语、序号、刻度） | Noto Sans SC（`SteelCJK`，标题 500、正文 400），中英文版都内嵌 |
 | Warm | Caveat 手写体（`WarmHand`，标题与手写注记）；Instrument Sans（`WarmSans`，正文）；Special Elite 打字机体（`WarmType`，少量标签）；DM Mono（`WarmMono`） | 霞鹜文楷 GB（`WarmCJK`，标题与正文），只在中文版内嵌 |
 | Overprint | Barlow Condensed ExtraBold（`BarlowPoster`，海报式大标题和数字）；Fraunces（`PressSerif`，衬线数字与刊名） | 未来荧黑 Glow Sans SC Condensed Heavy（`PosterHan`，标题）；Glow Sans SC Normal Regular（`BodyHan`，正文），中英文版都内嵌 |
-| Pinboard | Glow Sans SC Compressed ExtraBold（`PinboardDisplay`，标题）；Noto Sans SC（`PinboardSans`，正文、标签）；DM Mono（`PinboardMono`） | 同左（`PinboardDisplay` 标题、`PinboardSans` 正文），中英文版都内嵌 |
 | Assembly | Noto Serif SC（`AssemblySerif`，衬线标题和大数字）；Noto Sans SC（`AssemblySans`，正文、图表标签） | 同左，中英文版都内嵌 |
+| Pinboard | Glow Sans SC Compressed ExtraBold（`PinboardDisplay`，标题）；Noto Sans SC（`PinboardSans`，正文、标签）；DM Mono（`PinboardMono`） | 同左（`PinboardDisplay` 标题、`PinboardSans` 正文），中英文版都内嵌 |
 
 ## 规则
 

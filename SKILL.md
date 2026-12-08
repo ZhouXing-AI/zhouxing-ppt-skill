@@ -1,6 +1,6 @@
 ---
 name: zhouxing-ppt-skill
-description: 用五套已定稿的主题——Steel 精钢、Warm 暖意、Overprint 叠印、Pinboard 共创、Assembly 构合——制作或修改中英文离线 HTML 演示：按每页内容挑选版式、改写文案与图表，成品可在浏览器里编辑文字、替换配图、下载 HTML 和 PDF。用户点名 zhouxing-ppt-skill、点名上述任一主题，或要求用这些主题做 PPT／演示时使用。
+description: 用五套已定稿的主题——Steel 精钢、Warm 暖意、Overprint 叠印、Assembly 构合、Pinboard 共创——制作或修改中英文离线 HTML 演示：按每页内容挑选版式、改写文案与图表，成品可在浏览器里编辑文字、替换配图、下载 HTML 和 PDF。用户点名 zhouxing-ppt-skill、点名上述任一主题，或要求用这些主题做 PPT／演示时使用。
 metadata:
   version: 1.0.0
 ---
@@ -14,8 +14,8 @@ metadata:
 | 第一套、Steel、精钢、金属主题 | **Steel · 精钢**（`steel`） | [references/steel.md](references/steel.md) |
 | 第二套、Warm、暖意、水彩主题 | **Warm · 暖意**（`warm`） | [references/warm.md](references/warm.md) |
 | 第三套、Overprint、叠印、小刊主题 | **Overprint · 叠印**（`overprint`） | [references/overprint.md](references/overprint.md) |
-| 第四套、Pinboard、共创、纸张拼贴主题 | **Pinboard · 共创**（`pinboard`） | [references/pinboard.md](references/pinboard.md) |
-| 第五套、Assembly、构合、技术结构主题 | **Assembly · 构合**（`assembly`） | [references/assembly.md](references/assembly.md) |
+| 第四套、Assembly、构合、技术结构主题 | **Assembly · 构合**（`assembly`） | [references/assembly.md](references/assembly.md) |
+| 第五套、Pinboard、共创、纸张拼贴主题 | **Pinboard · 共创**（`pinboard`） | [references/pinboard.md](references/pinboard.md) |
 
 没点名时，按内容气质推荐一到两套并说明理由（各套气质见 styles.json 的 `summary_zh` 和预览图），再开始做。主题名只用来挑选主题，**不印在幻灯片上**。
 
