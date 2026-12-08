@@ -257,8 +257,8 @@ body.gallery-embed :is(.controls,.overview,.toast,#tools-toggle){display:none!im
 .s05 .s05-center strong span{font-size:59px;letter-spacing:-1px;margin-left:4px}
 .s05 .s05-center p{margin:20px 0 0;font:400 26px/1.4 AssemblySans,sans-serif;color:#81736B;letter-spacing:2px}
 .s05 .s05-note{position:absolute;width:400px}
-.s05 .s05-note.feedback{left:174px;top:324px}
-.s05 .s05-note.research{left:174px;top:704px}
+.s05 .s05-note.feedback{left:48px;top:324px;text-align:right}
+.s05 .s05-note.research{left:48px;top:704px;text-align:right}.s05 .s05-note.feedback h2,.s05 .s05-note.research h2{justify-content:flex-end}
 .s05 .s05-note.production{left:1472px;top:474px;width:342px}
 .s05 .s05-note h2{font:400 36px/1.4 AssemblySerif,serif;margin:0 0 4px;display:flex;align-items:center;gap:14px}
 .s05 .s05-key{display:inline-block;width:20px;height:20px;border:1px solid #8A7D74;background:#DDD2C2}
