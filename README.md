@@ -56,7 +56,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰。适合项目汇报、方案评审、产品与设计复盘。
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
-<img src="assets/styles/steel/previews/slide-15.webp" alt="Steel page 15" width="32%" /> <img src="assets/styles/steel/previews/slide-24.webp" alt="Steel page 24" width="32%" /> <img src="assets/styles/steel/previews/slide-30.webp" alt="Steel page 30" width="32%" />
+<img src="assets/styles/steel/previews/slide-18.webp" alt="Steel page 18" width="32%" /> <img src="assets/styles/steel/previews/slide-21.webp" alt="Steel page 21" width="32%" /> <img src="assets/styles/steel/previews/slide-30.webp" alt="Steel page 30" width="32%" />
 
 ### [2、Warm · 暖意](references/warm.md)
 
