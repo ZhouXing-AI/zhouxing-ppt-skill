@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="@@zx:lang@@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@zx:title@@</title><style>@@zx:include:source/parts/theme.css@@</style><style id="unified-text-editing-style">/* Artwork replacement is a separate toolbar action; text mode exposes text only. */
+.editing [data-artwork-slot],.editing [data-artwork-slot] *{outline:none!important;cursor:default!important}
+/* Editing affordances belong to the live canvas, never the exported PDF. */
+#pdf-export-host [data-edit],#pdf-export-host [data-artwork-slot]{outline:none!important}
+</style><script id="font-licenses" type="application/json">@@zx:json:font-licenses@@</script><script id="deck-meta" type="application/json">@@zx:json:deck-meta@@</script><script id="deck-ui" type="application/json">@@zx:json:deck-ui@@</script><script id="artwork-library" type="application/json">@@zx:json:artwork-library@@</script><style id="steel-english-layout">@@zx:include:source/parts/steel-english-layout.css@@</style><style id="no-slide-dots">/* The row of page dots at the bottom of every slide is switched off. The player still builds it, so deleting this block brings it back. */.slide-dots{display:none!important}</style>
+</head><body><main id="stage" aria-label="@@zx:deck-title@@">@@zx:slides@@<nav class="slide-dots" aria-label="幻灯片导航"></nav></main><button id="tools-toggle" aria-expanded="false" aria-controls="tools-menu">T</button><nav class="controls" id="tools-menu" aria-label="Presentation tools" aria-hidden="true"><button id="prev" aria-label="Previous slide">←</button><button id="count" class="count" aria-label="Current slide, open slide overview">01 / 10</button><button id="next" aria-label="Next slide">→</button><span class="divider" aria-hidden="true"></span><button id="edit">Edit</button><button id="replace-artwork" type="button" aria-haspopup="dialog"><svg class="artwork-trigger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m4 16 5-5 4 4 3-3 5 5"/><circle cx="16" cy="8" r="1.5"/></svg><span>Replace artwork</span></button><span class="divider" aria-hidden="true"></span><button id="motion">Motion on</button><button id="save">Download HTML</button><button id="download-pdf">Download PDF</button><span class="divider" aria-hidden="true"></span><button id="full"><svg class="fullscreen-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg><span class="full-label">Full screen</span></button></nav><aside class="overview" aria-hidden="true"><header><span>Contents</span><button id="close-overview">Close ×</button></header><div class="overview-grid"></div></aside><div class="toast" role="status"></div><div id="artwork-editor-root"></div>
+<script>@@zx:include:source/parts/html-to-image.js@@</script>
+<script>@@zx:include:source/parts/pdf-lib.js@@</script>
+<script>@@zx:include:source/parts/pdf-export.js@@</script>
+<script>@@zx:include:source/parts/cursor.js@@</script>
+<script>/* A finite reveal. Geometry, baseline and final proportions stay unchanged. */
+window.animateDeckCharts=(slide)=>[...[...slide.querySelectorAll('.steel-bar')].map((bar,i)=>bar.animate(
+ [{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)'}],
+ {duration:700,delay:220+i*80,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'}
+)),...[...slide.querySelectorAll('[data-steel-reveal="horizontal"]')].map((element,i)=>element.animate(
+ [{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)'}],
+ {duration:650,delay:230+i*85,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'}
+))];
+</script>
+<script>@@zx:include:source/parts/player.js@@</script>
+<script>@@zx:include:source/parts/artwork.js@@</script></body></html>

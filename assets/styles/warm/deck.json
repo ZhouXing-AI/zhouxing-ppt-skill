@@ -1,0 +1,33 @@
+{
+  "title": "Let kindness unfold.",
+  "subtitle": "",
+  "download_name": "Let kindness unfold.html",
+  "style": "warm",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "WarmSans",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/WarmSans.ttf"
+    },
+    {
+      "family": "WarmMono",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/WarmMono.ttf"
+    },
+    {
+      "family": "WarmHand",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/WarmHand.ttf"
+    },
+    {
+      "family": "WarmType",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/WarmType.ttf"
+    }
+  ]
+}

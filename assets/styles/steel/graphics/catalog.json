@@ -1,0 +1,280 @@
+{
+  "theme": {
+    "en": "Steel",
+    "zh": "精钢"
+  },
+  "style": "steel",
+  "title": "Steel · 精钢",
+  "assets": [
+    {
+      "id": "steel-beam",
+      "name_zh": "支撑之梁",
+      "name_en": "Backbone Beam",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "backbone-beam.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/backbone-beam.svg@@"
+    },
+    {
+      "id": "steel-process",
+      "name_zh": "塑形模块",
+      "name_en": "Forming Module",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "secondary-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/secondary-steel.svg@@"
+    },
+    {
+      "id": "steel-open-frame",
+      "name_zh": "开放之框",
+      "name_en": "Open Frame",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "statement-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/statement-steel.svg@@"
+    },
+    {
+      "id": "steel-focus",
+      "name_zh": "聚焦之楔",
+      "name_en": "Focus Wedge",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "card-focus.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/card-focus.svg@@"
+    },
+    {
+      "id": "steel-connect",
+      "name_zh": "连接模块",
+      "name_en": "Connected Modules",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "card-connect.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/card-connect.svg@@"
+    },
+    {
+      "id": "steel-refine",
+      "name_zh": "精进阶梯",
+      "name_en": "Refinement Steps",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "card-refine.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/card-refine.svg@@"
+    },
+    {
+      "id": "steel-collaboration",
+      "name_zh": "协作连接梁",
+      "name_en": "Collaboration Beam",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "collaboration-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/collaboration-steel.svg@@"
+    },
+    {
+      "id": "steel-method",
+      "name_zh": "方法装配",
+      "name_en": "Reusable Assembly",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "method-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/method-steel.svg@@"
+    },
+    {
+      "id": "steel-momentum",
+      "name_zh": "行动之翼",
+      "name_en": "Momentum Wing",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "momentum-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/momentum-steel.svg@@"
+    },
+    {
+      "id": "steel-handover",
+      "name_zh": "交接链环",
+      "name_en": "Handover Links",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "handover-steel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/handover-steel.svg@@"
+    },
+    {
+      "id": "steel-closing",
+      "name_zh": "前行折角",
+      "name_en": "Forward Chevrons",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "closing-forward.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/closing-forward.svg@@"
+    },
+    {
+      "id": "steel-gear",
+      "name_zh": "运转齿轮",
+      "name_en": "Drive Gear",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "drive-gear.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/drive-gear.svg@@"
+    },
+    {
+      "id": "steel-keystone",
+      "name_zh": "关键拱石",
+      "name_en": "Keystone Arch",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "keystone-arch.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/keystone-arch.svg@@"
+    },
+    {
+      "id": "steel-hourglass",
+      "name_zh": "节奏沙漏",
+      "name_en": "Pacing Hourglass",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "pacing-hourglass.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/pacing-hourglass.svg@@"
+    },
+    {
+      "id": "steel-key",
+      "name_zh": "解锁之钥",
+      "name_en": "Unlocking Key",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "unlock-key.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/unlock-key.svg@@"
+    },
+    {
+      "id": "steel-shield",
+      "name_zh": "守护之盾",
+      "name_en": "Guard Shield",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "guard-shield.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/guard-shield.svg@@"
+    },
+    {
+      "id": "steel-pyramid",
+      "name_zh": "层级金字塔",
+      "name_en": "Tier Pyramid",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "tier-pyramid.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/tier-pyramid.svg@@"
+    },
+    {
+      "id": "steel-bolt",
+      "name_zh": "破局闪电",
+      "name_en": "Breakthrough Bolt",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "breakthrough-bolt.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/breakthrough-bolt.svg@@"
+    },
+    {
+      "id": "steel-flag",
+      "name_zh": "里程之旗",
+      "name_en": "Milestone Flag",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "milestone-flag.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/milestone-flag.svg@@"
+    },
+    {
+      "id": "steel-star",
+      "name_zh": "亮点之星",
+      "name_en": "Standout Star",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "standout-star.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/standout-star.svg@@"
+    },
+    {
+      "id": "steel-compass",
+      "name_zh": "方向罗盘",
+      "name_en": "Direction Compass",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "direction-compass.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/direction-compass.svg@@"
+    },
+    {
+      "id": "steel-loop",
+      "name_zh": "迭代之环",
+      "name_en": "Iteration Loop",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "iteration-loop.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/iteration-loop.svg@@"
+    },
+    {
+      "id": "steel-bulb",
+      "name_zh": "灵感之灯",
+      "name_en": "Idea Bulb",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "idea-bulb.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/idea-bulb.svg@@"
+    },
+    {
+      "id": "steel-magnet",
+      "name_zh": "聚力磁铁",
+      "name_en": "Pulling Magnet",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "pulling-magnet.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/pulling-magnet.svg@@"
+    },
+    {
+      "id": "steel-gem",
+      "name_zh": "价值之钻",
+      "name_en": "Value Gem",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "value-gem.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/value-gem.svg@@"
+    },
+    {
+      "id": "steel-sprout",
+      "name_zh": "成长之芽",
+      "name_en": "Growth Sprout",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "growth-sprout.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/growth-sprout.svg@@"
+    },
+    {
+      "id": "steel-trophy",
+      "name_zh": "成果奖杯",
+      "name_en": "Result Trophy",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "result-trophy.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/result-trophy.svg@@"
+    },
+    {
+      "id": "steel-anvil",
+      "name_zh": "锤炼铁砧",
+      "name_en": "Tempering Anvil",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "tempering-anvil.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/tempering-anvil.svg@@"
+    },
+    {
+      "id": "steel-rocket",
+      "name_zh": "启动火箭",
+      "name_en": "Launch Rocket",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "launch-rocket.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/launch-rocket.svg@@"
+    },
+    {
+      "id": "steel-puzzle",
+      "name_zh": "契合拼块",
+      "name_en": "Fitting Piece",
+      "group": "sculpture",
+      "category": "sculpture",
+      "file": "fitting-piece.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/fitting-piece.svg@@"
+    }
+  ]
+}

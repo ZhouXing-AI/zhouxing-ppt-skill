@@ -1,0 +1,58 @@
+# 维护：扩充版式、新增主题、发布
+
+这份给维护本 Skill 的人看。普通的演示制作不需要读，也不要回写模板。
+
+## 主题文件夹的结构
+
+```
+assets/styles/<id>/
+  deck.json                 英文样稿的元数据（title、subtitle、download_name、style、lang、fonts）
+  source/shell.html         页面外壳（带 @@zx:…@@ 记号）
+  source/slides.html        英文样稿的全部页面
+  source/parts/*.css|*.js   样式、播放器、配图面板、鼠标、动效、PDF 导出、两个第三方库
+  source/ui.json            界面文字
+  source/media/             页面内嵌的少量图片
+  fonts/                    字体文件 + 中文字体的覆盖记录 *-coverage.json
+  graphics/                 catalog.json + 配图 SVG
+  licenses/                 字体与第三方库的许可（打包进成品）
+  locales/zh-CN/            中文模板：和上面同样的相对路径，只放与英文不同的文件；
+                            deck.json 只写与英文不同的键
+  previews/                 英文样稿截图 slide-NN.webp 和配图一览 artwork.webp
+```
+
+`create_deck.py` 先复制主题根目录，再把 `locales/<语言>/` 叠上去，`deck.json` 合并；`build_deck.py` 按记号拼成单个 HTML。
+
+## 给一套主题加版式（30 → 50 → 80 → 100 页）
+
+1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Steel 是新的 `steel-<名称>` 和 `data-layout-id`，Warm 是新的 `warm-<名称>-page` 和 `wNN-` 前缀，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
+2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
+3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`（Overprint 除外），要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
+4. **动效**：Pinboard、Assembly 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
+5. **配图位**：新版式需要配图时照样稿写配图位；配图库本身不用动。
+6. **检查和截图**：
+   ```sh
+   python3 scripts/check_skill.py                       # 结构、登记、两种语言都能打包
+   python3 scripts/capture_previews.py --style <id>     # 重拍英文预览（需要 Chrome；有 Pillow 时存 WebP）
+   ```
+   逐页看新截图，再看中文版（`create_deck.py --lang zh-CN` 建一份、`capture_previews.py --deck` 截图）。
+7. **登记**：`styles.json` 里改 `pages`；`references/<id>.md` 的版式表加上新页（页码、名称、底色、适合什么）；README 里要换展示页时一起换。
+
+字号、留白、配色、图表忠实性的要求和现有页面一样（见 SKILL.md）。新增版式要和已有版式拉开差别：同一种信息结构已经有了，就别再加一个只换了颜色的版本。
+
+## 新增一套主题
+
+1. 先在 Skill 之外把这套主题做完整、给用户确认（中英文各一份完整样稿、配图库、鼠标、动效）。
+2. 按上面的结构放进 `assets/styles/<新ID>/`：外壳里用 `@@zx:slides@@`、`@@zx:include:source/parts/…@@`、`@@zx:b64:fonts/…@@`、`@@zx:json:deck-meta@@`、`@@zx:json:deck-ui@@`、`@@zx:json:artwork-library@@`、`@@zx:json:font-licenses@@`、`@@zx:lang@@`、`@@zx:title@@` 这些记号（完整列表见 `scripts/build_deck.py` 开头的说明），字体、配图、图片都放成文件，不要把 base64 直接写进源文件。
+3. 中文字体要有覆盖记录 `fonts/<字体文件名去掉扩展名>-coverage.json`：`{"file": "<字体文件名>", "font_sha256": "…", "ranges": [[起, 止], …]}`，范围取字体 cmap 的全部码位。字体换了文件就要重新生成。
+4. 字体只用许可明确允许商用、嵌入和再分发的（SIL OFL、Apache 2.0 等），许可全文放进 `licenses/`，修改过的字体（转格式、改内部名）写一份 NOTICE 说明来源和改动。
+5. `styles.json` 加一项（`order` 接着排）；写 `references/<新ID>.md`；SKILL.md 的主题表、README 的主题介绍和截图各加一段；`agents/openai.yaml` 的简介里加上名字。
+6. 主题名不印在幻灯片上；不要沿用其他主题的内部名字（类名、字体别名）。
+7. 跑 `check_skill.py` 和 `capture_previews.py --style <新ID>`，逐页看截图。
+
+## 发布
+
+1. `styles.json` 的 `version` 和 SKILL.md 的 `metadata.version` 一起改（加版式、加主题升次版本号，比如 1.1.0；只修问题升修订号）。
+2. `CHANGELOG.md` 写一段改了什么。
+3. `python3 scripts/check_skill.py` 通过后再提交。
+
+仓库体积主要来自字体（每套 10–25 MB）。不同主题里内容完全相同的字体文件，git 只存一份，不必为了省空间合并目录。

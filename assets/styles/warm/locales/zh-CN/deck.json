@@ -1,0 +1,37 @@
+{
+  "title": "把心意，慢慢暖开",
+  "download_name": "把心意，慢慢暖开.html",
+  "lang": "zh-CN",
+  "fonts": [
+    {
+      "family": "WarmSans",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/WarmSans.ttf"
+    },
+    {
+      "family": "WarmMono",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/WarmMono.ttf"
+    },
+    {
+      "family": "WarmHand",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/WarmHand.ttf"
+    },
+    {
+      "family": "WarmType",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/WarmType.ttf"
+    },
+    {
+      "family": "WarmCJK",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/WarmCJK.woff2"
+    }
+  ]
+}

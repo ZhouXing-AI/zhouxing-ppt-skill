@@ -1,0 +1,33 @@
+{
+  "title": "What should we print?",
+  "subtitle": "",
+  "download_name": "What should we print.html",
+  "style": "overprint",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "PosterHan",
+      "weight": "100 1000",
+      "style": "normal",
+      "file": "fonts/PosterHan.woff2"
+    },
+    {
+      "family": "BodyHan",
+      "weight": "100 1000",
+      "style": "normal",
+      "file": "fonts/BodyHan.woff2"
+    },
+    {
+      "family": "BarlowPoster",
+      "weight": "100 1000",
+      "style": "normal",
+      "file": "fonts/BarlowPoster.woff2"
+    },
+    {
+      "family": "PressSerif",
+      "weight": "100 1000",
+      "style": "normal",
+      "file": "fonts/PressSerif.woff2"
+    }
+  ]
+}

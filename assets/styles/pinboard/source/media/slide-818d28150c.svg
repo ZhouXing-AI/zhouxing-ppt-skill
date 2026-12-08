@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><filter id="grain-16" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" seed="72" result="n" /><feColorMatrix in="n" type="saturate" values="0" /><feComponentTransfer><feFuncR type="linear" slope=".085" intercept=".915" /><feFuncG type="linear" slope=".085" intercept=".915" /><feFuncB type="linear" slope=".085" intercept=".915" /></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply" result="p" /><feComposite in="p" in2="SourceGraphic" operator="in" /></filter>
+<filter id="sheet-shadow-16" x="-5%" y="-8%" width="110%" height="120%"><feDropShadow dx="1" dy="4" stdDeviation="3" flood-color="#48533d" flood-opacity=".14" /></filter>
+</defs>
+<rect width="1600" height="900" fill="#e8e4da" filter="url(#grain-16)"/>
+<path d="M88 285L1507 278L1524 846L91 851Z" fill="#c9ccbb" filter="url(#grain-16)"/>
+<rect x="78" y="273" width="1442" height="568" fill="#f3f0e6" filter="url(#sheet-shadow-16)"/>
+<rect x="78" y="273" width="1442" height="568" fill="#f3f0e6" filter="url(#grain-16)"/></svg>

@@ -1,0 +1,23 @@
+Pinboard — Chinese display font: Glow Sans SC Compressed ExtraBold v0.93
+
+Source: https://github.com/welai/glow-sans/releases/tag/v0.93
+Original archive: https://github.com/welai/glow-sans/releases/download/v0.93/GlowSansSC-Compressed-v0.93.zip
+Original archive member: GlowSansSC-Compressed-ExtraBold.otf
+Copyright (c) 2020, Celestial Phineas (official OFL.txt).
+Font metadata: Glow Sans (c) 2021 Project Welai.
+Full licence: GlowSansCompressed-OFL.txt (SIL Open Font License 1.1).
+The official licence does not declare any Reserved Font Name.
+
+Under the OFL this font may be used commercially, embedded in HTML and PDF, and
+redistributed with this open-source Skill. Keep this notice and the complete OFL with
+it. Do not sell the font by itself. The font stays under the OFL; it is not relicensed
+under the Skill's MIT licence.
+
+The container was converted from OTF to WOFF2. The empty DSIG placeholder (usNumSigs=0,
+no signature) was dropped by the standard WOFF2 encoder. The full character set, names,
+metrics, contours and cmap are kept: no subsetting, glyph editing, synthesized bold or
+CSS width scaling. PinboardDisplay is a CSS name, not a renamed font family. The real
+weight is 800 (ExtraBold). Use it for Chinese headlines; Noto Sans SC (PinboardSans) is
+the body and interface font.
+
+Character coverage: fonts/PinboardDisplay-800-coverage.json.

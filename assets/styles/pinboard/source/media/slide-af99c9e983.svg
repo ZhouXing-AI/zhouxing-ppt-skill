@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><filter id="grain-25" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="119" result="n" /><feColorMatrix in="n" type="saturate" values="0" /><feComponentTransfer><feFuncR type="linear" slope=".085" intercept=".915" /><feFuncG type="linear" slope=".085" intercept=".915" /><feFuncB type="linear" slope=".085" intercept=".915" /></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply" result="p" /><feComposite in="p" in2="SourceGraphic" operator="in" /></filter>
+<filter id="sheet-contact-25" x="-3%" y="-5%" width="106%" height="114%"><feDropShadow dx="1" dy="4" stdDeviation="3" flood-color="#1c3225" flood-opacity=".22" /></filter>
+</defs>
+<rect width="1600" height="900" fill="#344b3d" filter="url(#grain-25)"/>
+<path d="M97 291L1503 280L1527 850L94 856Z" fill="#a6b29b" filter="url(#grain-25)"/>
+<rect x="82" y="280" width="1438" height="560" fill="#f0eadb" filter="url(#sheet-contact-25)"/>
+<rect x="82" y="280" width="1438" height="560" fill="#f0eadb" filter="url(#grain-25)"/></svg>

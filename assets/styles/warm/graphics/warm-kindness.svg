@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+<defs>
+ <filter id="w30art-paint" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".027 .038" numOctaves="3" seed="30" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="w30art-wash" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".019 .029" numOctaves="3" seed="18" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/><feGaussianBlur stdDeviation=".8"/></filter>
+ <filter id="w30art-soft" x="-25%" y="-40%" width="150%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="w30art-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".43 .51" numOctaves="3" seed="47" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .58 0 0 0 0 .50 0 0 0 0 .37 0 0 0 .095 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <linearGradient id="w30art-cloth" x1="193" y1="557" x2="702" y2="905" gradientUnits="userSpaceOnUse"><stop stop-color="#e9e4cf"/><stop offset=".35" stop-color="#fbf6e5"/><stop offset=".62" stop-color="#e7e1cc"/><stop offset="1" stop-color="#d7d1b9"/></linearGradient>
+ <linearGradient id="w30art-cloth-fold" x1="380" y1="630" x2="365" y2="887" gradientUnits="userSpaceOnUse"><stop stop-color="#c1bca5" stop-opacity=".04"/><stop offset=".48" stop-color="#aba58e" stop-opacity=".19"/><stop offset="1" stop-color="#fdf8e8" stop-opacity=".7"/></linearGradient>
+ <linearGradient id="w30art-sage" x1="254" y1="355" x2="577" y2="524" gradientUnits="userSpaceOnUse"><stop stop-color="#9da98b"/><stop offset=".24" stop-color="#d2d8bd"/><stop offset=".54" stop-color="#dfe3cd"/><stop offset=".84" stop-color="#bbc6a8"/><stop offset="1" stop-color="#95a589"/></linearGradient>
+ <linearGradient id="w30art-cream" x1="508" y1="487" x2="798" y2="711" gradientUnits="userSpaceOnUse"><stop stop-color="#d0b5a2"/><stop offset=".23" stop-color="#f2e0cd"/><stop offset=".53" stop-color="#f9ead6"/><stop offset=".82" stop-color="#e5cdb9"/><stop offset="1" stop-color="#bd9c89"/></linearGradient>
+ <linearGradient id="w30art-saucer" x1="497" y1="643" x2="682" y2="792" gradientUnits="userSpaceOnUse"><stop stop-color="#eee2ce"/><stop offset=".35" stop-color="#faf1df"/><stop offset=".73" stop-color="#ddc8b1"/><stop offset="1" stop-color="#c7b29b"/></linearGradient>
+ <linearGradient id="w30art-paper" x1="142" y1="723" x2="465" y2="857" gradientUnits="userSpaceOnUse"><stop stop-color="#fff7e5"/><stop offset=".53" stop-color="#f4ecd8"/><stop offset="1" stop-color="#e4dac2"/></linearGradient>
+ <radialGradient id="w30art-tea" cx=".4" cy=".28" r=".79"><stop stop-color="#e9c575"/><stop offset=".5" stop-color="#d8ad58"/><stop offset=".85" stop-color="#b58541"/><stop offset="1" stop-color="#916736"/></radialGradient>
+ <radialGradient id="w30art-seal" cx=".35" cy=".25" r=".85"><stop stop-color="#c69580"/><stop offset=".7" stop-color="#b97b68"/><stop offset="1" stop-color="#9c6556"/></radialGradient>
+ <linearGradient id="w30art-leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b0b895"/><stop offset=".47" stop-color="#879872"/><stop offset="1" stop-color="#728562"/></linearGradient>
+ <clipPath id="w30art-back-cup"><path d="M233 371C233 434 242 509 280 535 320 563 415 561 459 535 495 514 511 439 514 371Z"/></clipPath>
+ <clipPath id="w30art-front-cup"><path d="M496 529C497 588 509 678 550 707 591 739 696 738 738 708 778 678 793 591 792 529Z"/></clipPath>
+</defs>
+<!-- Diffuse tabletop wash; the transparent edges remain part of the artwork. -->
+<path d="M97 718C165 649 278 655 335 681 448 633 646 661 702 710 822 684 929 736 899 790 913 849 800 892 698 865 568 928 379 897 317 871 185 890 67 822 97 718Z" fill="#b4ad91" opacity=".12" filter="url(#w30art-wash)"/>
+<ellipse cx="494" cy="797" rx="374" ry="64" fill="#aea286" opacity=".11" filter="url(#w30art-soft)"/>
+<!-- Generous soft linen, with long irregular hems and folded tonal washes. -->
+<g filter="url(#w30art-paint)">
+ <path d="M185 568C283 549 385 568 465 585L691 626C734 649 764 699 808 732L888 809 809 868 740 843 692 905 610 871 544 902 466 878 393 905 330 876 261 893 217 843 142 826 159 758 111 709 160 657Z" fill="url(#w30art-cloth)" stroke="#c9c2ac" stroke-opacity=".52" stroke-width="1.7"/>
+ <path d="M210 592C232 665 216 735 267 799L330 876 393 905C355 816 332 707 355 588Z" fill="url(#w30art-cloth-fold)"/>
+ <path d="M437 587C427 669 472 793 466 878L544 902C513 792 536 702 498 592Z" fill="#afa992" opacity=".12" filter="url(#w30art-wash)"/>
+ <path d="M692 626C651 707 661 810 692 905L740 843C714 786 715 711 736 674Z" fill="#b9b29a" opacity=".15"/>
+ <path d="M159 758C246 788 317 856 393 905M609 871C635 792 646 739 632 665M791 749C772 783 773 819 809 868" stroke="#aaa28c" stroke-width="2.3" opacity=".27"/>
+ <path d="M192 582C286 563 393 584 463 599L680 637C725 661 752 710 798 746L869 808 808 850 737 827 688 887 608 854 545 885 467 861 395 888 334 859 267 876 229 829 159 815" stroke="#b2ab94" stroke-width="1.7" stroke-dasharray="3 5" opacity=".57"/>
+ <path d="M193 589C218 657 203 729 249 789M369 605C344 705 384 810 402 867M544 637C569 724 537 820 558 870M755 721C740 780 765 825 785 845" stroke="#fffaf0" stroke-width="4" opacity=".64"/>
+ <path d="M182 572C262 559 309 567 349 575M170 757 121 710M264 891l-6 10m72-25-4 17m72-7 2 16m67-22 2 15m77-13 2 17m70-22 3 17m67 12 4 10" stroke="#c0b8a0" stroke-width="1.6" opacity=".75"/>
+</g>
+<!-- Back saucer and pale sage ceramic cup. -->
+<g filter="url(#w30art-paint)">
+ <ellipse cx="375" cy="552" rx="198" ry="54" fill="#9caa89" opacity=".13" filter="url(#w30art-soft)"/>
+ <path d="M180 539C198 506 279 489 377 489 471 489 552 510 565 540 572 569 479 592 377 594 273 595 180 572 180 539Z" fill="#d6dcc1" stroke="#98a789" stroke-width="1.7" stroke-opacity=".58"/>
+ <ellipse cx="374" cy="537" rx="172" ry="39" fill="#e1e5ce" stroke="#b0ba9e" stroke-width="1.4"/>
+ <path d="M218 545C290 577 456 576 532 543" stroke="#f5f2df" stroke-width="3.4" opacity=".72"/>
+ <path d="M243 397C209 377 174 387 166 415 154 461 188 502 246 499L257 474C216 483 187 457 189 428 191 412 210 410 238 427Z" fill="url(#w30art-sage)" stroke="#8e9e7e" stroke-width="2" stroke-opacity=".7"/>
+ <path d="M233 371C233 434 242 509 280 535 320 563 415 561 459 535 495 514 511 439 514 371Z" fill="url(#w30art-sage)" stroke="#8c9d7f" stroke-opacity=".6" stroke-width="1.8"/>
+ <g clip-path="url(#w30art-back-cup)" filter="url(#w30art-wash)"><path d="M240 388C264 421 264 506 300 543L271 558 223 481Z" fill="#7e9274" opacity=".19"/><path d="M321 371C301 427 324 498 336 552L375 552C354 470 365 415 377 376Z" fill="#f6f3dc" opacity=".33"/><path d="M451 385C457 445 454 499 418 548L476 534 512 427Z" fill="#859875" opacity=".18"/></g>
+ <ellipse cx="374" cy="370" rx="142" ry="49" fill="#e7e8d3" stroke="#8fa180" stroke-width="1.8"/>
+ <ellipse cx="374" cy="371" rx="125" ry="36" fill="#a7ad84" stroke="#899a77" stroke-opacity=".5" stroke-width="1.7"/>
+ <ellipse cx="374" cy="377" rx="120" ry="29" fill="url(#w30art-tea)"/>
+ <path d="M263 378C310 407 436 408 487 378" stroke="#efd88e" stroke-width="1.8" opacity=".68"/>
+ <path d="M250 359C308 324 441 324 495 359M261 413C267 469 275 502 296 520" stroke="#f6f4e2" stroke-width="3" opacity=".74" stroke-linecap="round"/>
+ <path d="M303 548C346 559 398 558 441 546" stroke="#839675" stroke-width="2.1" opacity=".35"/>
+ <path d="M319 362C350 356 394 357 411 361" stroke="#f8e6aa" stroke-width="2.8" stroke-linecap="round" opacity=".58"/>
+ <ellipse cx="374" cy="470" rx="132" ry="80" fill="#b3bba0" opacity=".055" filter="url(#w30art-grain)"/>
+</g>
+<!-- Front porcelain cup, warm rose clay beneath a thin cream glaze. -->
+<g filter="url(#w30art-paint)">
+ <ellipse cx="644" cy="748" rx="208" ry="52" fill="#aa947b" opacity=".17" filter="url(#w30art-soft)"/>
+ <path d="M430 726C450 687 537 670 644 670 750 670 839 692 856 726 867 766 761 796 642 796 528 796 424 764 430 726Z" fill="url(#w30art-saucer)" stroke="#bda68c" stroke-width="1.8" stroke-opacity=".55"/>
+ <ellipse cx="645" cy="723" rx="187" ry="43" fill="#f6e9d5" stroke="#d3bda3" stroke-width="1.6"/>
+ <ellipse cx="645" cy="722" rx="123" ry="28" fill="#d6bda3" opacity=".3"/>
+ <path d="M460 730C533 773 758 779 826 730" stroke="#fffaed" stroke-width="4.3" stroke-linecap="round" opacity=".79"/>
+ <path d="M783 555C817 530 865 537 878 574 894 623 861 670 793 665L783 637C823 642 853 620 851 591 849 574 830 567 795 586Z" fill="url(#w30art-cream)" stroke="#b39680" stroke-width="2" stroke-opacity=".65"/>
+ <path d="M802 558C834 541 860 551 868 577" stroke="#fff3df" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ <path d="M496 529C497 588 509 678 550 707 591 739 696 738 738 708 778 678 793 591 792 529Z" fill="url(#w30art-cream)" stroke="#b99882" stroke-width="1.9" stroke-opacity=".65"/>
+ <g clip-path="url(#w30art-front-cup)" filter="url(#w30art-wash)"><path d="M498 538C529 588 517 667 563 714L528 724 482 632Z" fill="#b18471" opacity=".14"/><path d="M567 541C551 601 572 677 590 727L640 731C614 648 628 592 630 541Z" fill="#fff9e9" opacity=".4"/><path d="M732 543C754 602 749 669 708 723L763 709 800 616Z" fill="#bc927a" opacity=".16"/><path d="M516 648C583 670 688 659 775 644L764 699C680 738 575 729 531 694Z" fill="#ddbc9e" opacity=".1"/></g>
+ <ellipse cx="644" cy="528" rx="149" ry="51" fill="#f8edda" stroke="#b99e84" stroke-width="1.9"/>
+ <ellipse cx="644" cy="528" rx="132" ry="38" fill="#c2a47c" stroke="#b79b78" stroke-width="1.6"/>
+ <ellipse cx="644" cy="535" rx="127" ry="29" fill="url(#w30art-tea)"/>
+ <path d="M523 537C576 565 709 565 766 537" stroke="#f4d697" stroke-width="2.1" opacity=".77"/>
+ <path d="M512 516C574 480 715 479 778 515M520 576C523 628 536 671 553 686" stroke="#fff9ea" stroke-width="3.4" stroke-linecap="round" opacity=".86"/>
+ <path d="M574 528C601 520 648 521 670 526" stroke="#fff0ba" stroke-width="3.3" stroke-linecap="round" opacity=".64"/>
+ <path d="M582 724C624 736 680 734 714 724" stroke="#a88b76" stroke-width="2.2" opacity=".38"/>
+ <path d="M534 619C544 613 554 616 555 626M747 650C757 641 764 644 765 653M612 697l11 3" stroke="#c69c80" stroke-width="1.4" opacity=".18"/>
+</g>
+<!-- Tea steam: quiet, translucent strokes without a luminous effect. -->
+<g stroke-linecap="round"><path d="M351 302C320 268 381 242 355 207 339 185 347 167 362 151M403 305C430 278 388 258 401 237" stroke="#aaa890" stroke-width="3.6" opacity=".25"/><path d="M620 454C587 418 650 388 626 353 608 328 618 301 635 284M674 449C704 422 666 401 676 378" stroke="#b49f88" stroke-width="3.5" opacity=".22"/></g>
+<!-- An unopened letter; the fold and heart seal are hand-painted rather than typographic. -->
+<g transform="rotate(-10 309 786)" filter="url(#w30art-paint)">
+ <path d="M128 737 439 724 466 863 153 882Z" fill="#a99e83" opacity=".15" filter="url(#w30art-soft)"/>
+ <path d="M128 724 443 726 445 858 130 857Z" fill="url(#w30art-paper)" stroke="#c8bda3" stroke-width="1.7"/>
+ <path d="m131 854 136-98 43-2 132 100" fill="#f9f0dc" stroke="#d5c8ad" stroke-width="1.2"/>
+ <path d="M130 726 278 809C286 813 293 813 301 808L441 727Z" fill="#fff6e3" stroke="#cfbfa2" stroke-width="1.4"/>
+ <path d="m144 736 132 73c9 4 15 4 24-1l130-70" stroke="#e5d9c0" stroke-width="2" opacity=".57"/>
+ <path d="M282 782C273 777 261 783 260 793 258 805 272 814 285 825 298 816 313 807 311 793 310 782 298 777 288 783L285 786Z" fill="url(#w30art-seal)" stroke="#a87360" stroke-width="1.4"/>
+ <path d="M269 790C272 785 278 785 282 789M267 797C270 803 276 808 282 812" stroke="#deb4a0" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+ <path d="m134 850 305 3M139 733l-2 104" stroke="#fffdf0" stroke-width="2.1" opacity=".7"/>
+</g>
+<!-- A small chamomile and sage sprig rests across the linen. -->
+<g filter="url(#w30art-paint)">
+ <path d="M432 864C499 846 562 819 618 785M490 844C487 821 478 803 463 784M531 826C544 846 566 856 589 857M575 807C567 784 571 762 584 741M608 789C630 800 652 798 671 786" stroke="#82916b" stroke-width="2.8" stroke-linecap="round"/>
+ <path d="M485 828C458 823 445 806 452 788 470 791 483 806 485 828Z" fill="url(#w30art-leaf)"/><path d="M504 839C500 814 511 797 530 795 533 817 519 832 504 839Z" fill="#a1ad89"/><path d="M547 840C564 825 587 829 595 845 581 859 558 851 547 840Z" fill="url(#w30art-leaf)"/><path d="M573 792C548 786 543 765 552 752 569 756 579 775 573 792Z" fill="#94a27e"/><path d="M596 798C594 778 607 758 625 757 630 776 614 794 596 798Z" fill="url(#w30art-leaf)"/><path d="M628 796C644 778 664 777 681 786 672 805 647 806 628 796Z" fill="#a3af8c"/>
+ <path d="m453 792 27 31m26 10 20-33m24 41 38 4m-33-87 16 29m29 7 21-32m13 34 36-7" stroke="#e0e4c8" stroke-width="1.1" opacity=".53"/>
+ <g transform="translate(461 778) rotate(-12)"><path d="M-3-8C-13-31-7-40 0-39 9-37 10-23 4-8M8-5C18-27 28-30 33-22 35-14 23-6 10 1M10 4C33 0 42 7 37 15 31 21 17 14 6 10M3 10C17 28 14 39 6 39-3 36-2 21-3 11M-8 7C-12 31-24 35-29 27-30 18-18 10-10 2M-10-1C-33 0-41-9-35-16-26-19-16-10-8-6M-7-8C-24-22-23-35-15-35-7-31-5-20-3-11" fill="#faf6e9" stroke="#d5cdb5" stroke-width="1.1"/><ellipse rx="10" ry="9" fill="#d2ad51"/><path d="M-6-1 0-4 6-1M-3 4l6 0" stroke="#ae8d3d" stroke-width="1.7" stroke-linecap="round" opacity=".72"/></g>
+ <g transform="translate(585 734) rotate(17) scale(.77)"><path d="M-3-8C-13-31-7-40 0-39 9-37 10-23 4-8M8-5C18-27 28-30 33-22 35-14 23-6 10 1M10 4C33 0 42 7 37 15 31 21 17 14 6 10M3 10C17 28 14 39 6 39-3 36-2 21-3 11M-8 7C-12 31-24 35-29 27-30 18-18 10-10 2M-10-1C-33 0-41-9-35-16-26-19-16-10-8-6M-7-8C-24-22-23-35-15-35-7-31-5-20-3-11" fill="#fff9e9" stroke="#d5cdb5" stroke-width="1.2"/><ellipse rx="10" ry="9" fill="#d3b052"/><path d="m-5-2 5-2 5 3M-3 4h5" stroke="#ad8737" stroke-width="1.8" stroke-linecap="round" opacity=".65"/></g>
+</g>
+<!-- Sparse pigment granulation follows the painted shapes only. -->
+<g opacity=".14" fill="#ae9e81" filter="url(#w30art-grain)"><path d="M230 373C233 432 242 509 280 535 320 563 415 561 459 535 495 514 511 439 514 373Z"/><path d="M496 531C497 588 509 678 550 707 591 739 696 738 738 708 778 678 793 591 792 531Z"/><path d="M191 583C283 565 381 580 465 595L688 636 802 739 867 807 807 852 735 829 689 889 609 856 545 887 467 863 395 889 333 861 267 877 228 830 158 815 174 759 127 708 170 663Z"/></g>
+</svg>

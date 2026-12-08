@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 750" role="img" aria-label="银灰切削锻造组件，缝隙中嵌有朱红色内芯">
+<defs>
+<linearGradient id="sf-top" x1="233" y1="165" x2="487" y2="364" gradientUnits="userSpaceOnUse"><stop stop-color="#f9fafb"/><stop offset=".25" stop-color="#d7dcdf"/><stop offset=".49" stop-color="#9da6ab"/><stop offset=".7" stop-color="#c9cfd2"/><stop offset="1" stop-color="#f4f6f7"/></linearGradient>
+<linearGradient id="sf-left" x1="155" y1="290" x2="371" y2="577" gradientUnits="userSpaceOnUse"><stop stop-color="#cbd1d4"/><stop offset=".22" stop-color="#edf1f2"/><stop offset=".48" stop-color="#8d979d"/><stop offset=".72" stop-color="#b7bfc4"/><stop offset="1" stop-color="#667178"/></linearGradient>
+<linearGradient id="sf-right" x1="400" y1="343" x2="638" y2="492" gradientUnits="userSpaceOnUse"><stop stop-color="#4a555d"/><stop offset=".21" stop-color="#7a858c"/><stop offset=".48" stop-color="#dfe4e6"/><stop offset=".62" stop-color="#fbfcfc"/><stop offset=".81" stop-color="#9fa9af"/><stop offset="1" stop-color="#5a666e"/></linearGradient>
+<linearGradient id="sf-bevel" x1="186" y1="220" x2="602" y2="505" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".25" stop-color="#cad2d6"/><stop offset=".53" stop-color="#52616a"/><stop offset=".75" stop-color="#e8eff2"/><stop offset="1" stop-color="#89969e"/></linearGradient>
+<linearGradient id="sf-dark" x1="288" y1="392" x2="576" y2="436" gradientUnits="userSpaceOnUse"><stop stop-color="#263139"/><stop offset=".54" stop-color="#151d22"/><stop offset="1" stop-color="#52616a"/></linearGradient>
+<linearGradient id="sf-red" x1="264" y1="378" x2="560" y2="482" gradientUnits="userSpaceOnUse"><stop stop-color="#ff4440"/><stop offset=".3" stop-color="#e82323"/><stop offset=".68" stop-color="#d51519"/><stop offset="1" stop-color="#830b11"/></linearGradient>
+<linearGradient id="sf-red-top" x1="350" y1="230" x2="534" y2="338" gradientUnits="userSpaceOnUse"><stop stop-color="#fa4c43"/><stop offset=".4" stop-color="#ee2524"/><stop offset="1" stop-color="#a60c14"/></linearGradient>
+<radialGradient id="sf-shadow"><stop stop-color="#17232c" stop-opacity=".2"/><stop offset="1" stop-color="#17232c" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="403" cy="654" rx="239" ry="32" fill="url(#sf-shadow)"/>
+<g transform="rotate(-9 400 370)">
+<!-- Broad cut planes, an open mechanical seam and narrow polished bevels. -->
+<path d="M170 236L447 135L659 267L650 490L389 614L162 470Z" fill="#69767f"/>
+<path d="M170 236L447 135L659 267L382 377Z" fill="url(#sf-top)"/>
+<path d="M170 236L382 377L389 614L162 470Z" fill="url(#sf-left)"/>
+<path d="M382 377L659 267L650 490L389 614Z" fill="url(#sf-right)"/>
+<!-- Top bevel defines the physical thickness. -->
+<path d="M170 236L447 135L445 150L187 244L378 370L382 377Z" fill="#f3f6f8"/>
+<path d="M447 135L659 267L643 272L445 150Z" fill="#b6c0c6"/>
+<path d="M382 377L659 267L643 282L395 383L400 596L389 614Z" fill="url(#sf-bevel)"/>
+<path d="M162 470L389 614L400 596L176 459Z" fill="#6e7b84"/>
+<path d="M650 490L389 614L400 596L638 481Z" fill="#d6dfe3"/>
+<!-- Lower right corner is removed to expose a deep red key. -->
+<path d="M389 468L532 408L585 440L445 504L448 578L389 605Z" fill="url(#sf-dark)"/>
+<path d="M402 480L531 425L564 445L433 504L435 569L402 584Z" fill="url(#sf-red)"/>
+<path d="M402 480L531 425L540 432L412 488L413 576L402 584Z" fill="#fa3833"/>
+<path d="M433 504L564 445L565 454L444 509L448 578L435 569Z" fill="#8e1418"/>
+<path d="M389 468L532 408L539 412L398 473Z" fill="#e4eaee"/>
+<path d="M445 504L585 440L584 449L454 510L456 575L448 578Z" fill="#c8d2d8"/>
+<!-- Slim slot on the top face, inset rather than painted on. -->
+<path d="M284 210L360 182L530 289L453 320Z" fill="#75828a"/>
+<path d="M296 211L360 188L517 289L453 314Z" fill="#1e272d"/>
+<path d="M312 220L360 202L499 291L452 309Z" fill="url(#sf-red-top)"/>
+<path d="M312 220L360 202L367 207L319 224Z" fill="#ff6559"/>
+<path d="M296 211L360 188L363 191L300 214Z" fill="#f8fbfc"/>
+<path d="M453 314L517 289L530 289L453 320Z" fill="#d6dfe4"/>
+<!-- A small side inset balances the larger red joint. -->
+<path d="M198 336L240 365L237 410L195 383Z" fill="#535f67"/>
+<path d="M202 344L234 366L232 402L199 381Z" fill="#202a31"/>
+<path d="M208 354L232 370L231 397L207 381Z" fill="#e82323"/>
+<path d="M198 336L240 365L235 367L198 342Z" fill="#eef3f5"/>
+<!-- Small restrained machined edge lights; no noise or grunge. -->
+<path d="M177 259L178 321M187 267L187 301M176 439L225 471" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.1"/>
+<path d="M575 334L632 311M588 342L633 324" fill="none" stroke="#edf5f8" stroke-opacity=".42" stroke-width="1"/>
+<path d="M409 589L474 559" fill="none" stroke="#f4fbff" stroke-opacity=".8" stroke-width="1.2"/>
+</g>
+</svg>

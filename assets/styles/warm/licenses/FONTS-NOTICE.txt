@@ -1,0 +1,30 @@
+Warm — font sources and licences
+
+WarmSans  Instrument Sans (variable), SIL Open Font License 1.1 — InstrumentSans-OFL.txt
+WarmMono  DM Mono Regular, SIL Open Font License 1.1 — DMMono-OFL.txt
+WarmHand  Caveat, the full original variable TTF from Google Fonts (weight axis 400–700),
+          SIL Open Font License 1.1 — Caveat-OFL.txt
+          Source: https://github.com/google/fonts/tree/main/ofl/caveat
+          Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat).
+WarmType  Special Elite Regular, the full original TTF from Google Fonts,
+          Apache License 2.0 — SpecialElite-LICENSE.txt
+          Source: https://github.com/google/fonts/tree/main/apache/specialelite
+          The font's own copyright and naming metadata are kept.
+WarmCJK   LXGW WenKai GB Regular v1.530 (Chinese template only),
+          SIL Open Font License 1.1 — LXGWWenKaiGB-OFL.txt
+          Source: https://github.com/lxgw/LxgwWenKaiGB/tree/603cad835e132872f26831e36b989c574f3d0a5a
+          Release: https://github.com/lxgw/LxgwWenKaiGB/releases/tag/v1.530
+          Copyright 2022-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB), with Reserved Font Name
+          '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.
+          Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+          The embedded WOFF2 is a converted copy whose internal family name was changed so that it
+          does not carry a Reserved Font Name. Outlines, metrics and the complete character map of
+          the original file are unchanged (46,926 code points, no subsetting); the original
+          copyright and licence information is kept.
+
+WarmSans, WarmMono, WarmHand, WarmType and WarmCJK are CSS names only. No font was subset for
+the sample text, so new text can use any character the original fonts contain.
+
+Each font may be used commercially, embedded in HTML and PDF documents, and redistributed with
+this open-source Skill under its own licence. The fonts keep their own licences; they are not
+relicensed under the Skill's MIT licence. Do not sell the fonts by themselves.

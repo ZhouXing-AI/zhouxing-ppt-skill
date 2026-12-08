@@ -1,0 +1,21 @@
+{
+  "title": "Evolution begins with reassembly",
+  "subtitle": "",
+  "download_name": "Evolution begins with reassembly.html",
+  "style": "assembly",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "AssemblySerif",
+      "weight": "200 900",
+      "style": "normal",
+      "file": "fonts/AssemblySerif.woff2"
+    },
+    {
+      "family": "AssemblySans",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/AssemblySans.woff2"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650" role="img" aria-label="三块精密切削的银灰金属层板，由朱红色中心脊柱连接成可复用的结构">
+<defs>
+ <linearGradient id="mf-top" x1="145" y1="90" x2="574" y2="293" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".31" stop-color="#DCE5EA"/><stop offset=".62" stop-color="#9BAFB9"/><stop offset=".83" stop-color="#C6D4DD"/><stop offset="1" stop-color="#F0F6F8"/></linearGradient>
+ <linearGradient id="mf-middle" x1="136" y1="291" x2="625" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#F9FCFD"/><stop offset=".28" stop-color="#BACBD4"/><stop offset=".64" stop-color="#E7EFF3"/><stop offset="1" stop-color="#98ADB9"/></linearGradient>
+ <linearGradient id="mf-base" x1="148" y1="404" x2="648" y2="541" gradientUnits="userSpaceOnUse"><stop stop-color="#E9F0F4"/><stop offset=".34" stop-color="#B4C5CE"/><stop offset=".56" stop-color="#EEF4F7"/><stop offset="1" stop-color="#9DAFB9"/></linearGradient>
+ <linearGradient id="mf-front" x1="140" y1="0" x2="470" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#8EA3B0"/><stop offset=".18" stop-color="#C5D4DC"/><stop offset=".46" stop-color="#F3F8FA"/><stop offset=".74" stop-color="#9EB2BF"/><stop offset="1" stop-color="#6C8595"/></linearGradient>
+ <linearGradient id="mf-side" x1="390" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#344E5E"/><stop offset=".42" stop-color="#708A9A"/><stop offset=".74" stop-color="#B2C3CD"/><stop offset="1" stop-color="#4E697A"/></linearGradient>
+ <linearGradient id="mf-red" x1="340" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#FF6B58"/><stop offset=".22" stop-color="#EF332D"/><stop offset=".7" stop-color="#D91A23"/><stop offset="1" stop-color="#9C111D"/></linearGradient>
+ <linearGradient id="mf-red-edge" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#FF5A46"/><stop offset=".6" stop-color="#E82323"/><stop offset="1" stop-color="#A30E1A"/></linearGradient>
+ <radialGradient id="mf-shadow"><stop stop-color="#415563" stop-opacity=".2"/><stop offset="1" stop-color="#415563" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- Three broad machined plates stay visibly separated by clean air gaps. -->
+<ellipse cx="394" cy="599" rx="263" ry="30" fill="url(#mf-shadow)"/>
+
+<!-- Foundation: silver top, broad front chamfer, and darker precision edge. -->
+<path d="M145 447L378 369L648 483L414 566Z" fill="url(#mf-base)"/>
+<path d="M145 447L414 566V601L145 482Z" fill="url(#mf-front)"/>
+<path d="M414 566L648 483V518L414 601Z" fill="url(#mf-side)"/>
+<path d="M145 447L414 566L414 573L151 457Z" fill="#F7FBFD"/>
+<path d="M414 566L648 483L642 492L414 573Z" fill="#D7E5EC"/>
+<path d="M145 482L414 601L414 594L151 479Z" fill="#7B94A3"/>
+<path d="M378 369L648 483L642 486L378 376L151 451L145 447Z" fill="#F2F8FB"/>
+<!-- Two recessed reference grooves are structural details, not surface noise. -->
+<path d="M205 450L340 405L348 408L213 454Z" fill="#7C939F"/>
+<path d="M206 450L341 405" fill="none" stroke="#F7FBFD" stroke-width="1.6"/>
+<path d="M480 524L596 484L603 487L487 527Z" fill="#849BA8"/>
+<path d="M481 524L597 484" fill="none" stroke="#F7FBFD" stroke-width="1.4"/>
+
+<!-- The continuous enamel-red spine rises through each plate. -->
+<path d="M344 146L390 130L429 147L383 164Z" fill="#FF6A55"/>
+<path d="M344 146L383 164V492L344 475Z" fill="url(#mf-red)"/>
+<path d="M383 164L429 147V474L383 492Z" fill="#A30D1B"/>
+<path d="M347 148L350 150V475L347 474Z" fill="#FF8570"/>
+
+<!-- Middle plate: open-sided keyed slot around the spine. -->
+<path d="M125 303L359 224L623 335L389 418L125 307ZM322 284L380 264L443 291L385 312Z" fill="url(#mf-middle)" fill-rule="evenodd"/>
+<path d="M125 303L389 418V451L125 336Z" fill="url(#mf-front)"/>
+<path d="M389 418L623 335V368L389 451Z" fill="url(#mf-side)"/>
+<path d="M125 303L389 418V425L131 313Z" fill="#F6FBFD"/>
+<path d="M389 418L623 335L617 344L389 425Z" fill="#D9E7ED"/>
+<path d="M125 336L389 451V445L131 333Z" fill="#8098A7"/>
+<path d="M359 224L623 335L617 338L359 231L131 307L125 303Z" fill="#F6FAFC"/>
+<path d="M322 284L385 312V329L322 301Z" fill="#637D8D"/>
+<path d="M385 312L443 291V308L385 329Z" fill="#B6C9D4"/>
+<path d="M322 284L380 264L443 291" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<!-- Vermilion locking tongue, fitted in the middle layer's front edge. -->
+<path d="M193 339L264 370V383L193 352Z" fill="#334E60"/>
+<path d="M198 342L259 369V378L198 351Z" fill="url(#mf-red-edge)"/>
+<path d="M193 339L264 370" fill="none" stroke="#EEF6FA" stroke-width="1.7"/>
+
+<!-- Upper plate is offset to the right, with a real central key aperture. -->
+<path d="M163 151L388 75L650 185L425 265ZM340 154L392 136L452 161L400 179Z" fill="url(#mf-top)" fill-rule="evenodd"/>
+<path d="M163 151L425 265V297L163 183Z" fill="url(#mf-front)"/>
+<path d="M425 265L650 185V217L425 297Z" fill="url(#mf-side)"/>
+<path d="M163 151L425 265V272L169 161Z" fill="#FAFDFE"/>
+<path d="M425 265L650 185L644 194L425 272Z" fill="#D2E2EA"/>
+<path d="M163 183L425 297V291L169 181Z" fill="#8199A7"/>
+<path d="M388 75L650 185L644 188L388 82L169 155L163 151Z" fill="#F9FCFD"/>
+<path d="M340 154L400 179V195L340 170Z" fill="#708795"/>
+<path d="M400 179L452 161V177L400 195Z" fill="#B2C5D0"/>
+<path d="M340 154L392 136L452 161" fill="none" stroke="#F9FCFE" stroke-width="2"/>
+<!-- One precise red inset reinforces the common visual language. -->
+<path d="M489 249L590 214V226L489 261Z" fill="#2D4758"/>
+<path d="M494 250L585 218V225L494 257Z" fill="url(#mf-red-edge)"/>
+<path d="M489 249L590 214" fill="none" stroke="#D6E5ED" stroke-width="1.5"/>
+<!-- A short alignment pin projects through the top opening. -->
+<path d="M364 133L392 123L421 135L393 145Z" fill="#FF7C60"/>
+<path d="M364 133L393 145V174L364 162Z" fill="url(#mf-red)"/>
+<path d="M393 145L421 135V163L393 174Z" fill="#AC101C"/>
+</svg>

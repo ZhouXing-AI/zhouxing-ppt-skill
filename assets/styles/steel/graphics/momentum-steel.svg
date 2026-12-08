@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 880" role="img" aria-label="向右上方展开的银色金属折翼，切削表面带明亮高光与深色折面">
+<defs>
+ <linearGradient id="mo-upper" x1="185" y1="168" x2="415" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#D5DFE3"/><stop offset=".14" stop-color="#F9FCFD"/><stop offset=".37" stop-color="#E8EEF1"/><stop offset=".58" stop-color="#A3B0B9"/><stop offset=".73" stop-color="#C9D3D9"/><stop offset=".9" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3DEE4"/></linearGradient>
+ <linearGradient id="mo-right" x1="493" y1="340" x2="645" y2="495" gradientUnits="userSpaceOnUse"><stop stop-color="#263D4B"/><stop offset=".19" stop-color="#5E7583"/><stop offset=".37" stop-color="#A6BBC7"/><stop offset=".48" stop-color="#EFF7FC"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset=".67" stop-color="#C0CFD8"/><stop offset=".85" stop-color="#718896"/><stop offset="1" stop-color="#435D6D"/></linearGradient>
+ <linearGradient id="mo-fold" x1="415" y1="446" x2="567" y2="489" gradientUnits="userSpaceOnUse"><stop stop-color="#F5FBFF"/><stop offset=".18" stop-color="#CCDDE7"/><stop offset=".34" stop-color="#657E8D"/><stop offset=".56" stop-color="#304C5D"/><stop offset=".77" stop-color="#88A1B1"/><stop offset="1" stop-color="#D1E1EA"/></linearGradient>
+ <linearGradient id="mo-under" x1="125" y1="327" x2="430" y2="485" gradientUnits="userSpaceOnUse"><stop stop-color="#8196A2"/><stop offset=".3" stop-color="#C0CCD3"/><stop offset=".56" stop-color="#536E7F"/><stop offset=".83" stop-color="#294657"/><stop offset="1" stop-color="#A3BCCB"/></linearGradient>
+ <linearGradient id="mo-rim" x1="175" y1="225" x2="748" y2="615" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".31" stop-color="#F2FBFF"/><stop offset=".51" stop-color="#7E98A7"/><stop offset=".76" stop-color="#D7E9F2"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+ <linearGradient id="mo-cut" x1="518" y1="542" x2="665" y2="585" gradientUnits="userSpaceOnUse"><stop stop-color="#213B4B"/><stop offset=".25" stop-color="#4C6778"/><stop offset=".52" stop-color="#AEC2CD"/><stop offset=".75" stop-color="#4F6E81"/><stop offset="1" stop-color="#1E394A"/></linearGradient>
+ <linearGradient id="mo-reflect" x1="390" y1="460" x2="556" y2="750" gradientUnits="userSpaceOnUse"><stop stop-color="#F6D2CE"/><stop offset=".5" stop-color="#AD9A9C"/><stop offset="1" stop-color="#F7E8E8"/></linearGradient>
+ <radialGradient id="mo-shadow"><stop stop-color="#5D0F15" stop-opacity=".3"/><stop offset="1" stop-color="#6F0C13" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="470" cy="792" rx="281" ry="44" fill="url(#mo-shadow)"/>
+<g transform="rotate(-7 450 430)">
+ <!-- The short return faces give the folded metal a solid milled edge. -->
+ <path d="M103 256L788 120L510 750L386 479Z" fill="#506C7D"/>
+ <path d="M93 233L103 256L386 479L376 456Z" fill="url(#mo-under)"/>
+ <path d="M788 97L788 120L510 750L506 725Z" fill="url(#mo-cut)"/>
+ <path d="M376 456L386 479L510 750L506 725Z" fill="url(#mo-reflect)"/>
+ <!-- Two uninterrupted silver planes meet along a crisp folded ridge. -->
+ <path d="M93 233L788 97L376 456Z" fill="url(#mo-upper)"/>
+ <path d="M788 97L506 725L446 472Z" fill="url(#mo-right)"/>
+ <path d="M788 97L446 472L376 456Z" fill="url(#mo-fold)"/>
+ <path d="M376 456L446 472L506 725Z" fill="#294555"/>
+ <path d="M386 467L443 484L491 694Z" fill="url(#mo-fold)" opacity=".7"/>
+ <!-- Bevel highlights follow the silhouette rather than covering the face. -->
+ <path d="M93 233L788 97L768 108L111 237L376 448L376 456Z" fill="url(#mo-rim)"/>
+ <path d="M788 97L506 725L507 700L777 117Z" fill="url(#mo-rim)"/>
+ <path d="M788 97L446 472L376 456L387 451L443 462Z" fill="#DDEBF2"/>
+ <path d="M446 472L506 725L502 702L451 469Z" fill="#F3FBFF"/>
+ <path d="M115 237L741 115M393 443L763 123" fill="none" stroke="#FFF" stroke-width="1.7" stroke-linecap="round" stroke-opacity=".9"/>
+ <path d="M103 256L386 479M510 750L788 120" fill="none" stroke="#EBF5FA" stroke-opacity=".45" stroke-width="1.1"/>
+ <path d="M763 139L525 666" fill="none" stroke="#F1F9FD" stroke-opacity=".46" stroke-width="1.3"/>
+</g>
+</svg>

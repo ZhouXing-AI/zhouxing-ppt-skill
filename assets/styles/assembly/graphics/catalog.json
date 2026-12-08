@@ -1,0 +1,278 @@
+{
+  "theme": {
+    "en": "Assembly",
+    "zh": "构合"
+  },
+  "assets": [
+    {
+      "id": "exploded-assembly",
+      "name_en": "Exploded assembly",
+      "name_zh": "分解构成",
+      "group": "structure",
+      "file": "a01-exploded-assembly.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a01-exploded-assembly.svg@@"
+    },
+    {
+      "id": "complete-assembly",
+      "name_en": "Complete assembly",
+      "name_zh": "完整组装",
+      "group": "structure",
+      "file": "a02-complete-assembly.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a02-complete-assembly.svg@@"
+    },
+    {
+      "id": "layered-deck",
+      "name_en": "Layered deck",
+      "name_zh": "层叠板件",
+      "group": "structure",
+      "file": "a03-layered-deck.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a03-layered-deck.svg@@"
+    },
+    {
+      "id": "open-arch",
+      "name_en": "Open arch",
+      "name_zh": "开放拱架",
+      "group": "structure",
+      "file": "a04-open-arch.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a04-open-arch.svg@@"
+    },
+    {
+      "id": "folded-shell",
+      "name_en": "Folded shell",
+      "name_zh": "折叠外壳",
+      "group": "structure",
+      "file": "a05-folded-shell.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a05-folded-shell.svg@@"
+    },
+    {
+      "id": "braced-frame",
+      "name_en": "Braced frame",
+      "name_zh": "支撑框架",
+      "group": "structure",
+      "file": "a06-braced-frame.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a06-braced-frame.svg@@"
+    },
+    {
+      "id": "linked-rings",
+      "name_en": "Linked rings",
+      "name_zh": "相扣环件",
+      "group": "connect",
+      "file": "a07-linked-rings.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a07-linked-rings.svg@@"
+    },
+    {
+      "id": "hinged-leaves",
+      "name_en": "Hinged leaves",
+      "name_zh": "转轴连接",
+      "group": "connect",
+      "file": "a08-hinged-leaves.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a08-hinged-leaves.svg@@"
+    },
+    {
+      "id": "bridge-span",
+      "name_en": "Bridge span",
+      "name_zh": "跨接结构",
+      "group": "connect",
+      "file": "a09-bridge-span.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a09-bridge-span.svg@@"
+    },
+    {
+      "id": "three-way-junction",
+      "name_en": "Three-way junction",
+      "name_zh": "三向交汇",
+      "group": "connect",
+      "file": "a10-three-way-junction.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a10-three-way-junction.svg@@"
+    },
+    {
+      "id": "coupling-sleeve",
+      "name_en": "Coupling sleeve",
+      "name_zh": "套接组件",
+      "group": "connect",
+      "file": "a11-coupling-sleeve.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a11-coupling-sleeve.svg@@"
+    },
+    {
+      "id": "woven-bands",
+      "name_en": "Woven bands",
+      "name_zh": "交织薄片",
+      "group": "connect",
+      "file": "a12-woven-bands.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a12-woven-bands.svg@@"
+    },
+    {
+      "id": "ascending-steps",
+      "name_en": "Ascending steps",
+      "name_zh": "递进阶梯",
+      "group": "flow",
+      "file": "a13-ascending-steps.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a13-ascending-steps.svg@@"
+    },
+    {
+      "id": "direction-arrow",
+      "name_en": "Direction arrow",
+      "name_zh": "转向箭头",
+      "group": "flow",
+      "file": "a14-direction-arrow.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a14-direction-arrow.svg@@"
+    },
+    {
+      "id": "helical-rise",
+      "name_en": "Helical rise",
+      "name_zh": "螺旋推进",
+      "group": "flow",
+      "file": "a15-helical-rise.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a15-helical-rise.svg@@"
+    },
+    {
+      "id": "branching-channels",
+      "name_en": "Branching channels",
+      "name_zh": "分流通道",
+      "group": "flow",
+      "file": "a16-branching-channels.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a16-branching-channels.svg@@"
+    },
+    {
+      "id": "folding-ribbon",
+      "name_en": "Folding ribbon",
+      "name_zh": "连续折带",
+      "group": "flow",
+      "file": "a17-folding-ribbon.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a17-folding-ribbon.svg@@"
+    },
+    {
+      "id": "pivoting-fan",
+      "name_en": "Pivoting fan",
+      "name_zh": "展开叶片",
+      "group": "flow",
+      "file": "a18-pivoting-fan.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a18-pivoting-fan.svg@@"
+    },
+    {
+      "id": "open-aperture",
+      "name_en": "Open aperture",
+      "name_zh": "可调光圈",
+      "group": "tools",
+      "file": "a19-open-aperture.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a19-open-aperture.svg@@"
+    },
+    {
+      "id": "drawing-compass",
+      "name_en": "Drawing compass",
+      "name_zh": "定位圆规",
+      "group": "tools",
+      "file": "a20-drawing-compass.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a20-drawing-compass.svg@@"
+    },
+    {
+      "id": "calibration-disc",
+      "name_en": "Calibration disc",
+      "name_zh": "校准刻盘",
+      "group": "tools",
+      "file": "a21-calibration-disc.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a21-calibration-disc.svg@@"
+    },
+    {
+      "id": "balance-pivot",
+      "name_en": "Balance pivot",
+      "name_zh": "平衡支点",
+      "group": "tools",
+      "file": "a22-balance-pivot.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a22-balance-pivot.svg@@"
+    },
+    {
+      "id": "inspection-window",
+      "name_en": "Inspection window",
+      "name_zh": "检视框架",
+      "group": "tools",
+      "file": "a23-inspection-window.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a23-inspection-window.svg@@"
+    },
+    {
+      "id": "alignment-gauge",
+      "name_en": "Alignment gauge",
+      "name_zh": "对齐量规",
+      "group": "tools",
+      "file": "a24-alignment-gauge.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a24-alignment-gauge.svg@@"
+    },
+    {
+      "id": "meshing-gears",
+      "name_en": "Meshing gears",
+      "name_zh": "啮合齿轮",
+      "group": "connect",
+      "file": "a25-meshing-gears.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a25-meshing-gears.svg@@"
+    },
+    {
+      "id": "tiered-tower",
+      "name_en": "Tiered tower",
+      "name_zh": "层级塔架",
+      "group": "structure",
+      "file": "a26-tiered-tower.svg",
+      "category": "structure",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a26-tiered-tower.svg@@"
+    },
+    {
+      "id": "converging-funnel",
+      "name_en": "Converging funnel",
+      "name_zh": "汇聚漏斗",
+      "group": "flow",
+      "file": "a27-converging-funnel.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a27-converging-funnel.svg@@"
+    },
+    {
+      "id": "spirit-level",
+      "name_en": "Spirit level",
+      "name_zh": "水平校准",
+      "group": "tools",
+      "file": "a28-spirit-level.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a28-spirit-level.svg@@"
+    },
+    {
+      "id": "plumb-line",
+      "name_en": "Plumb line",
+      "name_zh": "垂线定位",
+      "group": "tools",
+      "file": "a29-plumb-line.svg",
+      "category": "tools",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a29-plumb-line.svg@@"
+    },
+    {
+      "id": "return-loop",
+      "name_en": "Return loop",
+      "name_zh": "循环回路",
+      "group": "flow",
+      "file": "a30-return-loop.svg",
+      "category": "flow",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a30-return-loop.svg@@"
+    }
+  ]
+}

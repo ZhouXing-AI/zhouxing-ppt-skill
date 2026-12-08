@@ -1,0 +1,278 @@
+{
+  "theme": {
+    "en": "Pinboard",
+    "zh": "共创"
+  },
+  "assets": [
+    {
+      "id": "original-folder",
+      "name_en": "Original paper file",
+      "name_zh": "原始纸档",
+      "group": "paper",
+      "file": "a01-original-folder.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a01-original-folder.svg@@"
+    },
+    {
+      "id": "original-ribbon",
+      "name_en": "Rising engraved study",
+      "name_zh": "上行印纹",
+      "group": "paper",
+      "file": "a02-original-ribbon.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a02-original-ribbon.svg@@"
+    },
+    {
+      "id": "dossier",
+      "name_en": "Transparent dossier",
+      "name_zh": "透明文件套",
+      "group": "paper",
+      "file": "a03-dossier.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a03-dossier.svg@@"
+    },
+    {
+      "id": "tickets",
+      "name_en": "Layered paper tickets",
+      "name_zh": "纸票叠放",
+      "group": "paper",
+      "file": "a04-tickets.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a04-tickets.svg@@"
+    },
+    {
+      "id": "memo",
+      "name_en": "Ruled memo",
+      "name_zh": "横线便笺",
+      "group": "paper",
+      "file": "a05-memo.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a05-memo.svg@@"
+    },
+    {
+      "id": "proof",
+      "name_en": "Proof card",
+      "name_zh": "印样卡片",
+      "group": "paper",
+      "file": "a06-proof.svg",
+      "category": "paper",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a06-proof.svg@@"
+    },
+    {
+      "id": "rosette",
+      "name_en": "Engraved rosette",
+      "name_zh": "雕线花结",
+      "group": "print",
+      "file": "a07-rosette.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a07-rosette.svg@@"
+    },
+    {
+      "id": "arch",
+      "name_en": "Concentric arch",
+      "name_zh": "同心拱纹",
+      "group": "print",
+      "file": "a08-arch.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a08-arch.svg@@"
+    },
+    {
+      "id": "moire",
+      "name_en": "Overlapping moire",
+      "name_zh": "双圆叠印",
+      "group": "print",
+      "file": "a09-moire.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a09-moire.svg@@"
+    },
+    {
+      "id": "orbits",
+      "name_en": "Orbital engraving",
+      "name_zh": "旋转轨迹",
+      "group": "print",
+      "file": "a10-orbits.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a10-orbits.svg@@"
+    },
+    {
+      "id": "waves",
+      "name_en": "Flowing engraving",
+      "name_zh": "流动波纹",
+      "group": "print",
+      "file": "a11-waves.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a11-waves.svg@@"
+    },
+    {
+      "id": "register",
+      "name_en": "Registered discs",
+      "name_zh": "套印圆盘",
+      "group": "print",
+      "file": "a12-register.svg",
+      "category": "print",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a12-register.svg@@"
+    },
+    {
+      "id": "clips",
+      "name_en": "Linked paper clips",
+      "name_zh": "相连纸夹",
+      "group": "connect",
+      "file": "a13-clips.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a13-clips.svg@@"
+    },
+    {
+      "id": "bands",
+      "name_en": "Woven paper strips",
+      "name_zh": "纸带交织",
+      "group": "connect",
+      "file": "a14-bands.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a14-bands.svg@@"
+    },
+    {
+      "id": "threads",
+      "name_en": "Converging threads",
+      "name_zh": "线束交会",
+      "group": "connect",
+      "file": "a15-threads.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a15-threads.svg@@"
+    },
+    {
+      "id": "rings",
+      "name_en": "Interlocking print rings",
+      "name_zh": "相扣印环",
+      "group": "connect",
+      "file": "a16-rings.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a16-rings.svg@@"
+    },
+    {
+      "id": "bridge",
+      "name_en": "Arched connection",
+      "name_zh": "弧线连接",
+      "group": "connect",
+      "file": "a17-bridge.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a17-bridge.svg@@"
+    },
+    {
+      "id": "intersection",
+      "name_en": "Overlapping fields",
+      "name_zh": "线面交集",
+      "group": "connect",
+      "file": "a18-intersection.svg",
+      "category": "connect",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a18-intersection.svg@@"
+    },
+    {
+      "id": "swatches",
+      "name_en": "Paper swatches",
+      "name_zh": "色纸样本",
+      "group": "compose",
+      "file": "a19-swatches.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a19-swatches.svg@@"
+    },
+    {
+      "id": "tabs",
+      "name_en": "Indexed sheets",
+      "name_zh": "索引叠页",
+      "group": "compose",
+      "file": "a20-tabs.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a20-tabs.svg@@"
+    },
+    {
+      "id": "puzzle",
+      "name_en": "Paper puzzle",
+      "name_zh": "平面拼块",
+      "group": "compose",
+      "file": "a21-puzzle.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a21-puzzle.svg@@"
+    },
+    {
+      "id": "draft",
+      "name_en": "Geometric draft",
+      "name_zh": "几何草图",
+      "group": "compose",
+      "file": "a22-draft.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a22-draft.svg@@"
+    },
+    {
+      "id": "tiles",
+      "name_en": "Engraved tiles",
+      "name_zh": "四格印纹",
+      "group": "compose",
+      "file": "a23-tiles.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a23-tiles.svg@@"
+    },
+    {
+      "id": "measure",
+      "name_en": "Drafting instruments",
+      "name_zh": "绘图量具",
+      "group": "compose",
+      "file": "a24-measure.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a24-measure.svg@@"
+    },
+    {
+      "id": "pinned-notes",
+      "name_en": "Pinned notes",
+      "name_zh": "钉板便签",
+      "group": "compose",
+      "file": "a25-pinned-notes.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a25-pinned-notes.svg@@"
+    },
+    {
+      "id": "envelope",
+      "name_en": "Open envelope",
+      "name_zh": "开启信封",
+      "group": "compose",
+      "file": "a26-envelope.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a26-envelope.svg@@"
+    },
+    {
+      "id": "paper-hills",
+      "name_en": "Layered paper hills",
+      "name_zh": "叠纸山形",
+      "group": "compose",
+      "file": "a27-paper-hills.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a27-paper-hills.svg@@"
+    },
+    {
+      "id": "stamp-impressions",
+      "name_en": "Stamp and impressions",
+      "name_zh": "印章印迹",
+      "group": "compose",
+      "file": "a28-stamp-impressions.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a28-stamp-impressions.svg@@"
+    },
+    {
+      "id": "paper-scissors",
+      "name_en": "Paper scissors",
+      "name_zh": "裁纸剪刀",
+      "group": "compose",
+      "file": "a29-paper-scissors.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a29-paper-scissors.svg@@"
+    },
+    {
+      "id": "tape-roll",
+      "name_en": "Paper tape roll",
+      "name_zh": "纸胶带卷",
+      "group": "compose",
+      "file": "a30-tape-roll.svg",
+      "category": "compose",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/a30-tape-roll.svg@@"
+    }
+  ]
+}

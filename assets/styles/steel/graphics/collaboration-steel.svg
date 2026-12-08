@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="三个不同形态的银灰锻造组件，由同一根朱红色横梁连接">
+<defs>
+ <linearGradient id="cf-face" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#F0F5F7"/><stop offset=".23" stop-color="#CDD7DC"/><stop offset=".55" stop-color="#8E9FA8"/><stop offset=".82" stop-color="#C2CFD6"/><stop offset="1" stop-color="#EDF4F7"/></linearGradient>
+ <linearGradient id="cf-bright" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".42" stop-color="#D7E1E6"/><stop offset=".73" stop-color="#9DAEB8"/><stop offset="1" stop-color="#E9F0F3"/></linearGradient>
+ <linearGradient id="cf-side" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#425762"/><stop offset=".38" stop-color="#788D99"/><stop offset=".72" stop-color="#BFCDD5"/><stop offset="1" stop-color="#627883"/></linearGradient>
+ <linearGradient id="cf-frame" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#F9FCFE"/><stop offset=".32" stop-color="#BAC9D2"/><stop offset=".58" stop-color="#879DAA"/><stop offset=".84" stop-color="#DCE7EC"/><stop offset="1" stop-color="#FCFDFE"/></linearGradient>
+ <linearGradient id="cf-red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F54A40"/><stop offset=".42" stop-color="#E82323"/><stop offset="1" stop-color="#AB111B"/></linearGradient>
+ <linearGradient id="cf-red-side" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F73B32"/><stop offset=".65" stop-color="#D91823"/><stop offset="1" stop-color="#8F0F1A"/></linearGradient>
+ <radialGradient id="cf-shadow"><stop stop-color="#000" stop-opacity=".33"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- A single enamel-red structural rail connects all three components. -->
+<ellipse cx="608" cy="382" rx="520" ry="31" fill="url(#cf-shadow)"/>
+<path d="M116 292L166 264H1082L1032 292Z" fill="#FF5145"/>
+<path d="M116 292H1032V330H116Z" fill="url(#cf-red)"/>
+<path d="M1032 292L1082 264V302L1032 330Z" fill="#AA101B"/>
+<path d="M116 292H1032" stroke="#FF8F78" stroke-width="2"/>
+<path d="M117 329H1032" stroke="#760D18" stroke-width="2"/>
+
+<!-- First component: a broad, bevelled plate with a small recessed red key. -->
+<path d="M112 115L164 80L296 104L263 139Z" fill="url(#cf-bright)"/>
+<path d="M263 139L296 104V257L263 292Z" fill="url(#cf-side)"/>
+<path d="M112 115L263 139V292L112 268Z" fill="url(#cf-face)"/>
+<path d="M112 115L263 139L257 145L119 123V262L112 268Z" fill="#EAF2F6"/>
+<path d="M112 268L263 292L257 282L119 262Z" fill="#667F8D"/>
+<path d="M263 139V292L257 282V145Z" fill="#9CADB6"/>
+<path d="M162 189L234 201V226L162 214Z" fill="#344B58"/>
+<path d="M169 197L230 207V221L169 211Z" fill="url(#cf-red-side)"/>
+<path d="M162 189L234 201L230 206L166 195Z" fill="#F5FBFD"/>
+<path d="M164 80L296 104" stroke="#F5FAFC" stroke-width="1.3" stroke-opacity=".8"/>
+
+<!-- Second component: an open frame, with a true hole and red inner return. -->
+<path d="M548 85H693V262H548ZM584 127V219H659V127Z" fill="#536C7B" fill-rule="evenodd"/>
+<path d="M505 115L548 85H693L650 115Z" fill="url(#cf-bright)"/>
+<path d="M650 115L693 85V262L650 292Z" fill="url(#cf-side)"/>
+<path d="M541 157L584 127V219L541 249Z" fill="url(#cf-red-side)"/>
+<path d="M541 249H616L659 219H584Z" fill="#F43631"/>
+<path d="M541 157H616L659 127H584Z" fill="#7E1520"/>
+<path d="M616 157L659 127V219L616 249Z" fill="#851320"/>
+<path d="M505 115H650L616 157H541Z" fill="url(#cf-bright)"/>
+<path d="M505 115L541 157V249L505 292Z" fill="url(#cf-frame)"/>
+<path d="M650 115V292L616 249V157Z" fill="url(#cf-side)"/>
+<path d="M505 292L541 249H616L650 292Z" fill="url(#cf-frame)"/>
+<path d="M505 115H650L644 121H511V285L505 292Z" fill="#F3F8FB"/>
+<path d="M505 292H650L641 284H514Z" fill="#859BA8"/>
+<path d="M541 157H616L611 162H545V245L541 249Z" fill="#E3EFF5"/>
+<path d="M541 249H616L611 245H545Z" fill="#FF6B57"/>
+
+<!-- Third component: a forward-cut wedge with a red inset along its lower face. -->
+<path d="M921 278L980 109L1024 82L965 251Z" fill="url(#cf-bright)"/>
+<path d="M980 109L1056 129L1100 102L1024 82Z" fill="#D9E5EB"/>
+<path d="M1056 129L1089 294L1133 267L1100 102Z" fill="url(#cf-side)"/>
+<path d="M921 278L980 109L1056 129L1089 294Z" fill="url(#cf-face)"/>
+<path d="M980 109L1008 220L921 278Z" fill="url(#cf-bright)"/>
+<path d="M1008 220L1056 129L1089 294Z" fill="#748A97"/>
+<path d="M921 278L1008 220L1089 294Z" fill="url(#cf-frame)"/>
+<path d="M950 263L1009 234L1055 278L1001 272Z" fill="#2C4350"/>
+<path d="M960 262L1008 241L1042 272L1001 267Z" fill="url(#cf-red-side)"/>
+<path d="M950 263L1009 234L1011 239L957 266Z" fill="#EAF4F8"/>
+<path d="M921 278L980 109L986 112L930 274Z" fill="#F1F7FA"/>
+<path d="M921 278L1089 294L1082 286L930 274Z" fill="#A8BCC7"/>
+<path d="M1024 82L1100 102L1133 267" fill="none" stroke="#E3F0F6" stroke-width="1.2" stroke-opacity=".65"/>
+</svg>

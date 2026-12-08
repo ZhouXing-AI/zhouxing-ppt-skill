@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none"><defs>
+<filter id="w24art-paint" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".036 .049" numOctaves="3" seed="24" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="w24art-wash" x="-14%" y="-14%" width="128%" height="128%"><feTurbulence type="fractalNoise" baseFrequency=".018 .027" numOctaves="3" seed="44" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/><feGaussianBlur stdDeviation=".7"/></filter>
+<filter id="w24art-soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="w24art-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".38 .43" numOctaves="3" seed="71" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .54 0 0 0 0 .48 0 0 0 0 .35 0 0 0 .09 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="w24art-sky" x1="500" y1="100" x2="500" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#d2dfcf"/><stop offset=".48" stop-color="#e6e6c9"/><stop offset="1" stop-color="#f0deb3"/></linearGradient>
+<linearGradient id="w24art-frame" x1="250" y1="140" x2="760" y2="645" gradientUnits="userSpaceOnUse"><stop stop-color="#fff4d9"/><stop offset=".42" stop-color="#e8dac0"/><stop offset="1" stop-color="#cabb9d"/></linearGradient>
+<linearGradient id="w24art-curtain" x1="200" y1="430" x2="400" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#d8ceb3"/><stop offset=".26" stop-color="#f5edd5"/><stop offset=".5" stop-color="#e6dfc6"/><stop offset=".72" stop-color="#fff5db"/><stop offset="1" stop-color="#c9c2a7"/></linearGradient>
+<linearGradient id="w24art-sill" x1="495" y1="638" x2="495" y2="712" gradientUnits="userSpaceOnUse"><stop stop-color="#ecd9b6"/><stop offset=".3" stop-color="#e5ceaa"/><stop offset="1" stop-color="#bca182"/></linearGradient>
+<linearGradient id="w24art-cloth" x1="360" y1="738" x2="700" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#e7e4cd"/><stop offset=".55" stop-color="#c7ceaf"/><stop offset="1" stop-color="#aeb998"/></linearGradient>
+<linearGradient id="w24art-pot" x1="729" y1="590" x2="875" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#c58d6f"/><stop offset=".34" stop-color="#e0b495"/><stop offset=".65" stop-color="#d7a686"/><stop offset="1" stop-color="#b38064"/></linearGradient>
+<linearGradient id="w24art-cup" x1="564" y1="741" x2="729" y2="785" gradientUnits="userSpaceOnUse"><stop stop-color="#c7c9ad"/><stop offset=".28" stop-color="#fff0cc"/><stop offset=".58" stop-color="#f1e5c5"/><stop offset="1" stop-color="#acb69a"/></linearGradient>
+<linearGradient id="w24art-page-left" x1="191" y1="786" x2="381" y2="855" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d1"/><stop offset=".72" stop-color="#eee1c1"/><stop offset="1" stop-color="#c5b390"/></linearGradient>
+<linearGradient id="w24art-page-right" x1="381" y1="855" x2="570" y2="802" gradientUnits="userSpaceOnUse"><stop stop-color="#b9ab88"/><stop offset=".14" stop-color="#e9d8b7"/><stop offset=".64" stop-color="#fff0ce"/><stop offset="1" stop-color="#e5d4b1"/></linearGradient>
+<clipPath id="w24art-window-clip"><circle cx="506" cy="374" r="270"/></clipPath>
+<clipPath id="w24art-book-left"><path d="M178 759Q284 726 385 778L376 880Q264 832 157 859Z"/></clipPath>
+<clipPath id="w24art-book-right"><path d="M385 778Q470 736 562 761L606 852Q478 832 376 880Z"/></clipPath>
+</defs>
+<!-- A small garden beyond a round, hand-painted wooden window. -->
+<path d="M147 714C252 675 376 701 475 686 653 660 836 693 892 748 944 808 836 877 680 896 497 923 298 893 169 840 76 802 75 747 147 714Z" fill="#c4c5a6" opacity=".16" filter="url(#w24art-wash)"/>
+<circle cx="506" cy="374" r="291" fill="#b4b69a" opacity=".16" filter="url(#w24art-soft)"/>
+<circle cx="506" cy="374" r="287" fill="url(#w24art-frame)" stroke="#c7b89c" stroke-width="1.5" filter="url(#w24art-paint)"/>
+<g clip-path="url(#w24art-window-clip)">
+<circle cx="506" cy="374" r="270" fill="url(#w24art-sky)"/>
+<circle cx="626" cy="236" r="57" fill="#f8e4ac" opacity=".67" filter="url(#w24art-wash)"/>
+<circle cx="626" cy="236" r="73" fill="#f3dfaa" opacity=".18" filter="url(#w24art-soft)"/>
+<path d="M193 441C288 345 346 378 433 427 513 346 596 366 676 412 727 357 812 394 846 440V687H193Z" fill="#bbc7a6" opacity=".7" filter="url(#w24art-wash)"/>
+<path d="M200 492C322 426 405 451 485 490 584 436 678 454 802 484L829 675H199Z" fill="#9eaf90" opacity=".58" filter="url(#w24art-wash)"/>
+<path d="M480 477C447 518 474 552 517 568S565 614 532 657L622 675C641 627 586 588 548 569S505 518 522 481Z" fill="#ebe0b9" opacity=".8" filter="url(#w24art-wash)"/>
+<path d="M273 437C309 421 348 430 381 442M579 440C627 419 676 435 712 441" stroke="#e8e6c5" stroke-width="9" stroke-linecap="round" opacity=".33" filter="url(#w24art-soft)"/>
+<g fill="none" stroke="#98aa8a" stroke-linecap="round" opacity=".48"><path d="M363 486V352m0 42-31-30m31 54 32-37M672 485V367m0 40 28-25m-28 52-29-27" stroke-width="5"/></g>
+<path d="M262 148C347 110 410 103 446 111L317 608 262 619Z" fill="#fff5dc" opacity=".22"/>
+<path d="m618 112 38 17-159 514-33-1Z" fill="#fff6d8" opacity=".16"/>
+<circle cx="506" cy="374" r="270" fill="#c6b895" filter="url(#w24art-grain)" opacity=".22"/>
+</g>
+<circle cx="506" cy="374" r="271" stroke="#b5ad90" stroke-width="3" opacity=".72" filter="url(#w24art-paint)"/>
+<circle cx="506" cy="374" r="282" stroke="#fff8e1" stroke-width="3.2" opacity=".74"/>
+<path d="M506 105V646M237 374H777" stroke="#c3b498" stroke-width="17" filter="url(#w24art-paint)"/>
+<path d="M503 105V643M238 370H773" stroke="#f7ead1" stroke-width="11" filter="url(#w24art-paint)"/>
+<path d="M498 113V637M247 367H766" stroke="#fff5dd" stroke-width="2" opacity=".78"/>
+<path d="M261 259C293 173 375 117 465 105" fill="none" stroke="#fff9e7" stroke-width="3.5" stroke-linecap="round" opacity=".75"/>
+<!-- Linen curtain, gathered at the side rather than a hard rectangular backdrop. -->
+<path d="M228 161C262 134 300 120 346 120 333 253 332 361 352 457 355 510 332 570 323 656 291 648 253 658 213 646 233 514 242 428 235 337 224 264 224 209 228 161Z" fill="url(#w24art-curtain)" stroke="#d3c8ad" stroke-width="1.2" filter="url(#w24art-paint)"/>
+<path d="M253 150C248 305 270 378 263 503L239 648M281 138C261 293 290 411 285 512L269 650M312 128C286 274 314 404 314 506L301 652" fill="none" stroke="#b6b39a" stroke-width="2" opacity=".35"/>
+<path d="M270 150C258 260 286 412 275 490M302 139C281 284 314 415 302 495" fill="none" stroke="#fff8e2" stroke-width="8" opacity=".42" filter="url(#w24art-soft)"/>
+<path d="M236 457q55 17 115 1l-2 22q-63 4-115-5Z" fill="#d3b68f" stroke="#c3a781" stroke-width="1" filter="url(#w24art-paint)"/>
+<path d="M330 472c25-10 34-3 29 7-8 8-24 1-29-7Zm0 1c15 13 7 33-1 28-10-6-7-22 1-28Zm2 6 17 40m-20-38-5 38" stroke="#af916c" stroke-width="2.2" stroke-linecap="round"/>
+<!-- Deep windowsill, a readable material edge and soft light on linen. -->
+<path d="m181 645 645-1 31 28-689 1Z" fill="#f0ddba" stroke="#c4ae8c" stroke-width="1.2" filter="url(#w24art-paint)"/>
+<path d="m168 672 688-1-4 30-679 3Z" fill="url(#w24art-sill)" stroke="#c2aa86" stroke-width="1.2" filter="url(#w24art-paint)"/>
+<path d="m182 678 655-1m-638 17 623-2" stroke="#bca183" stroke-width="1" opacity=".38"/>
+<path d="M185 704C315 714 436 710 578 704 675 697 778 706 852 710L911 846C774 883 619 878 494 897 359 886 234 886 130 850Z" fill="url(#w24art-cloth)" opacity=".85" filter="url(#w24art-wash)"/>
+<path d="M247 711C263 766 242 817 223 865M349 711C367 780 349 842 337 884M706 708C711 759 742 815 768 875M795 710C800 766 827 822 850 859" stroke="#93a183" stroke-width="2" opacity=".27"/>
+<path d="M286 718C309 786 286 844 291 879M667 718C667 768 699 836 710 881" stroke="#f4ecd4" stroke-width="10" opacity=".24" filter="url(#w24art-soft)"/>
+<path d="M151 849C270 873 369 870 493 886 639 867 790 875 894 846" stroke="#9da98b" stroke-width="1.8" stroke-dasharray="4 5" opacity=".53"/>
+<!-- A plant reaches towards the light. -->
+<g filter="url(#w24art-paint)">
+<path d="M798 605C789 522 804 434 782 339M796 553C742 518 728 460 712 410M799 497C851 460 871 413 872 363" stroke="#8b9c73" stroke-width="5" stroke-linecap="round"/>
+<path d="M791 403C752 397 736 370 747 347 778 354 797 373 791 403Z" fill="#a8b58b" stroke="#91a075" stroke-width="1.1"/>
+<path d="M788 371C813 346 817 318 800 299 779 317 775 344 788 371Z" fill="#bbc49b" stroke="#98a77b" stroke-width="1.1"/>
+<path d="M798 461C827 438 835 412 822 392 794 406 785 432 798 461Z" fill="#95a67b" stroke="#7d9166" stroke-width="1.1"/>
+<path d="M797 504C758 494 734 469 744 447 775 448 798 469 797 504Z" fill="#c1c8a0" stroke="#9cab7e" stroke-width="1.1"/>
+<path d="M764 524C729 535 702 520 698 498 727 488 753 502 764 524Z" fill="#98ab7f" stroke="#80966b" stroke-width="1.1"/>
+<path d="M735 474C745 443 732 419 710 413 695 439 712 464 735 474Z" fill="#b3bf94" stroke="#94a77a" stroke-width="1.1"/>
+<path d="M718 432C687 434 669 416 672 395 699 391 718 407 718 432Z" fill="#c6cba4" stroke="#a6b186" stroke-width="1"/>
+<path d="M832 464C869 468 895 448 893 424 863 422 839 440 832 464Z" fill="#acba90" stroke="#8d9f73" stroke-width="1.1"/>
+<path d="M859 423C837 401 841 378 860 365 883 384 876 411 859 423Z" fill="#c1cba3" stroke="#9cae80" stroke-width="1.1"/>
+<path d="M873 382C898 370 906 347 894 329 870 338 863 360 873 382Z" fill="#9dac80" stroke="#84966a" stroke-width="1.1"/>
+<path d="M800 566C837 566 856 547 851 526 821 524 802 542 800 566Z" fill="#b7c198" stroke="#96a67a" stroke-width="1.1"/>
+<path d="M741 586l17 77q41 21 89-1l18-77Z" fill="url(#w24art-pot)" stroke="#b88d6d" stroke-width="1.4"/>
+<ellipse cx="803" cy="585" rx="63" ry="17" fill="#e0b899" stroke="#bd9272" stroke-width="1.4"/>
+<ellipse cx="803" cy="585" rx="51" ry="10" fill="#897b5b"/>
+<path d="M800 587v-24" stroke="#94a276" stroke-width="5"/>
+<path d="M739 585v14q63 23 128-1v-14" fill="url(#w24art-pot)" stroke="#c49877" stroke-width="1.4"/>
+<path d="m759 611 10 39" stroke="#f3d3ae" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+<path d="M768 663q34 13 71-1" stroke="#b28465" stroke-width="1.5" opacity=".6"/>
+</g>
+<path d="m752 354 35 43m10-34 6-55m-5 145 21-49m-25 92-42-40m4 68-48-19m25-41-18-44m-3 10-30-29m166 59 40-29m-26-16 1-43m13 9 18-43m-86 223 43-27" stroke="#e2e4bd" stroke-width="1.6" stroke-linecap="round" opacity=".58"/>
+<!-- An open book carries pencil-like lines rather than readable baked-in copy. -->
+<path d="M166 776Q275 744 385 796 474 752 574 776L616 866Q475 846 375 897 267 850 148 875Z" fill="#a58665" opacity=".23" filter="url(#w24art-soft)"/>
+<path d="M172 772Q277 739 385 790 474 747 568 773L613 861Q480 842 376 892 264 845 150 871Z" fill="#b3b797" stroke="#98a184" stroke-width="1.5" filter="url(#w24art-paint)"/>
+<path d="M174 766Q284 733 385 783 472 741 565 766L609 856Q480 838 376 887 264 840 153 866Z" fill="#eadbb8" stroke="#bda886" stroke-width="1"/>
+<path d="M178 759Q284 726 385 778L376 880Q264 832 157 859Z" fill="url(#w24art-page-left)" stroke="#c6b18e" stroke-width="1" filter="url(#w24art-paint)"/>
+<path d="M385 778Q470 736 562 761L606 852Q478 832 376 880Z" fill="url(#w24art-page-right)" stroke="#c6b18e" stroke-width="1" filter="url(#w24art-paint)"/>
+<g clip-path="url(#w24art-book-left)" stroke="#b19b78" stroke-width="1.4" opacity=".42"><path d="M196 775Q272 753 359 789M192 786Q272 764 358 800M189 798Q272 775 357 811M185 810Q271 787 356 823M183 821Q269 799 355 834M179 833Q268 810 354 845"/></g>
+<g clip-path="url(#w24art-book-right)" stroke="#b29d79" stroke-width="1.4" opacity=".43"><path d="M410 787Q473 765 550 779M409 798Q478 777 554 790M408 810Q481 788 560 801M407 821Q482 800 565 813M406 833Q485 810 569 823M405 844Q487 822 574 834"/></g>
+<path d="M385 779q-11 49-9 101" stroke="#ac9977" stroke-width="2.3" opacity=".62"/>
+<path d="m427 844 7 49 10-8 8 7-9-52Z" fill="#b78f78" stroke="#9d7c65" stroke-width=".8" opacity=".86"/>
+<path d="M168 863Q267 841 373 885M386 886Q484 844 604 860" stroke="#fff0ce" stroke-width="1.2" opacity=".7"/>
+<!-- Ceramic cup and saucer, soft tea wash and a small spoon. -->
+<ellipse cx="654" cy="816" rx="115" ry="25" fill="#8d9277" opacity=".14" filter="url(#w24art-soft)"/>
+<ellipse cx="652" cy="805" rx="107" ry="27" fill="#d6d5b6" stroke="#b5b596" stroke-width="1.2" filter="url(#w24art-paint)"/>
+<ellipse cx="652" cy="800" rx="96" ry="22" fill="#f3e8c8" stroke="#cbc4a2" stroke-width="1.1"/>
+<ellipse cx="649" cy="798" rx="69" ry="12" stroke="#b9be9d" stroke-width="1.5" opacity=".55"/>
+<path d="M713 720C766 708 775 768 730 779L708 777l2-13c30 8 46-25 22-30-7-1-14 0-21 3Z" fill="#d9dcc0" stroke="#aeb89a" stroke-width="1.5" filter="url(#w24art-paint)"/>
+<path d="M719 728c34-7 39 32 9 40" stroke="#f7efd6" stroke-width="3.3" opacity=".73"/>
+<path d="M573 714C578 758 592 790 611 799 640 811 681 805 699 788 713 770 719 743 722 714Z" fill="url(#w24art-cup)" stroke="#b7bea0" stroke-width="1.4" filter="url(#w24art-paint)"/>
+<ellipse cx="647" cy="714" rx="75" ry="24" fill="#f7edd0" stroke="#b7bd9e" stroke-width="1.5"/>
+<ellipse cx="647" cy="715" rx="63" ry="17" fill="#c9aa6e" stroke="#c4b17d" stroke-width="1"/>
+<path d="M592 711C621 697 660 698 692 713" stroke="#e9cd91" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<path d="M588 738C592 762 599 782 613 790" stroke="#fff6db" stroke-width="6" stroke-linecap="round" opacity=".66"/>
+<path d="M613 799q34 11 65-1" stroke="#a5b092" stroke-width="2" opacity=".62"/>
+<path d="M617 680c-11-17 13-30 2-47m42 45c-11-17 12-28 3-45" fill="none" stroke="#aeb49b" stroke-width="2.4" stroke-linecap="round" opacity=".48"/>
+<path d="m724 833 92-19" stroke="#b09b76" stroke-width="4" stroke-linecap="round"/><ellipse cx="824" cy="811" rx="18" ry="8" transform="rotate(-13 824 811)" fill="#d4c4a3" stroke="#b3a281" stroke-width="1.3"/><path d="m735 828 72-15" stroke="#f5e6c5" stroke-width="1.2" opacity=".72"/>
+</svg>

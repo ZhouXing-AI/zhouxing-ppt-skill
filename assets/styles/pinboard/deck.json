@@ -1,0 +1,27 @@
+{
+  "title": "Make space for ideas",
+  "subtitle": "",
+  "download_name": "Make space for ideas.html",
+  "style": "pinboard",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "PinboardDisplay",
+      "weight": "800",
+      "style": "normal",
+      "file": "fonts/PinboardDisplay-800.woff2"
+    },
+    {
+      "family": "PinboardSans",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/PinboardSans.woff2"
+    },
+    {
+      "family": "PinboardMono",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/PinboardMono.ttf"
+    }
+  ]
+}

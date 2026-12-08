@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><filter id="paper-grain-15" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="79" result="noise" /><feColorMatrix in="noise" type="saturate" values="0" /><feComponentTransfer><feFuncR type="linear" slope=".09" intercept=".91" /><feFuncG type="linear" slope=".09" intercept=".91" /><feFuncB type="linear" slope=".09" intercept=".91" /></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply" result="paper" /><feComposite in="paper" in2="SourceGraphic" operator="in" /></filter>
+<filter id="sleeve-contact-15" x="-4%" y="-6%" width="108%" height="116%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#4d5946" flood-opacity=".12" /></filter>
+<linearGradient id="sleeve-edge-15" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f9fbf5" stop-opacity=".66" /><stop offset=".40" stop-color="#a5ae9c" stop-opacity=".13" /><stop offset="1" stop-color="#fff" stop-opacity=".38" /></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="#e8e5dc" filter="url(#paper-grain-15)"/>
+<!-- The transparent sleeve is confined to the sheet edges, clear of quantitative marks. -->
+<g filter="url(#sleeve-contact-15)">
+<path d="M73 264L1527 260L1533 860L76 864Z" fill="#f1f3e9" fill-opacity=".4" stroke="#afb6a6" stroke-opacity=".75" stroke-width="1"/>
+<path d="M139 270L1515 270L1518 848L139 850Z" fill="#f4f0e7" filter="url(#paper-grain-15)"/>
+<path d="M82 281L126 281L128 852L84 854Z" fill="url(#sleeve-edge-15)"/>
+<path d="M81 269L1521 266M132 282V852M1522 275L1525 853" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
+</g></svg>

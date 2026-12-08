@@ -1,0 +1,280 @@
+{
+  "theme": {
+    "en": "Warm",
+    "zh": "暖意"
+  },
+  "style": "warm",
+  "title": "Warm",
+  "assets": [
+    {
+      "id": "warm-tea",
+      "name_zh": "暖茶与心意",
+      "name_en": "A Cup of Kindness",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-tea.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-tea.svg@@"
+    },
+    {
+      "id": "warm-letter",
+      "name_zh": "一封暖意",
+      "name_en": "A Warm Letter",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-letter.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-letter.svg@@"
+    },
+    {
+      "id": "warm-bouquet",
+      "name_zh": "安静的心意",
+      "name_en": "Quiet Kindness",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-bouquet.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-bouquet.svg@@"
+    },
+    {
+      "id": "warm-lamplight",
+      "name_zh": "灯下小憩",
+      "name_en": "A Quiet Corner",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-lamplight.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-lamplight.svg@@"
+    },
+    {
+      "id": "warm-window",
+      "name_zh": "靠窗小憩",
+      "name_en": "A Moment by the Window",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-window.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-window.svg@@"
+    },
+    {
+      "id": "warm-kindness",
+      "name_zh": "温暖相伴",
+      "name_en": "Warmth to Take Home",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-kindness.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-kindness.svg@@"
+    },
+    {
+      "id": "warm-reading",
+      "name_zh": "书页与眼镜",
+      "name_en": "Reading Hours",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-reading.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-reading.svg@@"
+    },
+    {
+      "id": "warm-candle",
+      "name_zh": "烛火与晚安",
+      "name_en": "A Quiet Evening",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-candle.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-candle.svg@@"
+    },
+    {
+      "id": "warm-garden",
+      "name_zh": "浇水与新叶",
+      "name_en": "A Little Garden",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-garden.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-garden.svg@@"
+    },
+    {
+      "id": "warm-breakfast",
+      "name_zh": "面包与果酱",
+      "name_en": "A Slow Breakfast",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-breakfast.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-breakfast.svg@@"
+    },
+    {
+      "id": "warm-teapot",
+      "name_zh": "一壶暖茶",
+      "name_en": "Tea to Share",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-teapot.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-teapot.svg@@"
+    },
+    {
+      "id": "warm-knitting",
+      "name_zh": "一篮手作",
+      "name_en": "Made with Care",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-knitting.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-knitting.svg@@"
+    },
+    {
+      "id": "warm-journal",
+      "name_zh": "手账与心事",
+      "name_en": "Words to Keep",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-journal.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-journal.svg@@"
+    },
+    {
+      "id": "warm-picnic",
+      "name_zh": "周末野餐",
+      "name_en": "A Gentle Weekend",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-picnic.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-picnic.svg@@"
+    },
+    {
+      "id": "warm-radio",
+      "name_zh": "电台与午后",
+      "name_en": "An Afternoon Tune",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-radio.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-radio.svg@@"
+    },
+    {
+      "id": "warm-clock",
+      "name_zh": "慢一点的早晨",
+      "name_en": "An Unhurried Morning",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-clock.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-clock.svg@@"
+    },
+    {
+      "id": "warm-baking",
+      "name_zh": "刚出炉的心意",
+      "name_en": "Fresh from the Oven",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-baking.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-baking.svg@@"
+    },
+    {
+      "id": "warm-fruit",
+      "name_zh": "一碗当季",
+      "name_en": "Something in Season",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-fruit.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-fruit.svg@@"
+    },
+    {
+      "id": "warm-parcel",
+      "name_zh": "为你打包",
+      "name_en": "Wrapped for You",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-parcel.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-parcel.svg@@"
+    },
+    {
+      "id": "warm-winter",
+      "name_zh": "围巾与冬日",
+      "name_en": "Warm on the Way",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-winter.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-winter.svg@@"
+    },
+    {
+      "id": "warm-birdhouse",
+      "name_zh": "枝头的来信",
+      "name_en": "A Garden Visitor",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-birdhouse.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-birdhouse.svg@@"
+    },
+    {
+      "id": "warm-rain",
+      "name_zh": "雨天也温柔",
+      "name_en": "A Gentle Rain",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-rain.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-rain.svg@@"
+    },
+    {
+      "id": "warm-wildflowers",
+      "name_zh": "瓶中的小花园",
+      "name_en": "Flowers on the Table",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-wildflowers.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-wildflowers.svg@@"
+    },
+    {
+      "id": "warm-memories",
+      "name_zh": "把瞬间收好",
+      "name_en": "Little Memories",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-memories.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-memories.svg@@"
+    },
+    {
+      "id": "warm-cake",
+      "name_zh": "为你庆祝",
+      "name_en": "A Small Celebration",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-cake.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-cake.svg@@"
+    },
+    {
+      "id": "warm-telephone",
+      "name_zh": "打个电话回家",
+      "name_en": "A Call Home",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-telephone.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-telephone.svg@@"
+    },
+    {
+      "id": "warm-soup",
+      "name_zh": "一锅热汤",
+      "name_en": "A Pot of Soup",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-soup.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-soup.svg@@"
+    },
+    {
+      "id": "warm-door",
+      "name_zh": "欢迎回家",
+      "name_en": "Welcome Home",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-door.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-door.svg@@"
+    },
+    {
+      "id": "warm-cat",
+      "name_zh": "打盹的猫",
+      "name_en": "An Afternoon Nap",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-cat.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-cat.svg@@"
+    },
+    {
+      "id": "warm-guitar",
+      "name_zh": "为你弹一首",
+      "name_en": "A Song for You",
+      "group": "objects",
+      "category": "objects",
+      "file": "warm-guitar.svg",
+      "data_url": "data:image/svg+xml;base64,@@zx:b64:graphics/warm-guitar.svg@@"
+    }
+  ]
+}

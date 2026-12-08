@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 850" role="img" aria-label="倾斜的银灰锻造方框，朱红内壁围合通透的中央开口">
+<defs>
+ <linearGradient id="st-top" x1="280" y1="111" x2="503" y2="311" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".24" stop-color="#DDE3E6"/><stop offset=".48" stop-color="#8E9A9F"/><stop offset=".7" stop-color="#B8C2C7"/><stop offset="1" stop-color="#EDF2F4"/></linearGradient>
+ <linearGradient id="st-left" x1="160" y1="293" x2="315" y2="347" gradientUnits="userSpaceOnUse"><stop stop-color="#64727B"/><stop offset=".25" stop-color="#A9B6BD"/><stop offset=".56" stop-color="#F2F6F8"/><stop offset=".75" stop-color="#CFD7DB"/><stop offset="1" stop-color="#87959E"/></linearGradient>
+ <linearGradient id="st-right" x1="473" y1="439" x2="618" y2="459" gradientUnits="userSpaceOnUse"><stop stop-color="#EFF4F7"/><stop offset=".17" stop-color="#C3CED3"/><stop offset=".4" stop-color="#667781"/><stop offset=".69" stop-color="#BAC8D0"/><stop offset="1" stop-color="#F4F7F8"/></linearGradient>
+ <linearGradient id="st-bottom" x1="253" y1="490" x2="467" y2="661" gradientUnits="userSpaceOnUse"><stop stop-color="#DFE8EC"/><stop offset=".3" stop-color="#9BA9B1"/><stop offset=".56" stop-color="#EEF3F5"/><stop offset=".75" stop-color="#B7C4CB"/><stop offset="1" stop-color="#65757F"/></linearGradient>
+ <linearGradient id="st-outer-top" x1="272" y1="85" x2="639" y2="222" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F8FA"/><stop offset=".35" stop-color="#C1CDD3"/><stop offset=".58" stop-color="#8B9CA7"/><stop offset="1" stop-color="#B3C1C9"/></linearGradient>
+ <linearGradient id="st-outer-right" x1="567" y1="396" x2="672" y2="422" gradientUnits="userSpaceOnUse"><stop stop-color="#1F2D36"/><stop offset=".25" stop-color="#40535F"/><stop offset=".63" stop-color="#91A1AB"/><stop offset=".88" stop-color="#4C5F6A"/><stop offset="1" stop-color="#1C2C35"/></linearGradient>
+ <linearGradient id="st-red-left" x1="260" y1="322" x2="358" y2="351" gradientUnits="userSpaceOnUse"><stop stop-color="#F4493D"/><stop offset=".28" stop-color="#E82323"/><stop offset=".76" stop-color="#A50C16"/><stop offset="1" stop-color="#740A13"/></linearGradient>
+ <linearGradient id="st-red-bottom" x1="361" y1="446" x2="380" y2="544" gradientUnits="userSpaceOnUse"><stop stop-color="#8D0A14"/><stop offset=".27" stop-color="#DA161E"/><stop offset=".72" stop-color="#F0302E"/><stop offset="1" stop-color="#FF5547"/></linearGradient>
+ <linearGradient id="st-rim" x1="197" y1="187" x2="567" y2="614" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".36" stop-color="#DAE5EB"/><stop offset=".64" stop-color="#8A9DA8"/><stop offset="1" stop-color="#EAF4F8"/></linearGradient>
+ <radialGradient id="st-shadow"><stop stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="420" cy="758" rx="253" ry="35" fill="url(#st-shadow)"/>
+<g transform="rotate(4 400 385)">
+ <!-- The aperture is an actual hole; no dark fill or bitmap sits behind it. -->
+ <path d="M310 70L690 205L625 600L235 465ZM367 171L326 408L537 482L576 245Z" fill="#40505B" fill-rule="evenodd"/>
+ <!-- Depth planes on the upper and right outside edges. -->
+ <path d="M240 120L310 70L690 205L620 255Z" fill="url(#st-outer-top)"/>
+ <path d="M620 255L690 205L625 600L555 650Z" fill="url(#st-outer-right)"/>
+ <path d="M165 515L235 465L625 600L555 650Z" fill="#60717C"/>
+ <!-- Enamel-red inner walls recede toward the rear opening. -->
+ <path d="M297 226L256 463L326 408L367 171Z" fill="url(#st-red-left)"/>
+ <path d="M256 463L467 537L537 482L326 408Z" fill="url(#st-red-bottom)"/>
+ <path d="M297 226L367 171L576 245L506 300Z" fill="#8F0C14"/>
+ <path d="M506 300L576 245L537 482L467 537Z" fill="#780C14"/>
+ <!-- Four broad machined silver faces, each with its own light direction. -->
+ <path d="M240 120L620 255L506 300L297 226Z" fill="url(#st-top)"/>
+ <path d="M620 255L555 650L467 537L506 300Z" fill="url(#st-right)"/>
+ <path d="M555 650L165 515L256 463L467 537Z" fill="url(#st-bottom)"/>
+ <path d="M165 515L240 120L297 226L256 463Z" fill="url(#st-left)"/>
+ <!-- Narrow bevels sharpen the silhouette without adding surface clutter. -->
+ <path d="M240 120L620 255L611 262L247 133L179 507L165 515Z" fill="url(#st-rim)"/>
+ <path d="M620 255L555 650L548 635L611 262Z" fill="#D7E2E8"/>
+ <path d="M555 650L165 515L179 507L548 635Z" fill="#869AA6"/>
+ <path d="M297 226L506 300L500 307L300 237L263 457L256 463Z" fill="#F4F9FC"/>
+ <path d="M506 300L467 537L460 526L500 307Z" fill="#526874"/>
+ <path d="M256 463L467 537L460 526L263 457Z" fill="#C7D5DD"/>
+ <!-- One crisp red return highlights the thickness at the lower inner edge. -->
+ <path d="M263 457L460 526L469 520L271 451Z" fill="#FF6B59"/>
+ <path d="M310 70L690 205L625 600" fill="none" stroke="#DCE7EE" stroke-opacity=".48" stroke-width="1.4"/>
+ <path d="M247 133L611 262M179 507L548 635" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="1.2"/>
+</g>
+</svg>

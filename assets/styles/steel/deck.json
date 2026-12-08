@@ -1,0 +1,27 @@
+{
+  "title": "Shape ideas into impact",
+  "subtitle": "",
+  "download_name": "Shape ideas into impact.html",
+  "style": "steel",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "SteelSans",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/SteelSans.ttf"
+    },
+    {
+      "family": "SteelMono",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/SteelMono.ttf"
+    },
+    {
+      "family": "SteelCJK",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/SteelCJK.woff2"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260"><defs>
+<linearGradient id="cn-top" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#FAFCFD"/><stop offset=".36" stop-color="#C5CFD4"/><stop offset=".63" stop-color="#9AA7AE"/><stop offset="1" stop-color="#E7EDF0"/></linearGradient>
+<linearGradient id="cn-front" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#DCE4E8"/><stop offset=".23" stop-color="#FAFCFD"/><stop offset=".53" stop-color="#B0BDC4"/><stop offset="1" stop-color="#81929D"/></linearGradient>
+<linearGradient id="cn-side" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#445760"/><stop offset=".5" stop-color="#AABAC3"/><stop offset=".72" stop-color="#D8E3E9"/><stop offset="1" stop-color="#6D818E"/></linearGradient>
+<linearGradient id="cn-red" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#FF5A4E"/><stop offset=".36" stop-color="#E82323"/><stop offset="1" stop-color="#9A1019"/></linearGradient>
+<radialGradient id="cn-shadow"><stop stop-color="#17242C" stop-opacity=".19"/><stop offset="1" stop-color="#17242C" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="183" cy="222" rx="112" ry="12" fill="url(#cn-shadow)"/><g transform="rotate(-7 180 130)">
+<!-- Two complementary stepped forms meet along an enamel-red key. -->
+<path d="M72 83L106 62L176 93L176 128L205 141L205 184L170 205L105 176L105 134L72 119Z" fill="url(#cn-side)"/>
+<path d="M72 83L106 62L176 93L142 114Z" fill="url(#cn-top)"/>
+<path d="M72 83L142 114L142 151L170 164L170 205L105 176L105 134L72 119Z" fill="url(#cn-front)"/>
+<path d="M142 114L176 93L176 128L205 141L170 164L142 151Z" fill="url(#cn-side)"/>
+<path d="M147 151L180 131L201 141L169 160Z" fill="url(#cn-red)"/>
+<path d="M170 164L205 141L205 184L170 205Z" fill="url(#cn-red)"/>
+<path d="M170 164L205 141L205 146L175 166L175 199L170 205Z" fill="#FF6557"/>
+<path d="M201 60L272 92L289 121L289 163L220 197L189 183L189 143L220 128L220 102L201 93Z" fill="url(#cn-side)"/>
+<path d="M201 60L272 92L239 114L171 82Z" fill="url(#cn-top)"/>
+<path d="M171 82L239 114L239 153L220 162L220 197L189 183L189 143L208 134L208 109L171 94Z" fill="url(#cn-front)"/>
+<path d="M239 114L272 92L289 121L289 163L220 197L220 162L239 153Z" fill="url(#cn-side)"/>
+<path d="M189 143L208 134L208 109L171 94L171 88L215 107L215 139L195 149L195 181L189 183Z" fill="url(#cn-red)"/>
+<path d="M72 83L142 114M171 82L239 114L239 153" fill="none" stroke="#FFFFFF" stroke-opacity=".83" stroke-width="1.4"/>
+<path d="M105 176L170 205M220 197L289 163" fill="none" stroke="#D6E4EB" stroke-opacity=".7" stroke-width="1.2"/>
+</g></svg>
