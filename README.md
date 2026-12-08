@@ -63,7 +63,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读。适合关怀、服务、社区、教育、团队文化。
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
-<img src="assets/styles/warm/previews/slide-12.webp" alt="Warm page 12" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
+<img src="assets/styles/warm/previews/slide-27.webp" alt="Warm page 27" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
 
 ### [3、Overprint · 叠印](references/overprint.md)
 

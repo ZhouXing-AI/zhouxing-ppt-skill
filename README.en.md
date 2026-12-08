@@ -63,7 +63,7 @@ Cool grey paper, ink black and one vermilion accent; bold headlines beside machi
 Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts. For care, service, community, education and team culture.
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
-<img src="assets/styles/warm/previews/slide-12.webp" alt="Warm page 12" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
+<img src="assets/styles/warm/previews/slide-27.webp" alt="Warm page 27" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
 
 ### [3. Overprint](references/overprint.md)
 
