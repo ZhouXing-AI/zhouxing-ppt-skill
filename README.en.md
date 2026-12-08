@@ -51,35 +51,35 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ## Themes
 
-### 1. [Steel](references/steel.md)
+### [1. Steel](references/steel.md)
 
 Cool grey paper, ink black and one vermilion accent; bold headlines beside machined silver sculptures; flat, precise charts. For project reviews, proposals and design retrospectives.
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
 <img src="assets/styles/steel/previews/slide-15.webp" alt="Steel page 15" width="32%" /> <img src="assets/styles/steel/previews/slide-24.webp" alt="Steel page 24" width="32%" /> <img src="assets/styles/steel/previews/slide-30.webp" alt="Steel page 30" width="32%" />
 
-### 2. [Warm](references/warm.md)
+### [2. Warm](references/warm.md)
 
 Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts. For care, service, community, education and team culture.
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-09.webp" alt="Warm page 9" width="32%" />
 <img src="assets/styles/warm/previews/slide-12.webp" alt="Warm page 12" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-30.webp" alt="Warm page 30" width="32%" />
 
-### 3. [Overprint](references/overprint.md)
+### [3. Overprint](references/overprint.md)
 
 Two-colour overprinting on cream paper: condensed poster headlines, paper grain, zine layouts and fine engraved rosettes. For publishing, content strategy, events, brand work and research releases.
 
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
-### 4. [Pinboard](references/pinboard.md)
+### [4. Pinboard](references/pinboard.md)
 
 Warm paper and moss green: print textures, sticky notes and tape collage, and the widest range of charts. For workshops, co-creation sessions, retrospectives and research findings.
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
 <img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-16.webp" alt="Pinboard page 16" width="32%" /> <img src="assets/styles/pinboard/previews/slide-30.webp" alt="Pinboard page 30" width="32%" />
 
-### 5. [Assembly](references/assembly.md)
+### [5. Assembly](references/assembly.md)
 
 Warm paper and vermilion: technical structure drawings, serif headlines and multi-dimensional charts. For methods, system design, process improvement and research analysis.
 
