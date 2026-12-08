@@ -83,8 +83,8 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 暖纸与朱红：技术结构插画、衬线标题、多维图表。适合方法论、系统设计、流程改进、研究分析。
 
-<img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-11.webp" alt="Assembly page 11" width="32%" />
-<img src="assets/styles/assembly/previews/slide-18.webp" alt="Assembly page 18" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-30.webp" alt="Assembly page 30" width="32%" />
+<img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
+<img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
 
 截图是英文样稿；每套也有同样 30 页的中文样稿。
 
