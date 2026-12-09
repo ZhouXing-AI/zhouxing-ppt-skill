@@ -1,6 +1,6 @@
 <div align="center">
 
-中文 &nbsp;|&nbsp; [English](README.en.md)
+<img src="assets/readme/lang-zh-on.svg" alt="中文（当前）" height="36" />&nbsp;&nbsp;<a href="README.en.md"><img src="assets/readme/lang-en-off.svg" alt="English" height="36" /></a>
 
 </div>
 
@@ -10,6 +10,7 @@
 
 ## 功能
 
+- **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），Claude Code、Codex、Cursor（现名 Grok Build）、Gemini CLI、GitHub Copilot，以及豆包工作、WorkBuddy、DeepSeek Harness、Trae 等都能用
 - **五套主题**：Steel 精钢、Warm 暖意、Overprint 叠印、Assembly 构合、Pinboard 共创
 - **每套 30 页样稿**：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
 - **每套 30 幅原创 SVG 配图**，播放时可一键替换
@@ -19,6 +20,21 @@
 - 打包脚本只用 Python 3 标准库，**不需要安装任何依赖**
 
 ## 安装
+
+鼠标移到下面的框上，点右上角的复制按钮，把这段话发给你常用的 Agent，它会自己装好：
+
+```text
+请帮我安装 zhouxing-ppt-skill 这个 Skill：
+https://github.com/ZhouXing-AI/zhouxing-ppt-skill
+
+1. 把仓库克隆到你读取 Skill 的目录，文件夹名用 zhouxing-ppt-skill；
+   已经装过的话，就更新到最新版。
+2. 检查本机有没有 Python 3.9 或更新版本，没有的话告诉我怎么装。
+3. 装好后告诉我装在了哪里，以及要不要重启你才能用上。
+```
+
+<details>
+<summary>想自己动手装</summary>
 
 把整个仓库放进 Agent 读取 Skill 的目录，例如：
 
@@ -30,6 +46,8 @@ git clone https://github.com/ZhouXing-AI/zhouxing-ppt-skill.git ~/.codex/skills/
 ```
 
 其他支持 Skill（`SKILL.md`）的 Agent 同理。需要 Python 3.9 或更新版本。
+
+</details>
 
 ## 使用
 
@@ -96,6 +114,7 @@ styles.json              主题登记表
 references/              各主题说明、写作与图表规则、维护说明
 scripts/                 create_deck.py · build_deck.py · capture_previews.py · check_skill.py
 assets/styles/<主题>/     模板、字体、配图、许可、预览图
+assets/readme/           本页用到的按钮图
 ```
 
 扩充样稿或新增主题见 [references/maintaining.md](references/maintaining.md)；发布前运行 `python3 scripts/check_skill.py`。

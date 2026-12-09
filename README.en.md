@@ -1,6 +1,6 @@
 <div align="center">
 
-[中文](README.md) &nbsp;|&nbsp; English
+<a href="README.md"><img src="assets/readme/lang-zh-off.svg" alt="中文" height="36" /></a>&nbsp;&nbsp;<img src="assets/readme/lang-en-on.svg" alt="English (current)" height="36" />
 
 </div>
 
@@ -10,6 +10,7 @@
 
 ## Features
 
+- **Works with common agents**: a standard skill (`SKILL.md`) for Claude Code, Codex, Cursor (now Grok Build), Gemini CLI, GitHub Copilot, 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae and more
 - **Five themes**: Steel, Warm, Overprint, Assembly and Pinboard
 - **30 sample pages per theme**: covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
 - **30 original SVG illustrations per theme**, swappable while presenting
@@ -19,6 +20,24 @@
 - Build scripts use only the Python 3 standard library — **nothing to install**
 
 ## Install
+
+Hover over the box below, click the copy button in its top-right corner, and send the text to the agent you use. It will install the skill for you:
+
+```text
+Please install the zhouxing-ppt-skill skill:
+https://github.com/ZhouXing-AI/zhouxing-ppt-skill
+
+1. Clone the repository into the folder where you load skills,
+   naming the folder zhouxing-ppt-skill. If it is already
+   installed, update it to the latest version.
+2. Check that Python 3.9 or newer is installed. If it is not,
+   tell me how to install it.
+3. When you are done, tell me where it is installed and whether
+   I need to restart you before I can use it.
+```
+
+<details>
+<summary>Install it yourself</summary>
 
 Put the repository where your agent loads skills, for example:
 
@@ -30,6 +49,8 @@ git clone https://github.com/ZhouXing-AI/zhouxing-ppt-skill.git ~/.codex/skills/
 ```
 
 Any other agent that reads `SKILL.md` skills works the same way. Requires Python 3.9 or newer.
+
+</details>
 
 ## Use
 
@@ -96,6 +117,7 @@ styles.json              theme registry
 references/              per-theme guides, writing and chart rules, maintenance notes
 scripts/                 create_deck.py · build_deck.py · capture_previews.py · check_skill.py
 assets/styles/<theme>/   templates, fonts, artwork, licences, previews
+assets/readme/           buttons used on this page
 ```
 
 To add layouts or themes see [references/maintaining.md](references/maintaining.md) (Chinese); run `python3 scripts/check_skill.py` before a release.
