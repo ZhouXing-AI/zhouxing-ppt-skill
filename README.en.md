@@ -10,7 +10,9 @@
 
 ## Features
 
-- **Works with common agents**: a standard skill (`SKILL.md`) for Claude Code, Codex, Cursor (now Grok Build), Gemini CLI, GitHub Copilot, 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae and more
+- **Works with common agents**: a standard skill (`SKILL.md`) that any agent able to read skills and run Python can use, for example:
+  - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
+  - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
 - **Five themes**: Steel, Warm, Overprint, Assembly and Pinboard
 - **30 sample pages per theme**: covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
 - **30 original SVG illustrations per theme**, swappable while presenting

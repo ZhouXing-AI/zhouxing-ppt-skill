@@ -10,7 +10,9 @@
 
 ## 功能
 
-- **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），Claude Code、Codex、Cursor（现名 Grok Build）、Gemini CLI、GitHub Copilot，以及豆包工作、WorkBuddy、DeepSeek Harness、Trae 等都能用
+- **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），能读取 Skill、能运行 Python 的 Agent 都能用，例如：
+  - 国外：Claude Code、Codex、Antigravity、Cursor（现名 Grok Build）、GitHub Copilot、OpenClaw、Manus
+  - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
 - **五套主题**：Steel 精钢、Warm 暖意、Overprint 叠印、Assembly 构合、Pinboard 共创
 - **每套 30 页样稿**：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
 - **每套 30 幅原创 SVG 配图**，播放时可一键替换
