@@ -73,35 +73,40 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [1、Steel · 精钢](references/steel.md)
 
-冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰。适合项目汇报、方案评审、产品与设计复盘。
+**风格**：冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰\
+**适合**：`项目汇报` `方案评审` `产品与设计复盘`
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
 <img src="assets/styles/steel/previews/slide-18.webp" alt="Steel page 18" width="32%" /> <img src="assets/styles/steel/previews/slide-21.webp" alt="Steel page 21" width="32%" /> <img src="assets/styles/steel/previews/slide-24.webp" alt="Steel page 24" width="32%" />
 
 ### [2、Warm · 暖意](references/warm.md)
 
-暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读。适合关怀、服务、社区、教育、团队文化。
+**风格**：暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读\
+**适合**：`关怀` `服务` `社区` `教育` `团队文化`
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
 <img src="assets/styles/warm/previews/slide-27.webp" alt="Warm page 27" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
 
 ### [3、Overprint · 叠印](references/overprint.md)
 
-米白纸上的双色叠印：窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹。适合出版、内容策划、活动、品牌、调研发布。
+**风格**：米白纸上的双色叠印，窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹\
+**适合**：`出版` `内容策划` `活动` `品牌` `调研发布`
 
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
 ### [4、Assembly · 构合](references/assembly.md)
 
-暖纸与朱红：技术结构插画、衬线标题、多维图表。适合方法论、系统设计、流程改进、研究分析。
+**风格**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
+**适合**：`方法论` `系统设计` `流程改进` `研究分析`
 
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
 <img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
 
 ### [5、Pinboard · 共创](references/pinboard.md)
 
-暖纸与苔绿：印刷纹理、便签和纸胶带拼贴，图表种类最多。适合工作坊、共创讨论、项目复盘、研究发现。
+**风格**：暖纸与苔绿，印刷纹理、便签和纸胶带拼贴，图表种类最多\
+**适合**：`工作坊` `共创讨论` `项目复盘` `研究发现`
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
 <img src="assets/styles/pinboard/previews/slide-04.webp" alt="Pinboard page 4" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" /> <img src="assets/styles/pinboard/previews/slide-05.webp" alt="Pinboard page 5" width="32%" />
