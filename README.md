@@ -84,7 +84,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 暖纸与苔绿：印刷纹理、便签和纸胶带拼贴，图表种类最多。适合工作坊、共创讨论、项目复盘、研究发现。
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
-<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" /> <img src="assets/styles/pinboard/previews/slide-08.webp" alt="Pinboard page 8" width="32%" />
+<img src="assets/styles/pinboard/previews/slide-04.webp" alt="Pinboard page 4" width="32%" /> <img src="assets/styles/pinboard/previews/slide-05.webp" alt="Pinboard page 5" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
 
 截图是英文样稿；每套也有同样 30 页的中文样稿。
 

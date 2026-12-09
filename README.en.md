@@ -84,7 +84,7 @@ Warm paper and vermilion: technical structure drawings, serif headlines and mult
 Warm paper and moss green: print textures, sticky notes and tape collage, and the widest range of charts. For workshops, co-creation sessions, retrospectives and research findings.
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
-<img src="assets/styles/pinboard/previews/slide-12.webp" alt="Pinboard page 12" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" /> <img src="assets/styles/pinboard/previews/slide-08.webp" alt="Pinboard page 8" width="32%" />
+<img src="assets/styles/pinboard/previews/slide-04.webp" alt="Pinboard page 4" width="32%" /> <img src="assets/styles/pinboard/previews/slide-05.webp" alt="Pinboard page 5" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" />
 
 Screenshots show the English samples; every theme also ships the same 30 pages in Chinese.
 
