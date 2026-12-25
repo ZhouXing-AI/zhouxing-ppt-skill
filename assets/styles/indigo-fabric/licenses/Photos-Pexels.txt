@@ -1,0 +1,24 @@
+Photos in this theme
+
+The photographs come from Pexels (https://www.pexels.com) under the Pexels License:
+free to use, commercial use allowed, modification allowed, attribution not required;
+the photos may not be sold unaltered or used to imply endorsement by the people shown.
+Every photo has been recoloured to indigo, and portraits have been cut out and placed on a
+plain pale background. Find an original at https://www.pexels.com/photo/<number>/
+
+Team photo wall, staff badge and duty matrix: 31268612 26728097 33201347 24389353 26953100 26524772 13784791 26953796
+Persona cards:       26425564 4584493 3761521
+Product cards:       7507776 (white sheets), 30752776 (sheer curtain), 4210372 (folded towels), 6466228 (hotel staff carrying towels)
+Magazine page:       40213163 (indigo cloth drying outdoors)
+List contents page:  6717035 (row of thread spools), by seyfi durmaz
+
+Three pictures are not photographs. They were generated for this theme with the open image
+model Z-Image-Turbo (Apache-2.0) run on a local machine, then recoloured and cropped, and show
+no real person or place:
+
+Full-bleed photo:    a wooden shuttle on a loom (c1-loom.jpg)
+Split cover:         three lengths of indigo cloth drying on a bamboo pole (c1-drying.jpg)
+Bento grid:          a fan of fabric swatches from pale to deep blue (c1-swatch.jpg)
+
+The people shown are not connected with the names, roles or companies on the slides.
+All names, companies and logos on the sample slides are fictional.

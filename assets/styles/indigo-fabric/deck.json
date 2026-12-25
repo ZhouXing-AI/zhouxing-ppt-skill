@@ -1,0 +1,68 @@
+{
+  "title": "2026 Annual Review",
+  "subtitle": "",
+  "download_name": "2026 Annual Review.html",
+  "style": "indigo-fabric",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "RSans",
+      "weight": "400 700",
+      "style": "normal",
+      "file": "fonts/SteelSans.ttf"
+    },
+    {
+      "family": "Indigo Bodoni 2",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/Bodoni.ttf"
+    },
+    {
+      "family": "Indigo Bodoni Text 2",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/BodoniText.ttf"
+    },
+    {
+      "family": "Indigo Song Text 2",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/SongText.ttf"
+    },
+    {
+      "family": "Indigo Song Title 2",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/SongTitle.ttf"
+    }
+  ],
+  "pptx": {
+    "name": "Indigo Fabric",
+    "fonts": {
+      "head": "Indigo Song Title 2",
+      "headLatin": "Indigo Bodoni 2",
+      "body": "Indigo Song Text 2",
+      "bodyLatin": "Indigo Bodoni Text 2"
+    },
+    "embed": [
+      "Indigo Bodoni 2",
+      "Indigo Bodoni Text 2",
+      "Indigo Song Text 2",
+      "Indigo Song Title 2"
+    ],
+    "colors": {
+      "dk1": "#0A2148",
+      "lt1": "#FFFFFF",
+      "dk2": "#48607F",
+      "lt2": "#F7F9FC",
+      "accent1": "#1F5FA8",
+      "accent2": "#F0391D",
+      "accent3": "#82B5E0",
+      "accent4": "#0A2D64",
+      "accent5": "#9DB0C8",
+      "accent6": "#CFE3F2",
+      "hlink": "#1F5FA8",
+      "folHlink": "#48607F"
+    }
+  }
+}

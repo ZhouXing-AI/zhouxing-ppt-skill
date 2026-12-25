@@ -1,0 +1,768 @@
+[
+ {
+  "layout": "quarter-columns",
+  "title": "Every quarter beat last year",
+  "note": "¥M",
+  "categories": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "series": [
+   "2025",
+   "2026"
+  ],
+  "previous": [
+   21.0,
+   24.8,
+   28.1,
+   31.8
+  ],
+  "current": [
+   23.8,
+   30.5,
+   33.3,
+   40.4
+  ],
+  "chart_name": "Revenue by quarter, ¥M",
+  "nav": "Quarter by Quarter"
+ },
+ {
+  "layout": "kpi-bars",
+  "title": "Five targets, three beaten",
+  "note": "Share of target reached",
+  "items": [
+   {
+    "name": "Revenue",
+    "value": 107
+   },
+   {
+    "name": "New clients",
+    "value": 127
+   },
+   {
+    "name": "Renewals",
+    "value": 101
+   },
+   {
+    "name": "On time",
+    "value": 96
+   },
+   {
+    "name": "Collections",
+    "value": 93
+   }
+  ],
+  "chart_name": "Share of each target reached",
+  "labels": [
+   "Target 100%"
+  ],
+  "nav": "Targets Met"
+ },
+ {
+  "layout": "ring-wins",
+  "title": "Nine in ten clients renewed",
+  "value": 91,
+  "text": "Client renewal rate",
+  "items": [
+   {
+    "value": "38",
+    "text": "new clients, 11 more than last year"
+   },
+   {
+    "value": "86%",
+    "text": "delivered on time, up 7 points"
+   },
+   {
+    "value": "4.7",
+    "text": "client satisfaction, out of 5"
+   }
+  ],
+  "nav": "Key Results"
+ },
+ {
+  "layout": "org",
+  "title": "One lead, three teams",
+  "head": {
+   "name": "Lin Yizhou",
+   "text": "Head of department, owns the yearly target"
+  },
+  "groups": [
+   {
+    "name": "Marketing",
+    "count": 8,
+    "unit": "people",
+    "members": [
+     "Brand, 3",
+     "Leads, 5"
+    ]
+   },
+   {
+    "name": "Sales",
+    "count": 14,
+    "unit": "people",
+    "members": [
+     "New clients, 6",
+     "Repeat clients, 8"
+    ]
+   },
+   {
+    "name": "Delivery",
+    "count": 9,
+    "unit": "people",
+    "members": [
+     "Sampling, 4",
+     "Dyeing, 5"
+    ]
+   }
+  ],
+  "nav": "Organization"
+ },
+ {
+  "layout": "projects",
+  "title": "Four key projects, each with an owner and a date",
+  "labels": [
+   "Owner",
+   "Due"
+  ],
+  "unit": "",
+  "items": [
+   {
+    "name": "New cities",
+    "owner": "Lin Yizhou",
+    "when": "Oct"
+   },
+   {
+    "name": "Digital sampling 2",
+    "owner": "Zhou Nian",
+    "when": "Jun"
+   },
+   {
+    "name": "Training dyers",
+    "owner": "He Qing",
+    "when": "Dec"
+   },
+   {
+    "name": "Online orders",
+    "owner": "Chen Yu",
+    "when": "Aug"
+   }
+  ],
+  "nav": "Key Projects"
+ },
+ {
+  "layout": "knots",
+  "title": "New cities: all three open in October",
+  "items": [
+   {
+    "month": 2,
+    "name": "Pick the cities",
+    "text": "Eight visited, three kept"
+   },
+   {
+    "month": 4,
+    "name": "Build local teams",
+    "text": "Two people per city"
+   },
+   {
+    "month": 6,
+    "name": "Run first trials",
+    "text": "Two clients per city"
+   },
+   {
+    "month": 8,
+    "name": "Sign ten clients",
+    "text": "Trial clients come first"
+   },
+   {
+    "month": 10,
+    "name": "All three open",
+    "text": "¥16M in new revenue"
+   }
+  ],
+  "nav": "Timeline"
+ },
+ {
+  "layout": "todo",
+  "title": "Five causes, five actions, done in Q1",
+  "note": "Ticked = done",
+  "header": [
+   "Action",
+   "Cause",
+   "Owner",
+   "Due",
+   "Done"
+  ],
+  "items": [
+   {
+    "name": "Hire 3 apprentice dyers",
+    "cause": "People",
+    "owner": "He Qing",
+    "when": "Mar",
+    "done": false
+   },
+   {
+    "name": "Replace two dye vats",
+    "cause": "Machines",
+    "owner": "Zhou Nian",
+    "when": "Feb",
+    "done": false
+   },
+   {
+    "name": "Sign two backup greige mills",
+    "cause": "Materials",
+    "owner": "Lin Yizhou",
+    "when": "Mar",
+    "done": false
+   },
+   {
+    "name": "Add order changes to scheduling",
+    "cause": "Methods",
+    "owner": "Chen Yu",
+    "when": "Jan",
+    "done": true
+   },
+   {
+    "name": "Dehumidify the workshop",
+    "cause": "Environment",
+    "owner": "He Qing",
+    "when": "Jan",
+    "done": true
+   }
+  ],
+  "nav": "Action List"
+ },
+ {
+  "layout": "duties",
+  "title": "The four things I am responsible for",
+  "items": [
+   {
+    "name": "Set targets",
+    "text": "Split ¥120M into quarters and teams, review every month"
+   },
+   {
+    "name": "Lead the team",
+    "text": "31 people in three teams: hiring, training, ground rules"
+   },
+   {
+    "name": "Look after key clients",
+    "text": "I handle the top ten myself and visit each quarterly"
+   },
+   {
+    "name": "Watch delivery",
+    "text": "Every Monday, I go through every live project"
+   }
+  ],
+  "nav": "My Role"
+ },
+ {
+  "layout": "dashboard",
+  "title": "The year on one page",
+  "note": "Each card shows January to December",
+  "cards": [
+   {
+    "name": "Revenue",
+    "value": "¥128M",
+    "change": "+21% on last year",
+    "trend": [
+     780,
+     690,
+     910,
+     960,
+     1010,
+     1080,
+     1040,
+     1100,
+     1190,
+     1260,
+     1360,
+     1420
+    ],
+    "up": true
+   },
+   {
+    "name": "New clients",
+    "value": "38",
+    "change": "11 more than last year",
+    "trend": [
+     1,
+     2,
+     3,
+     2,
+     3,
+     4,
+     3,
+     4,
+     4,
+     3,
+     4,
+     5
+    ],
+    "up": true
+   },
+   {
+    "name": "Renewal rate",
+    "value": "91%",
+    "change": "+3 points",
+    "trend": [
+     88,
+     88,
+     89,
+     89,
+     90,
+     90,
+     90,
+     91,
+     91,
+     91,
+     92,
+     91
+    ],
+    "up": true
+   },
+   {
+    "name": "On-time delivery",
+    "value": "86%",
+    "change": "+7 points",
+    "trend": [
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     87,
+     88,
+     89,
+     90
+    ],
+    "up": true
+   },
+   {
+    "name": "Collections",
+    "value": "93%",
+    "change": "−1 point",
+    "trend": [
+     95,
+     95,
+     94,
+     94,
+     93,
+     93,
+     93,
+     92,
+     92,
+     93,
+     92,
+     92
+    ],
+    "up": false
+   },
+   {
+    "name": "Satisfaction",
+    "value": "4.7",
+    "change": "+0.2, out of 5",
+    "trend": [
+     4.5,
+     4.5,
+     4.6,
+     4.6,
+     4.6,
+     4.7,
+     4.7,
+     4.7,
+     4.7,
+     4.8,
+     4.8,
+     4.8
+    ],
+    "up": true
+   }
+  ],
+  "months": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "nav": "Dashboard"
+ },
+ {
+  "layout": "products",
+  "title": "Our four main fabric lines",
+  "text": "Bedding sold best: ¥26M this year, up 18%. Hotel linen is just starting and is next year’s focus.",
+  "items": [
+   {
+    "name": "Bedding",
+    "value": "¥26M"
+   },
+   {
+    "name": "Curtains",
+    "value": "¥15M"
+   },
+   {
+    "name": "Towels",
+    "value": "¥9M"
+   },
+   {
+    "name": "Hotel linen",
+    "value": "¥9M, next year’s focus"
+   }
+  ],
+  "key": "Bedding",
+  "nav": "Product Showcase"
+ },
+ {
+  "layout": "points",
+  "title": "Five things we got right",
+  "items": [
+   {
+    "name": "Look after existing clients first",
+    "text": "91% renewed, 3 points more than last year"
+   },
+   {
+    "name": "Let the scanner match colours",
+    "text": "Rework per batch cut from two rounds to one"
+   },
+   {
+    "name": "Update the schedule every day",
+    "text": "A changed order is rescheduled the same day"
+   },
+   {
+    "name": "Test a city before opening it",
+    "text": "Chengdu ran trials for eight months before it opened"
+   },
+   {
+    "name": "Pair every new hire with a mentor",
+    "text": "Time to get up to speed: from three months to six weeks"
+   }
+  ],
+  "nav": "Key Points"
+ },
+ {
+  "layout": "long-list",
+  "title": "Fourteen things we finished this year",
+  "note": "In order of completion",
+  "items": [
+   {
+    "name": "Chengdu trial orders began",
+    "when": "Jan"
+   },
+   {
+    "name": "Shenzhen team in place",
+    "when": "Mar"
+   },
+   {
+    "name": "Colour scanner live",
+    "when": "Mar"
+   },
+   {
+    "name": "Scheduling system live",
+    "when": "May"
+   },
+   {
+    "name": "Digital sampling live",
+    "when": "May"
+   },
+   {
+    "name": "Supplier of the Year",
+    "when": "Jun"
+   },
+   {
+    "name": "Qinghe Home renewed for three years",
+    "when": "Jul"
+   },
+   {
+    "name": "Sampling cut to three days",
+    "when": "Jul"
+   },
+   {
+    "name": "Training handbook written",
+    "when": "Aug"
+   },
+   {
+    "name": "Chengdu office opened",
+    "when": "Sep"
+   },
+   {
+    "name": "Green Dyeing Model Factory",
+    "when": "Nov"
+   },
+   {
+    "name": "86 new colours mixed",
+    "when": "All year"
+   },
+   {
+    "name": "31 new fabrics woven",
+    "when": "All year"
+   },
+   {
+    "name": "¥128M for the year",
+    "when": "Dec"
+   }
+  ],
+  "nav": "Everything We Finished"
+ },
+ {
+  "layout": "swatches",
+  "title": "31 new fabrics this year; these four sold best",
+  "items": [
+   {
+    "name": "Rain Indigo",
+    "kind": "Twill, cotton",
+    "value": "46 orders",
+    "swatch": 1
+   },
+   {
+    "name": "Deep Sea",
+    "kind": "Herringbone, Tencel",
+    "value": "38 orders",
+    "swatch": 2
+   },
+   {
+    "name": "Clear Sky",
+    "kind": "Diamond, linen-cotton",
+    "value": "31 orders",
+    "swatch": 3
+   },
+   {
+    "name": "Moon White",
+    "kind": "Satin, silk",
+    "value": "27 orders",
+    "swatch": 4
+   }
+  ],
+  "nav": "New Fabrics"
+ },
+ {
+  "layout": "photos",
+  "title": "What we wove<br>this year",
+  "items": [
+   {
+    "name": "Weaving",
+    "text": "312 days on the loom"
+   },
+   {
+    "name": "Colour",
+    "text": "86 new shades mixed"
+   },
+   {
+    "name": "Texture",
+    "text": "31 new fabrics tried"
+   }
+  ],
+  "nav": "Photos"
+ },
+ {
+  "layout": "flow",
+  "title": "One order, fourteen days",
+  "items": [
+   {
+    "name": "Order",
+    "time": "1 day"
+   },
+   {
+    "name": "Sample",
+    "time": "3 days"
+   },
+   {
+    "name": "Dye",
+    "time": "7 days"
+   },
+   {
+    "name": "Inspect",
+    "time": "2 days"
+   },
+   {
+    "name": "Ship",
+    "time": "1 day"
+   }
+  ],
+  "nav": "Process"
+ },
+ {
+  "layout": "strengths-gaps",
+  "title": "Three things I learned, two I still lack",
+  "labels": [
+   "What I learned",
+   "What I still lack"
+  ],
+  "strengths": [
+   {
+    "name": "Deciding with data",
+    "text": "A weekly operating report, no more guesswork"
+   },
+   {
+    "name": "Letting go",
+    "text": "Each team lead owns an area; I watch the results"
+   },
+   {
+    "name": "Speaking the client's language",
+    "text": "Proposals cut from twenty pages to five"
+   }
+  ],
+  "gaps": [
+   {
+    "name": "Opening new markets",
+    "text": "The new cities were two months late"
+   },
+   {
+    "name": "Patience with new hires",
+    "text": "Two new hires left this year"
+   }
+  ],
+  "nav": "Strengths and Gaps"
+ },
+ {
+  "layout": "screenshot",
+  "title": "Since May, every delay shows up at a glance",
+  "items": [
+   {
+    "name": "All projects, one chart",
+    "text": "18 live projects: who owns each, and when it is due"
+   },
+   {
+    "name": "Late turns red",
+    "text": "Anything behind plan turns red; Monday meetings start there"
+   },
+   {
+    "name": "Vats booked as we plan",
+    "text": "Dye vats are booked as we schedule, so no more clashes"
+   }
+  ],
+  "image": "b2screenen",
+  "nav": "Screenshot"
+ },
+ {
+  "layout": "pyramid",
+  "title": "Next year’s target, layer by layer",
+  "items": [
+   {
+    "value": "¥150M",
+    "text": "Revenue, 17% more than this year"
+   },
+   {
+    "value": "Three new cities",
+    "text": "Chengdu, Wuhan and Xi’an, ¥16M in all"
+   },
+   {
+    "value": "Four product lines",
+    "text": "Bedding, home, commission and contract dyeing"
+   },
+   {
+    "value": "Six enablers",
+    "text": "Hiring, new vats, digital sampling, payment terms, training, reviews"
+   }
+  ],
+  "nav": "Goal Pyramid"
+ },
+ {
+  "layout": "needs",
+  "title": "Three things we need from the company",
+  "items": [
+   {
+    "value": "¥26M",
+    "name": "Full-year budget",
+    "text": "¥4.6M more than this year"
+   },
+   {
+    "value": "6",
+    "name": "New hires",
+    "text": "All on board by June"
+   },
+   {
+    "value": "3",
+    "name": "New city offices",
+    "text": "Leased by April"
+   }
+  ],
+  "nav": "Support Needed"
+ },
+ {
+  "layout": "multi-line",
+  "title": "All four regions growing; the South is catching up fastest",
+  "note": "Quarterly revenue by region, ¥M",
+  "categories": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "groups": [
+   "2025",
+   "2026"
+  ],
+  "series": [
+   {
+    "name": "East",
+    "values": [
+     8.8,
+     10.3,
+     11.7,
+     13.0,
+     9.6,
+     12.0,
+     12.9,
+     15.7
+    ]
+   },
+   {
+    "name": "North",
+    "values": [
+     4.9,
+     5.7,
+     6.3,
+     7.2,
+     5.2,
+     6.5,
+     7.0,
+     8.1
+    ]
+   },
+   {
+    "name": "South",
+    "values": [
+     4.5,
+     5.5,
+     6.3,
+     7.3,
+     5.7,
+     7.8,
+     8.7,
+     10.9
+    ]
+   },
+   {
+    "name": "Southwest",
+    "values": [
+     2.8,
+     3.3,
+     3.8,
+     4.3,
+     3.3,
+     4.2,
+     4.7,
+     5.7
+    ]
+   }
+  ],
+  "key": "South",
+  "chart_name": "Quarterly revenue by region, last eight quarters",
+  "nav": "Regions Over Time"
+ }
+]

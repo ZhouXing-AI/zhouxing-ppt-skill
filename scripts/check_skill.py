@@ -44,16 +44,25 @@ def check_theme(style, problems, work):
     sid = style['id']
     theme = SKILL / 'assets/styles' / sid
     say = lambda msg: problems.append(f'{sid}: {msg}')
-    for rel in ('deck.json', 'source/shell.html', 'source/slides.html', 'graphics/catalog.json'):
+    content = ('source/pages.json', 'source/layouts.py') if (theme / 'source/pages.json').is_file() else ('source/slides.html',)
+    art = style.get('artwork', 0) > 0      # a theme without an artwork library has no graphics/ and no artwork sheet
+    for rel in ('deck.json', 'source/shell.html', *content, *(('graphics/catalog.json',) if art else ())):
         if not (theme / rel).is_file():
             say('missing ' + rel)
     if not (SKILL / style.get('guide', '')).is_file():
         say('missing guide ' + style.get('guide', '(none)'))
-    catalog = json.loads((theme / 'graphics/catalog.json').read_text(encoding='utf-8'))
+    elif (theme / 'source/layouts.py').is_file():
+        guide = (SKILL / style['guide']).read_text(encoding='utf-8')
+        for name in re.findall(r"^@layout\('([\w-]+)'", (theme / 'source/layouts.py').read_text(encoding='utf-8'), re.M):
+            if f'| `{name}` |' not in guide:
+                say(f'{style["guide"]} does not describe the layout {name}')
+            if not (theme / f'source/layouts/{name}.css').is_file():
+                say(f'source/layouts/{name}.css is missing')
+    catalog = json.loads((theme / 'graphics/catalog.json').read_text(encoding='utf-8')) if art else {'assets': []}
     ids = [a['id'] for a in catalog['assets']]
     if len(ids) != len(set(ids)):
         say('duplicate artwork ids')
-    if len(ids) != style.get('artwork'):
+    if len(ids) != style.get('artwork', 0):
         say(f'artwork: styles.json says {style.get("artwork")}, catalog has {len(ids)}')
     for asset in catalog['assets']:
         m = re.search(r'@@zx:b64:([^@]+)@@', asset.get('data_url', ''))
@@ -67,7 +76,7 @@ def check_theme(style, problems, work):
     shots = sorted(theme.glob('previews/slide-*.*'))
     if len(shots) != style['pages']:
         say(f'previews: {len(shots)} slide images for {style["pages"]} pages')
-    if not list(theme.glob('previews/artwork.*')):
+    if art and not list(theme.glob('previews/artwork.*')):
         say('previews: artwork sheet missing')
     if not list(theme.glob('licenses/*.txt')):
         say('licenses/ is empty')

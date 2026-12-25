@@ -1,0 +1,308 @@
+{
+"agenda": {
+"title": 1
+},
+"bar-line": {
+"note": 1,
+"title": 2
+},
+"before-after": {
+"title": 1
+},
+"bento": {
+"title": 1
+},
+"board": {
+"note": 1,
+"title": 1
+},
+"branches": {
+"title": 1
+},
+"bridge": {
+"note": 1,
+"title": 1
+},
+"bubbles": {
+"note": 1,
+"title": 1
+},
+"budget": {
+"title": 1
+},
+"case": {
+"title": 2
+},
+"contents-cards": {
+"title": 1
+},
+"cumulative-line": {
+"note": 1,
+"title": 1
+},
+"cycle": {
+"note": 1,
+"title": 1
+},
+"dashboard": {
+"note": 1,
+"title": 1
+},
+"donut": {
+"note": 1,
+"title": 1
+},
+"dot-matrix": {
+"title": 1
+},
+"dumbbell": {
+"title": 1
+},
+"duties": {
+"title": 1
+},
+"duty-matrix": {
+"title": 1
+},
+"events": {
+"title": 1
+},
+"fishbone": {
+"title": 1
+},
+"flow": {
+"title": 1
+},
+"full-photo": {
+"title": 2
+},
+"funnel": {
+"title": 1
+},
+"gantt": {
+"note": 1,
+"title": 1
+},
+"gauges": {
+"note": 1,
+"title": 1
+},
+"glossary": {
+"title": 1
+},
+"goal": {
+"title": 1
+},
+"grid": {
+"title": 1
+},
+"heatmap": {
+"note": 1,
+"title": 1
+},
+"history": {
+"title": 1
+},
+"honors": {
+"title": 1
+},
+"hub": {
+"title": 1
+},
+"image-story": {
+"title": 1
+},
+"knots": {
+"title": 1
+},
+"kpi-bars": {
+"note": 1,
+"title": 1
+},
+"layers": {
+"title": 1
+},
+"likert": {
+"note": 1,
+"title": 2
+},
+"logo-wall": {
+"note": 1,
+"title": 1
+},
+"long-list": {
+"note": 1,
+"title": 1
+},
+"motto": {
+"title": 1
+},
+"multi-area": {
+"note": 1,
+"title": 2
+},
+"multi-line": {
+"note": 1,
+"title": 2
+},
+"needs": {
+"title": 1
+},
+"options": {
+"title": 1
+},
+"org": {
+"title": 1
+},
+"personas": {
+"title": 1
+},
+"photo-wall": {
+"note": 1,
+"title": 1
+},
+"photos": {
+"title": 2
+},
+"pins": {
+"note": 1,
+"title": 1
+},
+"plan": {
+"note": 1,
+"title": 1
+},
+"points": {
+"title": 1
+},
+"product-table": {
+"note": 1,
+"title": 1
+},
+"products": {
+"title": 1
+},
+"profile": {
+"title": 1
+},
+"projects": {
+"title": 1
+},
+"prose": {
+"title": 1
+},
+"pyramid": {
+"title": 1
+},
+"qa": {
+"title": 1
+},
+"quarter-columns": {
+"title": 1
+},
+"quarter-stack": {
+"title": 1
+},
+"quote": {
+"title": 2
+},
+"radar": {
+"note": 1,
+"title": 1
+},
+"rank-bars": {
+"note": 1,
+"title": 1
+},
+"rank-lines": {
+"note": 1,
+"title": 1
+},
+"rate-rings": {
+"note": 1,
+"title": 1
+},
+"revenue-chart": {
+"note": 1,
+"title": 1
+},
+"ring-wins": {
+"title": 1
+},
+"risk-matrix": {
+"note": 1,
+"title": 1
+},
+"risks": {
+"title": 1
+},
+"rope-team": {
+"title": 1
+},
+"route": {
+"title": 1
+},
+"sankey": {
+"title": 1
+},
+"screenshot": {
+"title": 1
+},
+"self-review": {
+"title": 1
+},
+"share-shift": {
+"title": 1
+},
+"spool-columns": {
+"note": 1,
+"title": 1
+},
+"stacked-band": {
+"note": 1,
+"title": 1
+},
+"stair-numbers": {
+"note": 1,
+"title": 1
+},
+"status-table": {
+"note": 1,
+"title": 1
+},
+"strengths-gaps": {
+"title": 1
+},
+"summary": {
+"title": 1
+},
+"swatches": {
+"title": 1
+},
+"swot": {
+"title": 1
+},
+"tangle-fix": {
+"title": 1
+},
+"three-steps": {
+"title": 1
+},
+"todo": {
+"note": 1,
+"title": 1
+},
+"two-columns": {
+"title": 1
+},
+"venn": {
+"title": 1
+},
+"versus": {
+"note": 1,
+"title": 1
+},
+"woven-table": {
+"title": 1
+}
+}

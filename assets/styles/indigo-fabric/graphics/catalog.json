@@ -1,0 +1,278 @@
+{
+  "theme": {
+    "en": "Indigo Fabric",
+    "zh": "深蓝布纹"
+  },
+  "assets": [
+    {
+      "id": "indigo-reel",
+      "name_en": "Thread Reel",
+      "name_zh": "线轴",
+      "group": "thread",
+      "category": "thread",
+      "file": "reel.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/reel.webp@@"
+    },
+    {
+      "id": "indigo-yarn",
+      "name_en": "Ball of Yarn",
+      "name_zh": "线团",
+      "group": "thread",
+      "category": "thread",
+      "file": "yarn.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/yarn.webp@@"
+    },
+    {
+      "id": "indigo-skeins",
+      "name_en": "Hanging Skeins",
+      "name_zh": "绞线",
+      "group": "thread",
+      "category": "thread",
+      "file": "skeins.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/skeins.webp@@"
+    },
+    {
+      "id": "indigo-tassel",
+      "name_en": "Tassel",
+      "name_zh": "流苏",
+      "group": "thread",
+      "category": "thread",
+      "file": "tassel.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/tassel.webp@@"
+    },
+    {
+      "id": "indigo-shuttle",
+      "name_en": "Loom Shuttle",
+      "name_zh": "梭子",
+      "group": "thread",
+      "category": "thread",
+      "file": "shuttle.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/shuttle.webp@@"
+    },
+    {
+      "id": "indigo-knot",
+      "name_en": "Rope Knot",
+      "name_zh": "绳结",
+      "group": "thread",
+      "category": "thread",
+      "file": "knot.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/knot.webp@@"
+    },
+    {
+      "id": "indigo-infinity",
+      "name_en": "Endless Rope",
+      "name_zh": "无限绳",
+      "group": "thread",
+      "category": "thread",
+      "file": "infinity.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/infinity.webp@@"
+    },
+    {
+      "id": "indigo-rolls",
+      "name_en": "Fabric Rolls",
+      "name_zh": "布卷",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "rolls.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/rolls.webp@@"
+    },
+    {
+      "id": "indigo-steps",
+      "name_en": "Folded Steps",
+      "name_zh": "叠布台阶",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "steps.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/steps.webp@@"
+    },
+    {
+      "id": "indigo-mend",
+      "name_en": "Mended Cloth",
+      "name_zh": "织补",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "mend.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/mend.webp@@"
+    },
+    {
+      "id": "indigo-knit",
+      "name_en": "Knitting",
+      "name_zh": "织片",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "knit.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/knit.webp@@"
+    },
+    {
+      "id": "indigo-flag",
+      "name_en": "Pennant",
+      "name_zh": "小旗",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "flag.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/flag.webp@@"
+    },
+    {
+      "id": "indigo-plane",
+      "name_en": "Cloth Plane",
+      "name_zh": "布飞机",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "plane.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/plane.webp@@"
+    },
+    {
+      "id": "indigo-heart",
+      "name_en": "Stitched Heart",
+      "name_zh": "布心",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "heart.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/heart.webp@@"
+    },
+    {
+      "id": "indigo-zipper",
+      "name_en": "Zipper",
+      "name_zh": "拉链",
+      "group": "cloth",
+      "category": "cloth",
+      "file": "zipper.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/zipper.webp@@"
+    },
+    {
+      "id": "indigo-scissors",
+      "name_en": "Scissors",
+      "name_zh": "剪刀",
+      "group": "tool",
+      "category": "tool",
+      "file": "scissors.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/scissors.webp@@"
+    },
+    {
+      "id": "indigo-tape-measure",
+      "name_en": "Tape Measure",
+      "name_zh": "卷尺",
+      "group": "tool",
+      "category": "tool",
+      "file": "tape-measure.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/tape-measure.webp@@"
+    },
+    {
+      "id": "indigo-pincushion",
+      "name_en": "Pincushion",
+      "name_zh": "针插",
+      "group": "tool",
+      "category": "tool",
+      "file": "pincushion.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/pincushion.webp@@"
+    },
+    {
+      "id": "indigo-magnifier",
+      "name_en": "Magnifier",
+      "name_zh": "放大镜",
+      "group": "tool",
+      "category": "tool",
+      "file": "magnifier.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/magnifier.webp@@"
+    },
+    {
+      "id": "indigo-hoop",
+      "name_en": "Embroidery Hoop",
+      "name_zh": "绣绷",
+      "group": "tool",
+      "category": "tool",
+      "file": "hoop.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/hoop.webp@@"
+    },
+    {
+      "id": "indigo-vat",
+      "name_en": "Dye Vat",
+      "name_zh": "染缸",
+      "group": "tool",
+      "category": "tool",
+      "file": "vat.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/vat.webp@@"
+    },
+    {
+      "id": "indigo-rosette",
+      "name_en": "Rosette",
+      "name_zh": "缎带花",
+      "group": "sign",
+      "category": "sign",
+      "file": "rosette.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/rosette.webp@@"
+    },
+    {
+      "id": "indigo-bow",
+      "name_en": "Ribbon Bow",
+      "name_zh": "蝴蝶结",
+      "group": "sign",
+      "category": "sign",
+      "file": "bow.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/bow.webp@@"
+    },
+    {
+      "id": "indigo-tag",
+      "name_en": "Checked Tag",
+      "name_zh": "吊牌",
+      "group": "sign",
+      "category": "sign",
+      "file": "tag.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/tag.webp@@"
+    },
+    {
+      "id": "indigo-question",
+      "name_en": "Question Rope",
+      "name_zh": "红绳问号",
+      "group": "sign",
+      "category": "sign",
+      "file": "question.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/question.webp@@"
+    },
+    {
+      "id": "indigo-target",
+      "name_en": "Rope Target",
+      "name_zh": "靶子",
+      "group": "sign",
+      "category": "sign",
+      "file": "target.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/target.webp@@"
+    },
+    {
+      "id": "indigo-bulb",
+      "name_en": "Thread Bulb",
+      "name_zh": "灯泡",
+      "group": "sign",
+      "category": "sign",
+      "file": "bulb.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/bulb.webp@@"
+    },
+    {
+      "id": "indigo-button",
+      "name_en": "Button",
+      "name_zh": "扣子",
+      "group": "sign",
+      "category": "sign",
+      "file": "button.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/button.webp@@"
+    },
+    {
+      "id": "indigo-colour-fan",
+      "name_en": "Colour Fan",
+      "name_zh": "色卡扇",
+      "group": "sign",
+      "category": "sign",
+      "file": "colour-fan.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/colour-fan.webp@@"
+    },
+    {
+      "id": "indigo-books",
+      "name_en": "Thread-bound Books",
+      "name_zh": "线装书",
+      "group": "sign",
+      "category": "sign",
+      "file": "books.webp",
+      "data_url": "data:image/webp;base64,@@zx:b64:graphics/books.webp@@"
+    }
+  ]
+}

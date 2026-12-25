@@ -8,12 +8,12 @@
 assets/styles/<id>/
   deck.json                 英文样稿的元数据（title、subtitle、download_name、style、lang、fonts）
   source/shell.html         页面外壳（带 @@zx:…@@ 记号）
-  source/slides.html        英文样稿的全部页面
+  source/slides.html        英文样稿的全部页面（Indigo Fabric 没有，见下面“Indigo Fabric 的版式”）
   source/parts/*.css|*.js   样式、播放器、配图面板、鼠标、动效、PDF 导出、两个第三方库
   source/ui.json            界面文字
   source/media/             页面内嵌的少量图片
   fonts/                    字体文件 + 中文字体的覆盖记录 *-coverage.json
-  graphics/                 catalog.json + 配图 SVG
+  graphics/                 catalog.json + 配图（SVG；Indigo Fabric 是 WebP）
   licenses/                 字体与第三方库的许可（打包进成品）
   locales/zh-CN/            中文模板：和上面同样的相对路径，只放与英文不同的文件；
                             deck.json 只写与英文不同的键
@@ -37,6 +37,30 @@ assets/styles/<id>/
    逐页看新截图，再看中文版（`create_deck.py --lang zh-CN` 建一份、`capture_previews.py --deck` 截图）。
 7. **登记**：`styles.json` 里改 `pages`；`references/<id>.md` 的版式表加上新页（页码、名称、底色、适合什么）；README 里要换展示页时一起换。
 
+### Indigo Fabric 的版式
+
+Indigo Fabric 没有 `slides.html`，页面由内容和程序合成：
+
+```
+source/pages.json            英文样稿 100 页的内容（中文在 locales/zh-CN/source/pages.json）
+source/spare-pages.json      样稿里没用到的 20 种版式，一种一页（中文同上）；预览图是 previews/layout-<layout>.webp
+source/layouts.py            入口，调用 source/layouts/indigo_make.py
+source/layouts/indigo_*.py   版式程序（只用标准库）：indigo_core、indigo_a … indigo_l 是各个版式（indigo_k 是 12 种排版设计的页，标题自己排），
+                             indigo_threads 按数画流向图的丝线（打包时现画一张 PNG），
+                             indigo_schema 是字段写法，indigo_custom 是要几项拼起来的版式，
+                             indigo_rules 是数量、范围、可选值、名字引用和合计检查，
+                             indigo_fit 是字长了先缩、放不下就停（标题行数表 indigo_fitplan.json），
+                             indigo_widow 是末行别只剩一个词或一两个字（行数不变，只收窄或把最后两个词连起来；导出的 PPTX 文本框略宽，也算在内），
+                             indigo_chart 写 PPTX 原生图表的 XML，indigo_metrics 是字宽表，
+                             indigo_text 是两种语言的月份、数字格式和默认页名，indigo_navs 记着样稿每一页的名字和标题
+                             （内容换了、nav 还是样稿的名字时，目录改用新标题），
+                             indigo_art 是 30 幅配图的名字、分类和每个配图位的默认图（和 graphics/catalog.json 对应）
+source/parts/pptx-export.js  “下载 PPTX”：网页里的图表换成原生图表、表格换成原生表格，字体内嵌
+source/media/                渲染好的丝线、布、照片（换数量时按数量挑对应的那一张）
+```
+
+样式在 `indigo_core.styles()` 里；页面在 `sec()` 里包成 `<section class="slide indigo">`。加一个版式：在某个 `indigo_*.py` 里写版式函数和页面函数（登记到 `PAGES`），在 `indigo_schema.py` 或 `indigo_custom.py` 写字段，在 `indigo_rules.py` 写数量范围和检查；两种语言的 `pages.json` 各加一页；`references/indigo-fabric.md` 的版式表加一行；再在主题文件夹里运行 `python3 source/layouts/indigo_fit.py`，重新量每个版式标题能占几行。每个版式最少、最多两种数量都要打包看过，字写长一半、写短一半也各看一遍；有图表的还要下载 PPTX 在 WPS 里看一遍、改一个数看图跟不跟。
+
 字号、留白、配色、图表忠实性的要求和现有页面一样（见 SKILL.md）。新增版式要和已有版式拉开差别：同一种信息结构已经有了，就别再加一个只换了颜色的版本。
 
 ## 新增一套主题
@@ -55,4 +79,4 @@ assets/styles/<id>/
 2. `CHANGELOG.md` 写一段改了什么。
 3. `python3 scripts/check_skill.py` 通过后再提交。
 
-仓库体积主要来自字体（每套 10–25 MB）。不同主题里内容完全相同的字体文件，git 只存一份，不必为了省空间合并目录。
+仓库体积主要来自字体（每套 10–25 MB）和 Indigo Fabric 渲染好的图片（约 95 MB）。不同主题里内容完全相同的字体文件，git 只存一份，不必为了省空间合并目录。

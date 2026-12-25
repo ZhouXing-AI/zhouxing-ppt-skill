@@ -197,9 +197,9 @@ def capture_artwork(browser, theme, out_dir, background, ink):
     catalog = json.loads((theme / 'graphics/catalog.json').read_text(encoding='utf-8'))
     cells = []
     for asset in catalog['assets']:
-        path = asset['data_url'].split('@@zx:b64:', 1)[1].rstrip('@')
-        data = base64.b64encode((theme / path).read_bytes()).decode()
-        cells.append(f'<figure><img src="data:image/svg+xml;base64,{data}"><figcaption>{asset.get("name_en", asset["id"])}</figcaption></figure>')
+        kind, path = asset['data_url'].split('@@zx:b64:', 1)
+        data = base64.b64encode((theme / path.rstrip('@')).read_bytes()).decode()
+        cells.append(f'<figure><img src="{kind}{data}"><figcaption>{asset.get("name_en", asset["id"])}</figcaption></figure>')
     cols = 6
     page = Path(tempfile.mkdtemp(prefix='zx-artwork-')) / 'artwork.html'
     page.write_text(ARTWORK_PAGE % {'bg': background, 'ink': ink, 'cols': cols, 'cells': ''.join(cells)}, encoding='utf-8')
@@ -247,6 +247,7 @@ def capture_deck(chrome, deck, out, pages):
     written = []
     try:
         first, total = capture_slide(browser, deck, 1, 1920)
+        long = json.loads(browser.js('JSON.stringify(window.deckFitReport ? deckFitReport() : [])'))
         for page in page_list(pages, total):
             raw = first if page == 1 else capture_slide(browser, deck, page, 1920)[0]
             path = out / f'slide-{page:02d}.png'
@@ -256,6 +257,10 @@ def capture_deck(chrome, deck, out, pages):
     finally:
         browser.close()
     print(json.dumps({'deck': str(deck), 'pages': total, 'written': len(written), 'folder': str(out)}, indent=1))
+    for x in long:
+        print(f'TOO LONG page {x["page"]} ({x["title"]}): “{x["text"]}” {x["why"]}')
+    if long:
+        print(f'{len(long)} place(s) need shorter text, fewer items or a second page.')
 
 
 def main():
@@ -305,7 +310,8 @@ def main():
                 if int(old.stem.split('-')[1]) > total:
                     old.unlink()
         palette = styles[a.style].get('palette') or ['#FFFFFF', '#222222']
-        written.append(save(capture_artwork(browser, theme, out_dir, palette[0], palette[1]), out_dir / 'artwork.webp').name)
+        if (theme / 'graphics/catalog.json').is_file():      # themes without an artwork library have no artwork sheet
+            written.append(save(capture_artwork(browser, theme, out_dir, palette[0], palette[1]), out_dir / 'artwork.webp').name)
     finally:
         browser.close()
         shutil.rmtree(work, ignore_errors=True)

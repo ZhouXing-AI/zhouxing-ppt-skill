@@ -6,16 +6,19 @@ A project is what scripts/create_deck.py makes:
   deck.json            title, subtitle, download name, language and other deck metadata
   source/shell.html    the page around the slides: styles, player, toolbar, editors
   source/slides.html   the slides; this is the file you write
+  source/pages.json    instead of slides.html in themes that lay pages out by themselves (Indigo Fabric): you write
+                       only the content, source/layouts.py turns it into slides.html on every build
   source/ui.json       interface strings (optional)
   source/parts/        styles and scripts that the shell pulls in
   source/media/        pictures that slides or styles embed
   fonts/               font files and their character coverage records
-  graphics/            the artwork library: catalog.json and the SVG files
+  graphics/            the artwork library: catalog.json and the pictures (SVG or WebP)
   licenses/            licence texts that travel inside the finished HTML
 
 The shell and the slides use markers that are replaced here:
 
   @@zx:slides@@                 the content of source/slides.html
+  @@zx:layout-styles@@          style sheets of the layouts in use (projects with source/pages.json)
   @@zx:include:<path>@@         the text of a project file (styles and scripts in source/parts/)
   @@zx:b64:<path>@@             a project file as base64, inside a data: URL (fonts, artwork, pictures)
   @@zx:lang@@                   deck language: en or zh-CN
@@ -33,8 +36,10 @@ so it opens offline from disk.
 import argparse
 import base64
 import hashlib
+import importlib.util
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
 from html import escape
 from html.parser import HTMLParser
@@ -167,6 +172,21 @@ def check_fonts(project, text):
                          + ''.join(chr(n) for n in sorted(missing)))
 
 
+def lay_out(project):
+    """source/pages.json holds only content; the theme's own source/layouts.py makes the slides."""
+    keep, sys.dont_write_bytecode = sys.dont_write_bytecode, True
+    try:
+        spec = importlib.util.spec_from_file_location('zx_layouts', project / 'source/layouts.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        made = module.make(project)
+    finally:
+        sys.dont_write_bytecode = keep
+    (project / 'source/slides.html').write_text('<!-- Made from source/pages.json by build_deck.py. Edit pages.json; changes here are lost. -->\n'
+                                                + made['slides'] + '\n', encoding='utf-8')
+    return made
+
+
 def build(project, output=None, check=True):
     project = Path(project).resolve()
     src = project / 'source'
@@ -177,7 +197,11 @@ def build(project, output=None, check=True):
     if meta['lang'] not in {'en', 'zh-CN'}:
         raise ValueError('deck.json lang must be en or zh-CN.')
     shell = (src / 'shell.html').read_text(encoding='utf-8')
-    slides = (src / 'slides.html').read_text(encoding='utf-8')
+    if (src / 'pages.json').is_file():
+        made = lay_out(project)
+        slides, shell = made['slides'], shell.replace('@@zx:layout-styles@@', made['styles'])
+    else:
+        slides = (src / 'slides.html').read_text(encoding='utf-8')
     if shell.count('@@zx:slides@@') != 1:
         raise ValueError('source/shell.html must contain @@zx:slides@@ exactly once.')
     if '@@zx:slides@@' in slides:
