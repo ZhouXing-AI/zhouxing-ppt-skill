@@ -74,7 +74,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [1、Indigo Fabric · 深蓝布纹](references/indigo-fabric.md)
 
-**风格**：浅底上的深蓝丝线，一根红线标出目标；宋体标题；120 种汇报版式，数量和字长自动重排；能下载图表可改数的 PPTX\
+**特点**：100 页汇报版式；能下载 PPTX，图表改了数字，高低长短跟着变\
 **适合**：`年度总结` `述职` `季度汇报` `项目汇报`
 
 <img src="assets/styles/indigo-fabric/previews/slide-01.webp" alt="Indigo Fabric page 1" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-13.webp" alt="Indigo Fabric page 13" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-29.webp" alt="Indigo Fabric page 29" width="32%" />
@@ -82,7 +82,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [2、Steel · 精钢](references/steel.md)
 
-**风格**：冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰\
+**特点**：冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰\
 **适合**：`项目汇报` `方案评审` `产品与设计复盘`
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
@@ -90,7 +90,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [3、Warm · 暖意](references/warm.md)
 
-**风格**：暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读\
+**特点**：暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读\
 **适合**：`关怀` `服务` `社区` `教育` `团队文化`
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
@@ -98,7 +98,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [4、Overprint · 叠印](references/overprint.md)
 
-**风格**：米白纸上的双色叠印，窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹\
+**特点**：米白纸上的双色叠印，窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹\
 **适合**：`出版` `内容策划` `活动` `品牌` `调研发布`
 
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
@@ -106,7 +106,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [5、Assembly · 构合](references/assembly.md)
 
-**风格**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
+**特点**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
 **适合**：`方法论` `系统设计` `流程改进` `研究分析`
 
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
@@ -114,7 +114,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [6、Pinboard · 共创](references/pinboard.md)
 
-**风格**：暖纸与苔绿，印刷纹理、便签和纸胶带拼贴，图表种类最多\
+**特点**：暖纸与苔绿，印刷纹理、便签和纸胶带拼贴，图表种类最多\
 **适合**：`工作坊` `共创讨论` `项目复盘` `研究发现`
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />

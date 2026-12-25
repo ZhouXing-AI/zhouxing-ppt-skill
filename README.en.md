@@ -77,7 +77,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [1. Indigo Fabric](references/indigo-fabric.md)
 
-**Style**: Pale pages of indigo silk with one red thread for the target; serif headlines; 120 report layouts that re-flow as items and text change; downloads PPTX with charts you can still edit\
+**Highlights**: 100 report layouts; downloads PPTX: change a number in a chart and its bars and lines follow\
 **Best for**: `annual reviews` `performance reviews` `quarterly reports` `project reports`
 
 <img src="assets/styles/indigo-fabric/previews/slide-01.webp" alt="Indigo Fabric page 1" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-13.webp" alt="Indigo Fabric page 13" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-29.webp" alt="Indigo Fabric page 29" width="32%" />
@@ -85,7 +85,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [2. Steel](references/steel.md)
 
-**Style**: Cool grey paper, ink black and one vermilion accent; bold headlines beside machined silver sculptures; flat, precise charts\
+**Highlights**: Cool grey paper, ink black and one vermilion accent; bold headlines beside machined silver sculptures; flat, precise charts\
 **Best for**: `project reviews` `proposals` `design retrospectives`
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
@@ -93,7 +93,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [3. Warm](references/warm.md)
 
-**Style**: Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts\
+**Highlights**: Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts\
 **Best for**: `care` `service` `community` `education` `team culture`
 
 <img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
@@ -101,7 +101,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [4. Overprint](references/overprint.md)
 
-**Style**: Two-colour overprinting on cream paper, condensed poster headlines, paper grain, zine layouts and fine engraved rosettes\
+**Highlights**: Two-colour overprinting on cream paper, condensed poster headlines, paper grain, zine layouts and fine engraved rosettes\
 **Best for**: `publishing` `content strategy` `events` `brand work` `research releases`
 
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
@@ -109,7 +109,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [5. Assembly](references/assembly.md)
 
-**Style**: Warm paper and vermilion, technical structure drawings, serif headlines and multi-dimensional charts\
+**Highlights**: Warm paper and vermilion, technical structure drawings, serif headlines and multi-dimensional charts\
 **Best for**: `methods` `system design` `process improvement` `research analysis`
 
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
@@ -117,7 +117,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [6. Pinboard](references/pinboard.md)
 
-**Style**: Warm paper and moss green, print textures, sticky notes and tape collage, and the widest range of charts\
+**Highlights**: Warm paper and moss green, print textures, sticky notes and tape collage, and the widest range of charts\
 **Best for**: `workshops` `co-creation sessions` `retrospectives` `research findings`
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
