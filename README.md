@@ -53,7 +53,7 @@ git clone https://github.com/ZhouXing-AI/zhouxing-ppt-skill.git ~/.codex/skills/
 
 </details>
 
-觉得好用，点一下右上角的 Star，我会继续做新的主题。
+觉得好用，点一下右上角的 [Star](https://github.com/ZhouXing-AI/zhouxing-ppt-skill)，我会继续做新的主题。
 
 ## 使用
 
