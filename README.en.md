@@ -56,6 +56,8 @@ Any other agent that reads `SKILL.md` skills works the same way. Requires Python
 
 </details>
 
+If you find it useful, please click Star at the top right of this page. I will keep adding new themes.
+
 ## Use
 
 Just ask your agent, for example:
