@@ -56,7 +56,7 @@ Any other agent that reads `SKILL.md` skills works the same way. Requires Python
 
 </details>
 
-If you find it useful, please [star the repository](https://github.com/ZhouXing-AI/zhouxing-ppt-skill). I will keep adding new themes.
+If you find it useful, please <a href="https://github.com/ZhouXing-AI/zhouxing-ppt-skill#repo-title-component"><img src="assets/readme/star.svg" alt="Star" height="30" align="absmiddle" /></a> the repository. I will keep adding new themes.
 
 ## Use
 

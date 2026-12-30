@@ -53,7 +53,7 @@ git clone https://github.com/ZhouXing-AI/zhouxing-ppt-skill.git ~/.codex/skills/
 
 </details>
 
-觉得好用，点一下右上角的 [Star](https://github.com/ZhouXing-AI/zhouxing-ppt-skill)，我会继续做新的主题。
+觉得好用，点一下右上角的 <a href="https://github.com/ZhouXing-AI/zhouxing-ppt-skill#repo-title-component"><img src="assets/readme/star.svg" alt="Star" height="30" align="absmiddle" /></a>，我会继续做新的主题。
 
 ## 使用
 

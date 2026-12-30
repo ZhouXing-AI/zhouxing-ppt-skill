@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="30" viewBox="0 0 75 30" role="img" aria-label="Star">
+<style>.b{fill:#fff8e1;stroke:#e8c25a}.s{fill:#eaa800;stroke:#eaa800}.t{fill:#1f2328;font:600 15px -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif}@media (prefers-color-scheme:dark){.b{fill:#2d2410;stroke:#7d6320}.s{fill:#f2bd3a;stroke:#f2bd3a}.t{fill:#f0f6fc}}</style>
+<rect class="b" x="0.5" y="0.5" width="74" height="29" rx="7"/>
+<path class="s" d="M20.00 8.00L22.09 12.73L27.23 13.25L23.38 16.70L24.47 21.75L20.00 19.15L15.53 21.75L16.62 16.70L12.77 13.25L17.91 12.73Z" stroke-width="1.6" stroke-linejoin="round"/>
+<text class="t" x="33" y="15" dy=".36em">Star</text>
+</svg>
