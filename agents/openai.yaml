@@ -1,6 +1,6 @@
 interface:
   display_name: "zhouxing-ppt-skill"
-  short_description: "六套主题（Indigo Fabric、Steel、Warm、Overprint、Assembly、Pinboard）制作中英文离线 HTML 演示，可编辑文字、替换配图、下载 HTML 和 PDF；Indigo Fabric 还能下载图表可改数的 PPTX"
+  short_description: "六套主题（Indigo Fabric、Steel、Warm、Overprint、Assembly、Pinboard）制作中英文离线 HTML 演示，可编辑文字、下载 HTML 和 PDF；Indigo Fabric、Warm 还能下载图表可改数的 PPTX"
   default_prompt: "使用 $zhouxing-ppt-skill，沿用我指定的主题，按输入语言制作中文或英文 HTML 演示。"
 policy:
   allow_implicit_invocation: true

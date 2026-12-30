@@ -22,8 +22,22 @@ WarmCJK   LXGW WenKai GB Regular v1.530 (Chinese template only),
           the original file are unchanged (46,926 code points, no subsetting); the original
           copyright and licence information is kept.
 
-WarmSans, WarmMono, WarmHand, WarmType and WarmCJK are CSS names only. No font was subset for
-the sample text, so new text can use any character the original fonts contain.
+WarmSans, WarmMono, WarmHand, WarmType and WarmCJK are CSS names only. These fonts were not
+subset for the sample text, so new text can use any character the original fonts contain.
+
+Fonts embedded in the PPTX (the .woff files next to the fonts above)
+--------------------------------------------------------------------
+These are modified versions made for "Download PPTX": converted to static TrueType outlines, reduced to
+common characters, given one set of line-height values, and renamed. They keep the original copyright
+and licence texts in their name tables and stay under the licence of the font they come from.
+
+Warm Kai           from LXGW WenKai GB Regular v1.530, 10,241 characters (GB2312, common traditional
+                   characters, characters used in names, signs). SIL OFL 1.1
+Warm Sans          from Instrument Sans, weight 400. SIL OFL 1.1
+Warm Hand, Warm Hand Medium, Warm Hand Semi
+                   from Caveat, weights 400, 500 and 600. SIL OFL 1.1
+Warm Type          from Special Elite Regular. Apache License 2.0
+None of the new names contains a Reserved Font Name.
 
 Each font may be used commercially, embedded in HTML and PDF documents, and redistributed with
 this open-source Skill under its own licence. The fonts keep their own licences; they are not

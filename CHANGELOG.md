@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-30
+
+- **Warm** is now Warm · 暖调水彩 (it was 暖意), with 100 sample pages in English and Chinese, 99 layouts and a brighter palette. Pages are written as content in `source/pages.json`; `source/layouts/warm_*.py` works out sizes, line breaks, chart geometry, pictures and motion. A wrong field, a wrong count or text that cannot fit stops the build and lists every page that needs a change. `warm_make.py --show <layout>` prints the fields of one layout. Decks made with the old 30 pages keep working, because a deck carries its own templates.
+- Warm can download **PPTX**: text stays text, lines and cards become shapes, every painting is its own picture, and six layouts (`columns`, `bars`, `ring`, `stacked-bars`, `grouped-columns`, `waterfall`) become native charts whose numbers can still be changed; the fonts are embedded. Entrance motion comes along as native PowerPoint animation that plays by itself when a page opens.
+- Warm takes pictures you draw yourself: write a path in `art` and the plain background and the pale shadow under the object are removed, then it stands on the page like the theme's own pictures. `warm.md` has the prompts to copy, the layouts that take pictures and their sizes, and what to do when there is no picture at all.
+- Warm no longer has the replace-artwork panel: pictures are chosen in `source/pages.json`, and a deck is about 6.7 MB smaller. Its pointer is now one still picture, a small coral arrow, instead of a brush with a trail.
+- The Chinese README now shows Chinese theme names and Chinese screenshots, the English one English names and English screenshots.
+
 ## 1.1.0 — 2026-12-25
 
 - New theme **Indigo Fabric · 深蓝布纹** for reports and annual reviews: 100 sample pages in English and Chinese, one layout per page, plus 20 spare layouts (120 in all). Indigo silk on pale pages with one red thread for the target, serif fonts, 30 rendered artworks of thread, cloth and tailoring tools, and its own cursor: a steel needle trailing a red thread.

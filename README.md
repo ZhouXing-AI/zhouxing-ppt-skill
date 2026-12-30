@@ -6,17 +6,18 @@
 
 # zhouxing-ppt-skill
 
-**v1.1.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
+**v1.2.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
 ## 功能
 
 - **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），能读取 Skill、能运行 Python 的 Agent 都能用，例如：
   - 国外：Claude Code、Codex、Antigravity、Cursor（现名 Grok Build）、GitHub Copilot、OpenClaw、Manus
   - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
-- **六套主题**：Indigo Fabric 深蓝布纹、Steel 精钢、Warm 暖意、Overprint 叠印、Assembly 构合、Pinboard 共创
-- **每套 30 页样稿**（Indigo Fabric 100 页）：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
-- **每套 30 幅原创配图**（Indigo Fabric 是渲染的线和布，其余五套是 SVG），播放时可一键替换
-- **Indigo Fabric 能下载 PPTX**：30 种图表是原生图表、6 种表格是原生表格，在 WPS 里还能改数字，字体内嵌
+- **六套主题**：深蓝布纹、精钢、暖调水彩、叠印、构合、共创
+- **每套 30 页样稿**（深蓝布纹、暖调水彩 100 页）：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
+- **每套 30 幅原创配图**（深蓝布纹是渲染的线和布，其余五套是 SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）
+- **深蓝布纹、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，暖调水彩有 6 种原生图表，在 WPS 里还能改数字；暖调水彩放映时带进场动画；字体内嵌
+- **能放 Agent 自己画的图**（暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
 - **中英文两份模板**，字号、字距分别调过；字体全部内嵌，断网也能打开
 - 成品是**一个 HTML 文件**：浏览器里可编辑文字、替换配图、开关动效、下载 HTML 和 PDF
 - 每套都有自己的**鼠标指针**和**进场动效**
@@ -56,71 +57,71 @@ git clone https://github.com/ZhouXing-AI/zhouxing-ppt-skill.git ~/.codex/skills/
 
 直接对 Agent 说，例如：
 
-> 用 zhouxing-ppt-skill 的 Warm 主题，把这份年度志愿者总结做成 12 页的中文演示。
+> 用 zhouxing-ppt-skill 的暖调水彩主题，把这份年度志愿者总结做成 12 页的演示。
 
-> Use the Steel theme from zhouxing-ppt-skill to turn these notes into an English project review.
+> 用 zhouxing-ppt-skill 的深蓝布纹主题，把这份年度工作总结做成 20 页的演示，我要下载 PPTX。
 
 Agent 会按 [SKILL.md](SKILL.md) 的步骤：建工作副本 → 按内容改写页面 → 打包成 `index.html` → 截图检查。也可以手动操作：
 
 ```sh
 python3 scripts/create_deck.py --style warm --lang zh-CN --title "年度总结" --out ~/Desktop/annual-review
-# 编辑 ~/Desktop/annual-review/source/slides.html（Indigo Fabric 主题编辑 source/pages.json）
+# 编辑 ~/Desktop/annual-review/source/pages.json（深蓝布纹、暖调水彩；其他主题编辑 source/slides.html）
 python3 scripts/build_deck.py --project ~/Desktop/annual-review
 ```
 
-播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除 Indigo Fabric 外，成品不是 PPTX 文件。
+播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、暖调水彩外，成品不是 PPTX 文件。
 
 ## 主题
 
-### [1、Indigo Fabric · 深蓝布纹](references/indigo-fabric.md)
+### [1、深蓝布纹](references/indigo-fabric.md)
 
 **特点**：100 页汇报版式；能下载 PPTX，图表改了数字，高低长短跟着变\
 **适合**：`年度总结` `述职` `季度汇报` `项目汇报`
 
-<img src="assets/styles/indigo-fabric/previews/slide-01.webp" alt="Indigo Fabric page 1" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-13.webp" alt="Indigo Fabric page 13" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-29.webp" alt="Indigo Fabric page 29" width="32%" />
-<img src="assets/styles/indigo-fabric/previews/slide-35.webp" alt="Indigo Fabric page 35" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-63.webp" alt="Indigo Fabric page 63" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-50.webp" alt="Indigo Fabric page 50" width="32%" />
+<img src="assets/readme/zh-CN/indigo-fabric-01.webp" alt="深蓝布纹 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-13.webp" alt="深蓝布纹 第 13 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-29.webp" alt="深蓝布纹 第 29 页" width="32%" />
+<img src="assets/readme/zh-CN/indigo-fabric-35.webp" alt="深蓝布纹 第 35 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-63.webp" alt="深蓝布纹 第 63 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-50.webp" alt="深蓝布纹 第 50 页" width="32%" />
 
-### [2、Steel · 精钢](references/steel.md)
+### [2、精钢](references/steel.md)
 
 **特点**：冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰\
 **适合**：`项目汇报` `方案评审` `产品与设计复盘`
 
-<img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-03.webp" alt="Steel page 3" width="32%" /> <img src="assets/styles/steel/previews/slide-08.webp" alt="Steel page 8" width="32%" />
-<img src="assets/styles/steel/previews/slide-18.webp" alt="Steel page 18" width="32%" /> <img src="assets/styles/steel/previews/slide-21.webp" alt="Steel page 21" width="32%" /> <img src="assets/styles/steel/previews/slide-24.webp" alt="Steel page 24" width="32%" />
+<img src="assets/readme/zh-CN/steel-01.webp" alt="精钢 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-03.webp" alt="精钢 第 3 页" width="32%" /> <img src="assets/readme/zh-CN/steel-08.webp" alt="精钢 第 8 页" width="32%" />
+<img src="assets/readme/zh-CN/steel-18.webp" alt="精钢 第 18 页" width="32%" /> <img src="assets/readme/zh-CN/steel-21.webp" alt="精钢 第 21 页" width="32%" /> <img src="assets/readme/zh-CN/steel-24.webp" alt="精钢 第 24 页" width="32%" />
 
-### [3、Warm · 暖意](references/warm.md)
+### [3、暖调水彩](references/warm.md)
 
-**特点**：暖纸与淡水彩、手写体标题、温柔的日常静物，图表安静易读\
-**适合**：`关怀` `服务` `社区` `教育` `团队文化`
+**特点**：100 页水彩版式，字多字少自动排好；能下载 PPTX，放映时带动画\
+**适合**：`教学课件` `活动策划` `团队分享` `社区公益` `品牌故事`
 
-<img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
-<img src="assets/styles/warm/previews/slide-27.webp" alt="Warm page 27" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
+<img src="assets/readme/zh-CN/warm-89.webp" alt="暖调水彩 第 89 页" width="32%" /> <img src="assets/readme/zh-CN/warm-85.webp" alt="暖调水彩 第 85 页" width="32%" /> <img src="assets/readme/zh-CN/warm-72.webp" alt="暖调水彩 第 72 页" width="32%" />
+<img src="assets/readme/zh-CN/warm-84.webp" alt="暖调水彩 第 84 页" width="32%" /> <img src="assets/readme/zh-CN/warm-94.webp" alt="暖调水彩 第 94 页" width="32%" /> <img src="assets/readme/zh-CN/warm-82.webp" alt="暖调水彩 第 82 页" width="32%" />
 
-### [4、Overprint · 叠印](references/overprint.md)
+### [4、叠印](references/overprint.md)
 
 **特点**：米白纸上的双色叠印，窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹\
 **适合**：`出版` `内容策划` `活动` `品牌` `调研发布`
 
-<img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
-<img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
+<img src="assets/readme/zh-CN/overprint-01.webp" alt="叠印 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-02.webp" alt="叠印 第 2 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-07.webp" alt="叠印 第 7 页" width="32%" />
+<img src="assets/readme/zh-CN/overprint-14.webp" alt="叠印 第 14 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-19.webp" alt="叠印 第 19 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-30.webp" alt="叠印 第 30 页" width="32%" />
 
-### [5、Assembly · 构合](references/assembly.md)
+### [5、构合](references/assembly.md)
 
 **特点**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
 **适合**：`方法论` `系统设计` `流程改进` `研究分析`
 
-<img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
-<img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
+<img src="assets/readme/zh-CN/assembly-01.webp" alt="构合 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-03.webp" alt="构合 第 3 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-07.webp" alt="构合 第 7 页" width="32%" />
+<img src="assets/readme/zh-CN/assembly-05.webp" alt="构合 第 5 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-28.webp" alt="构合 第 28 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-29.webp" alt="构合 第 29 页" width="32%" />
 
-### [6、Pinboard · 共创](references/pinboard.md)
+### [6、共创](references/pinboard.md)
 
 **特点**：暖纸与苔绿，印刷纹理、便签和纸胶带拼贴，图表种类最多\
 **适合**：`工作坊` `共创讨论` `项目复盘` `研究发现`
 
-<img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
-<img src="assets/styles/pinboard/previews/slide-04.webp" alt="Pinboard page 4" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" /> <img src="assets/styles/pinboard/previews/slide-05.webp" alt="Pinboard page 5" width="32%" />
+<img src="assets/readme/zh-CN/pinboard-01.webp" alt="共创 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/pinboard-02.webp" alt="共创 第 2 页" width="32%" /> <img src="assets/readme/zh-CN/pinboard-03.webp" alt="共创 第 3 页" width="32%" />
+<img src="assets/readme/zh-CN/pinboard-04.webp" alt="共创 第 4 页" width="32%" /> <img src="assets/readme/zh-CN/pinboard-06.webp" alt="共创 第 6 页" width="32%" /> <img src="assets/readme/zh-CN/pinboard-05.webp" alt="共创 第 5 页" width="32%" />
 
-截图是英文样稿；每套也有同样页数的中文样稿。
+截图是中文样稿；每套也有同样页数的英文样稿。
 
 ## 仓库结构
 
@@ -130,7 +131,7 @@ styles.json              主题登记表
 references/              各主题说明、写作与图表规则、维护说明
 scripts/                 create_deck.py · build_deck.py · capture_previews.py · check_skill.py
 assets/styles/<主题>/     模板、字体、配图、许可、预览图
-assets/readme/           本页用到的按钮图
+assets/readme/           本页用到的按钮图和中文截图
 ```
 
 扩充样稿或新增主题见 [references/maintaining.md](references/maintaining.md)；发布前运行 `python3 scripts/check_skill.py`。

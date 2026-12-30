@@ -114,7 +114,7 @@ def main(only=None):
         if f'`{s["id"]}`' not in skill_md:
             problems.append(f'SKILL.md does not list {s["id"]}')
         for text in readmes:
-            if f'assets/styles/{s["id"]}/' not in text:
+            if f'](references/{s["id"]}.md)' not in text:
                 problems.append(f'a README does not show {s["id"]}')
     for path in SKILL.rglob('*'):
         if path.is_file() and path.suffix in TEXT and '.git' not in path.parts and path.name not in ('pdf-lib.js', 'html-to-image.js'):

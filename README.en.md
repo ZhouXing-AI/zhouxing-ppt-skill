@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.1.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
+**v1.2.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
 ## Features
 
@@ -14,9 +14,10 @@
   - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
 - **Six themes**: Indigo Fabric, Steel, Warm, Overprint, Assembly and Pinboard
-- **30 sample pages per theme** (100 in Indigo Fabric): covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
-- **30 original illustrations per theme** (rendered thread and cloth in Indigo Fabric, SVG in the other five), swappable while presenting
-- **Indigo Fabric downloads PPTX**: 30 chart layouts become native charts and 6 become native tables, so numbers can still be changed in WPS; fonts are embedded
+- **30 sample pages per theme** (100 in Indigo Fabric and Warm): covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
+- **30 original illustrations per theme** (rendered thread and cloth in Indigo Fabric, SVG in the other five), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button)
+- **Indigo Fabric and Warm download PPTX**: Indigo Fabric has 30 native charts and 6 native tables, Warm has 6 native charts, so numbers can still be changed in WPS; Warm keeps its entrance animations; fonts are embedded
+- **Takes pictures your agent draws** (Warm): the guide has prompts ready to copy; write the file name and the white background is removed for you
 - **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
 - The result is **a single HTML file**: edit text in the browser, replace artwork, toggle motion, download HTML or PDF
 - Each theme has its own **cursor** and **entrance motion**
@@ -61,17 +62,17 @@ Just ask your agent, for example:
 
 > Use the Steel theme from zhouxing-ppt-skill to turn these notes into an English project review.
 
-> 用 zhouxing-ppt-skill 的 Warm 主题，把这份年度志愿者总结做成 12 页的中文演示。
+> Use the Warm theme from zhouxing-ppt-skill to make a 12-page deck from this volunteer report, and I would like to download it as PPTX.
 
 The agent follows [SKILL.md](SKILL.md) (written in Chinese): create a working copy → rewrite the pages for your content → build `index.html` → check screenshots. You can also do it by hand:
 
 ```sh
 python3 scripts/create_deck.py --style steel --lang en --title "Project review" --out ~/Desktop/project-review
-# edit ~/Desktop/project-review/source/slides.html (source/pages.json for the Indigo Fabric theme)
+# edit ~/Desktop/project-review/source/slides.html (source/pages.json for the Indigo Fabric and Warm themes)
 python3 scripts/build_deck.py --project ~/Desktop/project-review
 ```
 
-While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork, toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo Fabric, the output is not a PPTX file.
+While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Warm), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo Fabric and Warm, the output is not a PPTX file.
 
 ## Themes
 
@@ -93,11 +94,11 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [3. Warm](references/warm.md)
 
-**Highlights**: Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts\
-**Best for**: `care` `service` `community` `education` `team culture`
+**Highlights**: 100 watercolour layouts that fit themselves to your text; downloads PPTX with entrance animations\
+**Best for**: `lessons` `event planning` `team sharing` `community projects` `brand stories`
 
-<img src="assets/styles/warm/previews/slide-01.webp" alt="Warm page 1" width="32%" /> <img src="assets/styles/warm/previews/slide-02.webp" alt="Warm page 2" width="32%" /> <img src="assets/styles/warm/previews/slide-10.webp" alt="Warm page 10" width="32%" />
-<img src="assets/styles/warm/previews/slide-27.webp" alt="Warm page 27" width="32%" /> <img src="assets/styles/warm/previews/slide-17.webp" alt="Warm page 17" width="32%" /> <img src="assets/styles/warm/previews/slide-19.webp" alt="Warm page 19" width="32%" />
+<img src="assets/styles/warm/previews/slide-89.webp" alt="Warm page 89" width="32%" /> <img src="assets/styles/warm/previews/slide-85.webp" alt="Warm page 85" width="32%" /> <img src="assets/styles/warm/previews/slide-72.webp" alt="Warm page 72" width="32%" />
+<img src="assets/styles/warm/previews/slide-84.webp" alt="Warm page 84" width="32%" /> <img src="assets/styles/warm/previews/slide-94.webp" alt="Warm page 94" width="32%" /> <img src="assets/styles/warm/previews/slide-82.webp" alt="Warm page 82" width="32%" />
 
 ### [4. Overprint](references/overprint.md)
 
@@ -123,7 +124,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
 <img src="assets/styles/pinboard/previews/slide-04.webp" alt="Pinboard page 4" width="32%" /> <img src="assets/styles/pinboard/previews/slide-06.webp" alt="Pinboard page 6" width="32%" /> <img src="assets/styles/pinboard/previews/slide-05.webp" alt="Pinboard page 5" width="32%" />
 
-Screenshots show the English samples; every theme also ships the same pages in Chinese.
+Screenshots show the English samples; every theme also ships the same number of pages in Chinese.
 
 ## Repository layout
 
@@ -133,7 +134,7 @@ styles.json              theme registry
 references/              per-theme guides, writing and chart rules, maintenance notes
 scripts/                 create_deck.py · build_deck.py · capture_previews.py · check_skill.py
 assets/styles/<theme>/   templates, fonts, artwork, licences, previews
-assets/readme/           buttons used on this page
+assets/readme/           buttons and Chinese screenshots for the two READMEs
 ```
 
 To add layouts or themes see [references/maintaining.md](references/maintaining.md) (Chinese); run `python3 scripts/check_skill.py` before a release.

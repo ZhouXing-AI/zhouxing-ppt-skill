@@ -1,6 +1,6 @@
 {
   "name": "zhouxing-ppt-skill",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "styles": [
     {
       "id": "indigo-fabric",
@@ -37,16 +37,16 @@
     {
       "id": "warm",
       "order": 3,
-      "name": "Warm · 暖意",
+      "name": "Warm · 暖调水彩",
       "name_en": "Warm",
-      "name_zh": "暖意",
-      "aliases": ["第三套", "Warm", "暖意", "水彩主题", "温暖手写主题"],
-      "summary_en": "Warm paper and soft watercolour, handwritten headlines, gentle everyday still lifes and quiet, readable charts.",
-      "summary_zh": "暖纸与淡水彩、手写体标题、温柔的日常静物与安静易读的图表。",
-      "palette": ["#EEE7D6", "#4D382C", "#A2AF8A", "#C7A18A"],
+      "name_zh": "暖调水彩",
+      "aliases": ["第三套", "Warm", "暖调水彩", "暖意", "水彩主题", "温暖手写主题"],
+      "summary_en": "Bright watercolour objects on warm paper with handwritten headlines: 99 layouts that rearrange themselves around your content, from plain charts to a cat holding your QR code.",
+      "summary_zh": "暖纸上的水彩小物、手写体标题：99 种版式按内容自动排，图表、流程、对比、原话都画成日常的东西。",
+      "palette": ["#FCF7EC", "#3A2116", "#6FAE5A", "#E0694A"],
       "guide": "references/warm.md",
       "previews": "assets/styles/warm/previews/",
-      "pages": 30,
+      "pages": 100,
       "artwork": 30,
       "languages": ["en", "zh-CN"]
     },

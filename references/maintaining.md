@@ -8,7 +8,7 @@
 assets/styles/<id>/
   deck.json                 英文样稿的元数据（title、subtitle、download_name、style、lang、fonts）
   source/shell.html         页面外壳（带 @@zx:…@@ 记号）
-  source/slides.html        英文样稿的全部页面（Indigo Fabric 没有，见下面“Indigo Fabric 的版式”）
+  source/slides.html        英文样稿的全部页面（Indigo Fabric、Warm 没有，见下面“Indigo Fabric 的版式”“Warm 的版式”）
   source/parts/*.css|*.js   样式、播放器、配图面板、鼠标、动效、PDF 导出、两个第三方库
   source/ui.json            界面文字
   source/media/             页面内嵌的少量图片
@@ -24,7 +24,7 @@ assets/styles/<id>/
 
 ## 给一套主题加版式（30 → 50 → 80 → 100 页）
 
-1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Steel 是新的 `steel-<名称>` 和 `data-layout-id`，Warm 是新的 `warm-<名称>-page` 和 `wNN-` 前缀，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
+1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Steel 是新的 `steel-<名称>` 和 `data-layout-id`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
 2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
 3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`（Overprint 除外），要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
 4. **动效**：Pinboard、Assembly 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
@@ -35,7 +35,29 @@ assets/styles/<id>/
    python3 scripts/capture_previews.py --style <id>     # 重拍英文预览（需要 Chrome；有 Pillow 时存 WebP）
    ```
    逐页看新截图，再看中文版（`create_deck.py --lang zh-CN` 建一份、`capture_previews.py --deck` 截图）。
-7. **登记**：`styles.json` 里改 `pages`；`references/<id>.md` 的版式表加上新页（页码、名称、底色、适合什么）；README 里要换展示页时一起换。
+7. **登记**：`styles.json` 里改 `pages`；`references/<id>.md` 的版式表加上新页（页码、名称、底色、适合什么）；README 里要换展示页时一起换（英文 README 直接用 `previews/`，中文 README 的截图在 `assets/readme/zh-CN/`，1280×720 的 WebP）。
+
+### Warm 的版式
+
+没有 `slides.html`，页面由内容和程序合成：
+
+```
+source/pages.json              英文样稿 100 页的内容（中文在 locales/zh-CN/source/pages.json）
+source/layouts.py              入口，调用 source/layouts/warm_make.py
+source/layouts/warm_make.py    读 pages.json、按字段表检查、出页；--list 列出版式，--show <版式> 打印一种版式的字段和例子
+source/layouts/warm_core.py    量字宽、折行、缩字号、放不下就停、纸和水彩底、配图位、小图；warm_metrics.json 是字宽表
+source/layouts/warm_a … i.py   99 种版式，一种一个函数：@layout('<名字>', '<什么时候用>', <字段表>)
+source/layouts/warm_tone.py    统一调色：代码里写安静的旧色，出页时换成现在的鲜艳颜色；写成 #!rrggbb 就不动
+source/layouts/warm_fields.md  每种版式的字段、字数上限、例子（--show 从这里取）；warm_english.json 是英文例子
+source/layouts/warm_qr.py      二维码；warm_cuts.json、warm_pics.json、warm_artbox.json 是大字切口、小图和配图的尺寸
+source/media/n-*、v-*.webp     画好的零件（已经调好色）
+previews/overview-*.webp       中英文总览图，每张 25 页，标着页码和版式名
+source/parts/layouts.css、motion.js   新页面的公共样式、入场动效（data-m="动作 延时"）
+source/parts/pptx-export.js    “下载 PPTX”：文字是文本框，简单的线和卡片是形状，画是透明底图片，六种图表是原生图表（版式里用 chart(…) 给出数据，用 data-n 标出由图表代替的部分）；data-m 的动效照 motion.js 里的 deckMoves 换成 PPT 动画，加了新动作只改 motion.js，导出会自己跟上
+fonts/Warm*.woff               只给 PPTX 内嵌用，放在 #pptx-fonts 里，不参与网页显示
+```
+
+加一个版式：在某个 `warm_*.py` 里照现有的写法加一个 `@layout` 函数，位置和大小都从项数、字宽算出来；两种语言的 `pages.json` 各加一页；`warm_fields.md` 加一节，`references/warm.md` 的“按用途找”和版式表各加一处；最少、最多两种数量、字写长和写短各打包看一遍。改 `warm_core.py` 或 `warm_tone.py` 会影响全部版式，改完要把 100 页都看一遍。
 
 ### Indigo Fabric 的版式
 
