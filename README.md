@@ -79,7 +79,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [1、深蓝布纹 · 100 页](references/indigo-fabric.md)
 
-**特点**：总共有 100 页模板；能导出 HTML、PDF 格式；能导出 PPTX 格式，图表的数字改动后，图表跟着变化\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；改数字，图表跟着变\
 **适合**：`年度总结` `述职` `季度汇报` `项目汇报`
 
 <img src="assets/readme/zh-CN/indigo-fabric-01.webp" alt="深蓝布纹 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-13.webp" alt="深蓝布纹 第 13 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-29.webp" alt="深蓝布纹 第 29 页" width="32%" />
@@ -95,7 +95,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [2、银钢红漆 · 100 页](references/steel.md)
 
-**特点**：总共有 100 页模板；能导出 HTML、PDF 格式；能导出 PPTX 格式，并且放映时附带动画效果，图表的数字改动后，图表跟着变化\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，改数字，图表跟着变\
 **适合**：`经营分析` `项目汇报` `年度复盘` `方案评审` `产品发布`
 
 <img src="assets/readme/zh-CN/steel-01.webp" alt="银钢红漆 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-07.webp" alt="银钢红漆 第 7 页" width="32%" /> <img src="assets/readme/zh-CN/steel-16.webp" alt="银钢红漆 第 16 页" width="32%" />
@@ -111,7 +111,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [3、暖调水彩 · 100 页](references/warm.md)
 
-**特点**：总共有 100 页模板；能导出 HTML、PDF 格式；能导出 PPTX 格式，并且放映时附带动画效果，6 种图表的数字改动后，图表跟着变化\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，6 种图表改数字会跟着变\
 **适合**：`教学课件` `活动策划` `团队分享` `社区公益` `品牌故事`
 
 <img src="assets/readme/zh-CN/warm-89.webp" alt="暖调水彩 第 89 页" width="32%" /> <img src="assets/readme/zh-CN/warm-85.webp" alt="暖调水彩 第 85 页" width="32%" /> <img src="assets/readme/zh-CN/warm-72.webp" alt="暖调水彩 第 72 页" width="32%" />
