@@ -8,7 +8,11 @@
 
 **v1.3.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
-<img src="assets/readme/en/motion.webp" alt="Entrance animations on eight pages of Steel, Indigo and Warm" width="100%" />
+<picture>
+  <source type="image/heic" srcset="assets/readme/en/motion.webp">
+  <source type="image/avif" srcset="assets/readme/en/motion.avif">
+  <img src="assets/readme/en/motion.webp" alt="Entrance animations on eight pages of Steel, Indigo and Warm" width="100%">
+</picture>
 
 ## Features
 

@@ -8,7 +8,11 @@
 
 **v1.3.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
-<img src="assets/readme/zh-CN/motion.webp" alt="翻页时的进场动画：银钢红漆、深蓝布纹、暖调水彩里的八页" width="100%" />
+<picture>
+  <source type="image/heic" srcset="assets/readme/zh-CN/motion.webp">
+  <source type="image/avif" srcset="assets/readme/zh-CN/motion.avif">
+  <img src="assets/readme/zh-CN/motion.webp" alt="翻页时的进场动画：银钢红漆、深蓝布纹、暖调水彩里的八页" width="100%">
+</picture>
 
 ## 功能
 
