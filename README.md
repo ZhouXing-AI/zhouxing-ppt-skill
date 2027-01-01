@@ -8,6 +8,8 @@
 
 **v1.3.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
+<img src="assets/readme/zh-CN/motion.webp" alt="翻页时的进场动画：银钢红漆、深蓝布纹、暖调水彩里的八页" width="100%" />
+
 ## 功能
 
 - **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），能读取 Skill、能运行 Python 的 Agent 都能用，例如：

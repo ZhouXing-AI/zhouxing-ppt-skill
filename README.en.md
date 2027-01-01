@@ -8,6 +8,8 @@
 
 **v1.3.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
+<img src="assets/readme/en/motion.webp" alt="Entrance animations on eight pages of Steel, Indigo and Warm" width="100%" />
+
 ## Features
 
 - **Works with common agents**: a standard skill (`SKILL.md`) that any agent able to read skills and run Python can use, for example:
