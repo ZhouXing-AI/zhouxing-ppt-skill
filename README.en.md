@@ -98,7 +98,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [2. Steel · 100 pages](references/steel.md)
 
-**Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
+**Highlights**: 100 templates; HTML, PDF and PPTX; charts follow your numbers\
 **Best for**: `business reviews` `project updates` `annual recaps` `proposals` `product launches`
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-07.webp" alt="Steel page 7" width="32%" /> <img src="assets/styles/steel/previews/slide-16.webp" alt="Steel page 16" width="32%" />
@@ -114,7 +114,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [3. Warm · 100 pages](references/warm.md)
 
-**Highlights**: 100 templates; HTML, PDF and animated PPTX; 6 kinds of chart follow your numbers\
+**Highlights**: 100 templates; HTML, PDF and PPTX; charts follow your numbers\
 **Best for**: `lessons` `event planning` `team sharing` `community projects` `brand stories`
 
 <img src="assets/styles/warm/previews/slide-89.webp" alt="Warm page 89" width="32%" /> <img src="assets/styles/warm/previews/slide-85.webp" alt="Warm page 85" width="32%" /> <img src="assets/styles/warm/previews/slide-72.webp" alt="Warm page 72" width="32%" />
