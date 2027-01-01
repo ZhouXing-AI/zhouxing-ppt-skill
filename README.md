@@ -14,7 +14,7 @@
   - 国外：Claude Code、Codex、Antigravity、Cursor（现名 Grok Build）、GitHub Copilot、OpenClaw、Manus
   - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
 - **六套主题**：深蓝布纹、银钢红漆、暖调水彩、叠印、构合、共创
-- **每套 30 页样稿**（深蓝布纹、银钢红漆、暖调水彩 100 页）：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
+- **一套就有 100 页样稿**：深蓝布纹、银钢红漆、暖调水彩已经做满 100 页；叠印、构合、共创现在各 30 页，会继续加到 100 页。封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式
 - **五套各带 30 幅原创配图**（深蓝布纹是渲染的线和布，其余四套是 SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；银钢红漆不用配图，钢件就是图表，按你的数字画好
 - **深蓝布纹、银钢红漆、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，改了数字图会跟着变；银钢红漆、暖调水彩放映时带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
 - **能放 Agent 自己画的图**（银钢红漆、暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
@@ -75,7 +75,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ## 主题
 
-### [1、深蓝布纹](references/indigo-fabric.md)
+### [1、深蓝布纹 · 100 页](references/indigo-fabric.md)
 
 **特点**：100 页汇报版式；能下载 PPTX，图表改了数字，高低长短跟着变\
 **适合**：`年度总结` `述职` `季度汇报` `项目汇报`
@@ -83,7 +83,15 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/indigo-fabric-01.webp" alt="深蓝布纹 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-13.webp" alt="深蓝布纹 第 13 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-29.webp" alt="深蓝布纹 第 29 页" width="32%" />
 <img src="assets/readme/zh-CN/indigo-fabric-35.webp" alt="深蓝布纹 第 35 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-63.webp" alt="深蓝布纹 第 63 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-50.webp" alt="深蓝布纹 第 50 页" width="32%" />
 
-### [2、银钢红漆](references/steel.md)
+<details>
+<summary><b>展开看全部 100 页</b></summary>
+<br>
+
+<img src="assets/readme/zh-CN/indigo-fabric-100.webp" alt="深蓝布纹全部 100 页" width="97%" />
+
+</details>
+
+### [2、银钢红漆 · 100 页](references/steel.md)
 
 **特点**：100 页版式；能下载 PPTX，放映时带动画，30 种图表改了数字会跟着变\
 **适合**：`经营分析` `项目汇报` `年度复盘` `方案评审` `产品发布`
@@ -91,7 +99,15 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/steel-01.webp" alt="银钢红漆 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-07.webp" alt="银钢红漆 第 7 页" width="32%" /> <img src="assets/readme/zh-CN/steel-16.webp" alt="银钢红漆 第 16 页" width="32%" />
 <img src="assets/readme/zh-CN/steel-19.webp" alt="银钢红漆 第 19 页" width="32%" /> <img src="assets/readme/zh-CN/steel-42.webp" alt="银钢红漆 第 42 页" width="32%" /> <img src="assets/readme/zh-CN/steel-49.webp" alt="银钢红漆 第 49 页" width="32%" />
 
-### [3、暖调水彩](references/warm.md)
+<details>
+<summary><b>展开看全部 100 页</b></summary>
+<br>
+
+<img src="assets/readme/zh-CN/steel-100.webp" alt="银钢红漆全部 100 页" width="97%" />
+
+</details>
+
+### [3、暖调水彩 · 100 页](references/warm.md)
 
 **特点**：100 页水彩版式，字多字少自动排好；能下载 PPTX，放映时带动画\
 **适合**：`教学课件` `活动策划` `团队分享` `社区公益` `品牌故事`
@@ -99,7 +115,15 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/warm-89.webp" alt="暖调水彩 第 89 页" width="32%" /> <img src="assets/readme/zh-CN/warm-85.webp" alt="暖调水彩 第 85 页" width="32%" /> <img src="assets/readme/zh-CN/warm-72.webp" alt="暖调水彩 第 72 页" width="32%" />
 <img src="assets/readme/zh-CN/warm-84.webp" alt="暖调水彩 第 84 页" width="32%" /> <img src="assets/readme/zh-CN/warm-94.webp" alt="暖调水彩 第 94 页" width="32%" /> <img src="assets/readme/zh-CN/warm-82.webp" alt="暖调水彩 第 82 页" width="32%" />
 
-### [4、叠印](references/overprint.md)
+<details>
+<summary><b>展开看全部 100 页</b></summary>
+<br>
+
+<img src="assets/readme/zh-CN/warm-100.webp" alt="暖调水彩全部 100 页" width="97%" />
+
+</details>
+
+### [4、叠印 · 30 页](references/overprint.md)
 
 **特点**：米白纸上的双色叠印，窄体海报大标题、纸张肌理、小刊编排、细线雕刻圆纹\
 **适合**：`出版` `内容策划` `活动` `品牌` `调研发布`
@@ -107,7 +131,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/overprint-01.webp" alt="叠印 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-02.webp" alt="叠印 第 2 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-07.webp" alt="叠印 第 7 页" width="32%" />
 <img src="assets/readme/zh-CN/overprint-14.webp" alt="叠印 第 14 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-19.webp" alt="叠印 第 19 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-30.webp" alt="叠印 第 30 页" width="32%" />
 
-### [5、构合](references/assembly.md)
+### [5、构合 · 30 页](references/assembly.md)
 
 **特点**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
 **适合**：`方法论` `系统设计` `流程改进` `研究分析`
@@ -115,7 +139,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/assembly-01.webp" alt="构合 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-03.webp" alt="构合 第 3 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-07.webp" alt="构合 第 7 页" width="32%" />
 <img src="assets/readme/zh-CN/assembly-05.webp" alt="构合 第 5 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-28.webp" alt="构合 第 28 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-29.webp" alt="构合 第 29 页" width="32%" />
 
-### [6、共创](references/pinboard.md)
+### [6、共创 · 30 页](references/pinboard.md)
 
 **特点**：暖纸与苔绿，印刷纹理、便签和纸胶带拼贴，图表种类最多\
 **适合**：`工作坊` `共创讨论` `项目复盘` `研究发现`

@@ -14,7 +14,7 @@
   - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
 - **Six themes**: Indigo, Steel, Warm, Overprint, Assembly and Pinboard
-- **30 sample pages per theme** (100 in Indigo, Steel and Warm): covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content. More layouts will be added over time.
+- **100 sample pages in one theme**: Indigo, Steel and Warm already have all 100; Overprint, Assembly and Pinboard have 30 each for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
 - **30 original illustrations in each of five themes** (rendered thread and cloth in Indigo, SVG in the other four), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Steel needs none: its steel parts are the charts, drawn from your numbers
 - **Indigo, Steel and Warm download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts and Warm has 6, and they follow when you change a number; Steel and Warm keep their entrance animations; fonts are embedded; all checked in WPS for Mac
 - **Takes pictures your agent draws** (Steel and Warm): the guides have prompts ready to copy; write the file name and the white background is removed for you
@@ -78,7 +78,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ## Themes
 
-### [1. Indigo](references/indigo-fabric.md)
+### [1. Indigo · 100 pages](references/indigo-fabric.md)
 
 **Highlights**: 100 report layouts; downloads PPTX: change a number in a chart and its bars and lines follow\
 **Best for**: `annual reviews` `performance reviews` `quarterly reports` `project reports`
@@ -86,7 +86,15 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/indigo-fabric/previews/slide-01.webp" alt="Indigo page 1" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-13.webp" alt="Indigo page 13" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-29.webp" alt="Indigo page 29" width="32%" />
 <img src="assets/styles/indigo-fabric/previews/slide-35.webp" alt="Indigo page 35" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-63.webp" alt="Indigo page 63" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-50.webp" alt="Indigo page 50" width="32%" />
 
-### [2. Steel](references/steel.md)
+<details>
+<summary><b>See all 100 pages</b></summary>
+<br>
+
+<img src="assets/readme/en/indigo-fabric-100.webp" alt="All 100 pages of Indigo" width="97%" />
+
+</details>
+
+### [2. Steel · 100 pages](references/steel.md)
 
 **Highlights**: 100 layouts; downloads PPTX with animations, and 30 charts follow when you change a number\
 **Best for**: `business reviews` `project updates` `annual recaps` `proposals` `product launches`
@@ -94,7 +102,15 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-07.webp" alt="Steel page 7" width="32%" /> <img src="assets/styles/steel/previews/slide-16.webp" alt="Steel page 16" width="32%" />
 <img src="assets/styles/steel/previews/slide-19.webp" alt="Steel page 19" width="32%" /> <img src="assets/styles/steel/previews/slide-42.webp" alt="Steel page 42" width="32%" /> <img src="assets/styles/steel/previews/slide-49.webp" alt="Steel page 49" width="32%" />
 
-### [3. Warm](references/warm.md)
+<details>
+<summary><b>See all 100 pages</b></summary>
+<br>
+
+<img src="assets/readme/en/steel-100.webp" alt="All 100 pages of Steel" width="97%" />
+
+</details>
+
+### [3. Warm · 100 pages](references/warm.md)
 
 **Highlights**: 100 watercolour layouts that fit themselves to your text; downloads PPTX with entrance animations\
 **Best for**: `lessons` `event planning` `team sharing` `community projects` `brand stories`
@@ -102,7 +118,15 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/warm/previews/slide-89.webp" alt="Warm page 89" width="32%" /> <img src="assets/styles/warm/previews/slide-85.webp" alt="Warm page 85" width="32%" /> <img src="assets/styles/warm/previews/slide-72.webp" alt="Warm page 72" width="32%" />
 <img src="assets/styles/warm/previews/slide-84.webp" alt="Warm page 84" width="32%" /> <img src="assets/styles/warm/previews/slide-94.webp" alt="Warm page 94" width="32%" /> <img src="assets/styles/warm/previews/slide-82.webp" alt="Warm page 82" width="32%" />
 
-### [4. Overprint](references/overprint.md)
+<details>
+<summary><b>See all 100 pages</b></summary>
+<br>
+
+<img src="assets/readme/en/warm-100.webp" alt="All 100 pages of Warm" width="97%" />
+
+</details>
+
+### [4. Overprint · 30 pages](references/overprint.md)
 
 **Highlights**: Two-colour overprinting on cream paper, condensed poster headlines, paper grain, zine layouts and fine engraved rosettes\
 **Best for**: `publishing` `content strategy` `events` `brand work` `research releases`
@@ -110,7 +134,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
-### [5. Assembly](references/assembly.md)
+### [5. Assembly · 30 pages](references/assembly.md)
 
 **Highlights**: Warm paper and vermilion, technical structure drawings, serif headlines and multi-dimensional charts\
 **Best for**: `methods` `system design` `process improvement` `research analysis`
@@ -118,7 +142,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
 <img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
 
-### [6. Pinboard](references/pinboard.md)
+### [6. Pinboard · 30 pages](references/pinboard.md)
 
 **Highlights**: Warm paper and moss green, print textures, sticky notes and tape collage, and the widest range of charts\
 **Best for**: `workshops` `co-creation sessions` `retrospectives` `research findings`
