@@ -4,7 +4,7 @@
   python3 scripts/create_deck.py --style steel --lang en --out /path/to/new-deck
 
 The new project starts as the theme's full sample deck (every layout of the theme). Rewrite
-source/slides.html (Indigo Fabric, Warm: source/pages.json) with the real content, keep the layouts you need,
+source/slides.html (Indigo, Steel, Warm: source/pages.json) with the real content, keep the layouts you need,
 then run build_deck.py.
 --prompt / --prompt-file only pick the language (Chinese characters → zh-CN, otherwise en);
 they do not write slides.

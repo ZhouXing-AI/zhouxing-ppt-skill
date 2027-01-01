@@ -25,7 +25,7 @@
 
 ## 改样稿图表时
 
-Indigo Fabric、Warm 跳过这一节：图表由程序按 `pages.json` 里的数画好，只要选对版式、把数填进去。
+Indigo、Steel、Warm 跳过这一节：图表由程序按 `pages.json` 里的数画好，只要选对版式、把数填进去。
 
 其他主题，样稿的图都是按数据算好坐标的 SVG／HTML。换成新数据时：
 

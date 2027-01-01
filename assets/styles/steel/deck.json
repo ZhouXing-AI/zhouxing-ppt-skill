@@ -6,22 +6,40 @@
   "lang": "en",
   "fonts": [
     {
-      "family": "SteelSans",
-      "weight": "400 700",
-      "style": "normal",
-      "file": "fonts/SteelSans.ttf"
-    },
-    {
-      "family": "SteelMono",
+      "family": "SteelHei",
       "weight": "400",
       "style": "normal",
-      "file": "fonts/SteelMono.ttf"
+      "file": "fonts/SteelHei-400.woff2"
     },
     {
-      "family": "SteelCJK",
-      "weight": "100 900",
+      "family": "SteelHei",
+      "weight": "700",
       "style": "normal",
-      "file": "fonts/SteelCJK.woff2"
+      "file": "fonts/SteelHei-700.woff2"
+    },
+    {
+      "family": "SteelHei",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/SteelDin-400.woff2"
+    },
+    {
+      "family": "SteelHei",
+      "weight": "700",
+      "style": "normal",
+      "file": "fonts/SteelDin-700.woff2"
+    },
+    {
+      "family": "SteelHei",
+      "weight": "400",
+      "style": "normal",
+      "file": "fonts/SteelSign-400.woff2"
+    },
+    {
+      "family": "SteelHei",
+      "weight": "700",
+      "style": "normal",
+      "file": "fonts/SteelSign-700.woff2"
     }
   ]
 }

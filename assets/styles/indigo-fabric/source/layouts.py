@@ -1,4 +1,4 @@
-"""Indigo Fabric lays its pages out by itself: build_deck.py calls make(project) on every build.
+"""Indigo lays its pages out by itself: build_deck.py calls make(project) on every build.
 The layout code lives in source/layouts/ (indigo_*.py); this file only loads it."""
 import pathlib
 import sys

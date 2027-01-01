@@ -6,7 +6,7 @@ A project is what scripts/create_deck.py makes:
   deck.json            title, subtitle, download name, language and other deck metadata
   source/shell.html    the page around the slides: styles, player, toolbar, editors
   source/slides.html   the slides; this is the file you write
-  source/pages.json    instead of slides.html in themes that lay pages out by themselves (Indigo Fabric, Warm): you write
+  source/pages.json    instead of slides.html in themes that lay pages out by themselves (Indigo, Steel, Warm): you write
                        only the content, source/layouts.py turns it into slides.html on every build
   source/ui.json       interface strings (optional)
   source/parts/        styles and scripts that the shell pulls in

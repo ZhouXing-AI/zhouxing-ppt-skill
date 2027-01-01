@@ -6,18 +6,18 @@
 
 # zhouxing-ppt-skill
 
-**v1.2.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
+**v1.3.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
 ## 功能
 
 - **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），能读取 Skill、能运行 Python 的 Agent 都能用，例如：
   - 国外：Claude Code、Codex、Antigravity、Cursor（现名 Grok Build）、GitHub Copilot、OpenClaw、Manus
   - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
-- **六套主题**：深蓝布纹、精钢、暖调水彩、叠印、构合、共创
-- **每套 30 页样稿**（深蓝布纹、暖调水彩 100 页）：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
-- **每套 30 幅原创配图**（深蓝布纹是渲染的线和布，其余五套是 SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）
-- **深蓝布纹、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，暖调水彩有 6 种原生图表，在 WPS 里还能改数字；暖调水彩放映时带进场动画；字体内嵌
-- **能放 Agent 自己画的图**（暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
+- **六套主题**：深蓝布纹、银钢红漆、暖调水彩、叠印、构合、共创
+- **每套 30 页样稿**（深蓝布纹、银钢红漆、暖调水彩 100 页）：封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式；样稿会持续扩充
+- **五套各带 30 幅原创配图**（深蓝布纹是渲染的线和布，其余四套是 SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；银钢红漆不用配图，钢件就是图表，按你的数字画好
+- **深蓝布纹、银钢红漆、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，改了数字图会跟着变；银钢红漆、暖调水彩放映时带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
+- **能放 Agent 自己画的图**（银钢红漆、暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
 - **中英文两份模板**，字号、字距分别调过；字体全部内嵌，断网也能打开
 - 成品是**一个 HTML 文件**：浏览器里可编辑文字、替换配图、开关动效、下载 HTML 和 PDF
 - 每套都有自己的**鼠标指针**和**进场动效**
@@ -67,11 +67,11 @@ Agent 会按 [SKILL.md](SKILL.md) 的步骤：建工作副本 → 按内容改�
 
 ```sh
 python3 scripts/create_deck.py --style warm --lang zh-CN --title "年度总结" --out ~/Desktop/annual-review
-# 编辑 ~/Desktop/annual-review/source/pages.json（深蓝布纹、暖调水彩；其他主题编辑 source/slides.html）
+# 编辑 ~/Desktop/annual-review/source/pages.json（深蓝布纹、银钢红漆、暖调水彩；其他主题编辑 source/slides.html）
 python3 scripts/build_deck.py --project ~/Desktop/annual-review
 ```
 
-播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、暖调水彩外，成品不是 PPTX 文件。
+播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（银钢红漆、暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、银钢红漆、暖调水彩外，成品不是 PPTX 文件。
 
 ## 主题
 
@@ -83,13 +83,13 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/indigo-fabric-01.webp" alt="深蓝布纹 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-13.webp" alt="深蓝布纹 第 13 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-29.webp" alt="深蓝布纹 第 29 页" width="32%" />
 <img src="assets/readme/zh-CN/indigo-fabric-35.webp" alt="深蓝布纹 第 35 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-63.webp" alt="深蓝布纹 第 63 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-50.webp" alt="深蓝布纹 第 50 页" width="32%" />
 
-### [2、精钢](references/steel.md)
+### [2、银钢红漆](references/steel.md)
 
-**特点**：冷灰底、墨黑与一处朱红；粗重的大标题配银色切削金属雕塑；图表平整清晰\
-**适合**：`项目汇报` `方案评审` `产品与设计复盘`
+**特点**：100 页版式；能下载 PPTX，放映时带动画，30 种图表改了数字会跟着变\
+**适合**：`经营分析` `项目汇报` `年度复盘` `方案评审` `产品发布`
 
-<img src="assets/readme/zh-CN/steel-01.webp" alt="精钢 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-03.webp" alt="精钢 第 3 页" width="32%" /> <img src="assets/readme/zh-CN/steel-08.webp" alt="精钢 第 8 页" width="32%" />
-<img src="assets/readme/zh-CN/steel-18.webp" alt="精钢 第 18 页" width="32%" /> <img src="assets/readme/zh-CN/steel-21.webp" alt="精钢 第 21 页" width="32%" /> <img src="assets/readme/zh-CN/steel-24.webp" alt="精钢 第 24 页" width="32%" />
+<img src="assets/readme/zh-CN/steel-01.webp" alt="银钢红漆 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-07.webp" alt="银钢红漆 第 7 页" width="32%" /> <img src="assets/readme/zh-CN/steel-16.webp" alt="银钢红漆 第 16 页" width="32%" />
+<img src="assets/readme/zh-CN/steel-19.webp" alt="银钢红漆 第 19 页" width="32%" /> <img src="assets/readme/zh-CN/steel-42.webp" alt="银钢红漆 第 42 页" width="32%" /> <img src="assets/readme/zh-CN/steel-49.webp" alt="银钢红漆 第 49 页" width="32%" />
 
 ### [3、暖调水彩](references/warm.md)
 

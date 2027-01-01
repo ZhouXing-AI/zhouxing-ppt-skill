@@ -8,12 +8,12 @@
 assets/styles/<id>/
   deck.json                 英文样稿的元数据（title、subtitle、download_name、style、lang、fonts）
   source/shell.html         页面外壳（带 @@zx:…@@ 记号）
-  source/slides.html        英文样稿的全部页面（Indigo Fabric、Warm 没有，见下面“Indigo Fabric 的版式”“Warm 的版式”）
+  source/slides.html        英文样稿的全部页面（Indigo、Steel、Warm 没有，见下面“Steel 的版式”“Warm 的版式”“Indigo 的版式”）
   source/parts/*.css|*.js   样式、播放器、配图面板、鼠标、动效、PDF 导出、两个第三方库
   source/ui.json            界面文字
   source/media/             页面内嵌的少量图片
   fonts/                    字体文件 + 中文字体的覆盖记录 *-coverage.json
-  graphics/                 catalog.json + 配图（SVG；Indigo Fabric 是 WebP）
+  graphics/                 catalog.json + 配图（SVG；Indigo 是 WebP；Steel 没有）
   licenses/                 字体与第三方库的许可（打包进成品）
   locales/zh-CN/            中文模板：和上面同样的相对路径，只放与英文不同的文件；
                             deck.json 只写与英文不同的键
@@ -24,7 +24,7 @@ assets/styles/<id>/
 
 ## 给一套主题加版式（30 → 50 → 80 → 100 页）
 
-1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Steel 是新的 `steel-<名称>` 和 `data-layout-id`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
+1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
 2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
 3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`（Overprint 除外），要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
 4. **动效**：Pinboard、Assembly 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
@@ -36,6 +36,17 @@ assets/styles/<id>/
    ```
    逐页看新截图，再看中文版（`create_deck.py --lang zh-CN` 建一份、`capture_previews.py --deck` 截图）。
 7. **登记**：`styles.json` 里改 `pages`；`references/<id>.md` 的版式表加上新页（页码、名称、底色、适合什么）；README 里要换展示页时一起换（英文 README 直接用 `previews/`，中文 README 的截图在 `assets/readme/zh-CN/`，1280×720 的 WebP）。
+
+### Steel 的版式
+
+页面由 `source/layouts/` 里的程序排，钢件是渲染好的图片和短片，图表在浏览器里跟着页面上的数动：
+
+- `steel_core.py`（量字、折行、报错）、`steel_a.py`／`steel_b.py`／`steel_c.py`／`steel_d.py`（100 种版式）、`steel_make.py`（检查、打包入口、`--list`、`--show`、打印算出来的数）、`steel_cutout.py`（去掉自己那张图的底色）、`steel_metrics.json`（字宽表，换字体要重新量）、`steel_rects.json`（每件大钢件放在哪）、`steel_fields.md`、`steel_english.json`（`--show` 的说明和英文例子）。
+- `steel.css` 每种版式一段（`/* ==== 版式名 ==== */`），成品里只放用到的段落和图片；`IM(名)` 会换成 `source/media/` 里的图。中英文共用这一份，英文的字号写在 `html[lang=en]` 里。
+- `source/parts/motion.js` 管进场、短片和改数以后的联动。短片每件两段：`x_in.mp4` 进场、`x_lp.mp4` 循环，成品里只放用到的；关掉动效时显示 `still_x.webp`。
+- `source/parts/pptx-export.js` 是“下载 PPTX”：文字是文本框，大钢件是图片或短片，30 种版式是原生图表。每种版式怎么拆写在 `JOBS`（哪些由图表代替、哪些单独成图），图表的位置都由表格公式算，改数才会跟着动；`Chart` 是写图表的小工具。加版式先看它能不能照默认办法导（不写 `JOBS` 就是底图加文本框），再在 WPS 里放映一遍、改一个数看图跟不跟；数字往下掉、为 0、上百万都要试。
+- `fonts/*.woff` 只给 PPTX 内嵌用，放在 `#pptx-fonts` 里，不参与网页显示。
+- 加版式：在 `steel_*.py` 里用 `@layout` 登记字段和写法，在 `steel.css` 加一段样式，要动就在 `motion.js` 加一段，再补 `steel_fields.md`、`steel_english.json` 和 `references/steel.md` 的表。每种条数、长字、大小数都要在浏览器里看过，动效要开着看一遍、关掉再看一遍。
 
 ### Warm 的版式
 
@@ -59,9 +70,9 @@ fonts/Warm*.woff               只给 PPTX 内嵌用，放在 #pptx-fonts 里，
 
 加一个版式：在某个 `warm_*.py` 里照现有的写法加一个 `@layout` 函数，位置和大小都从项数、字宽算出来；两种语言的 `pages.json` 各加一页；`warm_fields.md` 加一节，`references/warm.md` 的“按用途找”和版式表各加一处；最少、最多两种数量、字写长和写短各打包看一遍。改 `warm_core.py` 或 `warm_tone.py` 会影响全部版式，改完要把 100 页都看一遍。
 
-### Indigo Fabric 的版式
+### Indigo 的版式
 
-Indigo Fabric 没有 `slides.html`，页面由内容和程序合成：
+Indigo 没有 `slides.html`，页面由内容和程序合成：
 
 ```
 source/pages.json            英文样稿 100 页的内容（中文在 locales/zh-CN/source/pages.json）
@@ -101,4 +112,4 @@ source/media/                渲染好的丝线、布、照片（换数量时按
 2. `CHANGELOG.md` 写一段改了什么。
 3. `python3 scripts/check_skill.py` 通过后再提交。
 
-仓库体积主要来自字体（每套 10–25 MB）和 Indigo Fabric 渲染好的图片（约 95 MB）。不同主题里内容完全相同的字体文件，git 只存一份，不必为了省空间合并目录。
+仓库体积主要来自字体（每套 10–25 MB）和渲染好的图片、短片（Indigo 约 95 MB，Steel 约 80 MB）。不同主题里内容完全相同的字体文件，git 只存一份，不必为了省空间合并目录。
