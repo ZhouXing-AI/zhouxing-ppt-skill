@@ -1,22 +1,21 @@
 ---
 name: zhouxing-ppt-skill
-description: 用六套已定稿的主题——Indigo 深蓝布纹、Steel 银钢红漆、Warm 暖调水彩、Overprint 叠印、Joinery 红蓝木作、Pinboard 共创——制作或修改中英文离线 HTML 演示：按每页内容挑选版式、改写文案与图表，成品可在浏览器里编辑文字、下载 HTML 和 PDF（Indigo、Steel、Warm、Joinery 还能下载图表可改数的 PPTX）。用户点名 zhouxing-ppt-skill、点名上述任一主题，或要求用这些主题做 PPT／演示、年度总结、工作汇报时使用。
+description: 用五套已定稿的主题——Indigo 深蓝布纹、Steel 银钢红漆、Warm 暖调水彩、Joinery 红蓝木作、Pinboard 共创——制作或修改中英文离线 HTML 演示：按每页内容挑选版式、改写文案与图表，成品可在浏览器里编辑文字、下载 HTML 和 PDF（Indigo、Steel、Warm、Joinery 还能下载图表可改数的 PPTX）。用户点名 zhouxing-ppt-skill、点名上述任一主题，或要求用这些主题做 PPT／演示、年度总结、工作汇报时使用。
 metadata:
-  version: 1.5.0
+  version: 1.6.0
 ---
 
 # zhouxing-ppt-skill
 
-六套演示主题，每套有中英文两份样稿（每套 30 页，Indigo、Steel、Warm、Joinery 100 页；除了 Indigo、Steel、Joinery 都带 30 幅原创配图）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
+五套演示主题，每套有中英文两份样稿（Indigo、Steel、Warm、Joinery 各 100 页，Pinboard 30 页；Warm、Pinboard 带 30 幅原创配图）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
 
 | 用户可能这样说 | 主题（ID） | 先读 |
 |---|---|---|
 | 第一套、Indigo（旧名 Indigo Fabric）、深蓝布纹、汇报主题、年度总结、要导出 PPTX | **Indigo · 深蓝布纹**（`indigo-fabric`） | [references/indigo-fabric.md](references/indigo-fabric.md) |
 | 第二套、Steel、银钢红漆、钢铁主题（旧名精钢） | **Steel · 银钢红漆**（`steel`） | [references/steel.md](references/steel.md) |
 | 第三套、Warm、暖调水彩、暖意、水彩主题 | **Warm · 暖调水彩**（`warm`） | [references/warm.md](references/warm.md) |
-| 第四套、Overprint、叠印、小刊主题 | **Overprint · 叠印**（`overprint`） | [references/overprint.md](references/overprint.md) |
-| 第五套、Joinery、红蓝木作、木头主题（旧名 Assembly、构合） | **Joinery · 红蓝木作**（`joinery`） | [references/joinery.md](references/joinery.md) |
-| 第六套、Pinboard、共创、纸张拼贴主题 | **Pinboard · 共创**（`pinboard`） | [references/pinboard.md](references/pinboard.md) |
+| 第四套、Joinery、红蓝木作、木头主题（旧名 Assembly、构合） | **Joinery · 红蓝木作**（`joinery`） | [references/joinery.md](references/joinery.md) |
+| 第五套、Pinboard、共创、纸张拼贴主题 | **Pinboard · 共创**（`pinboard`） | [references/pinboard.md](references/pinboard.md) |
 
 没点名时，按内容气质推荐一到两套并说明理由（各套气质见 styles.json 的 `summary_zh` 和预览图），再开始做。主题名只用来挑选主题，**不印在幻灯片上**。
 
@@ -59,7 +58,7 @@ metadata:
 - **主题名不上幻灯片**：封面、结尾、页脚都不印 Steel、暖调水彩之类的主题名或字标。
 - **不出现制作标签**：页面上不写「示例数据」「ILLUSTRATIVE DATA」、版式名、图表类型名这类制作信息。标题表达内容或结论。单位、图例、口径、来源说明属于内容，要保留。
 - **样稿内容是虚构的**：样稿里的标题、人物、数字都是原创的示意内容。给用户做演示时换成用户提供的或已核实的信息；用户没给数据又要图表时，只能做概念示意，并在交付说明里讲清楚是示意。
-- **字号下限**：按 1920×1080 画布计，要读的内容不小于 36px，参考信息（坐标刻度、图例、脚注、序号）不小于 30px；画布是 1600×900 的主题（Overprint、Pinboard）按比例是 30px 和 25px。放不下就重排或拆页，不靠缩字号硬塞，也不偷偷删掉必要信息。Steel、Warm、Joinery 的字号由程序定，以它们的参考为准。
+- **字号下限**：按 1920×1080 画布计，要读的内容不小于 36px，参考信息（坐标刻度、图例、脚注、序号）不小于 30px；画布是 1600×900 的 Pinboard 按比例是 30px 和 25px。放不下就重排或拆页，不靠缩字号硬塞，也不偷偷删掉必要信息。Steel、Warm、Joinery 的字号由程序定，以它们的参考为准。
 - **装饰不抢文字**：纹理、配图、图形装饰都要让位于文字的可读性；文字压在装饰上看不清时，改装饰而不是改文字颜色硬顶。
 - **图表忠于数据**：柱、条从零基线按同一比例画；百分比合计、瀑布首尾、漏斗分母、流量守恒都要对得上；改了数据就同步改几何、标签和结论。详见 chart-composition.md。
 - **配图只用本主题的**：各套的配图只在本主题里用，不改色、不拉伸、不跨主题混用；也不从网上找图塞进来。Indigo、Steel、Warm、Joinery 例外：你会画图的话，可以照它们参考里讲画图的那一节画新的。不会画图也没关系，换不放图的版式，别留空框。

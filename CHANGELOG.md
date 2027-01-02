@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.0 — 2027-01-02
+
+- **Overprint · 叠印** has been removed. Decks already made with it are complete files and keep working; the theme itself is still in version 1.5.0 in the Git history.
+- The themes after it move up: **Joinery · 红蓝木作** is now 第四套 and **Pinboard · 共创** is 第五套. Theme IDs are unchanged.
+
 ## 1.5.0 — 2027-01-01
 
 - **Assembly · 构合** is now **Joinery · 红蓝木作** (ID `joinery`), rebuilt from the first page to the last: 100 sample pages in English and Chinese, 100 layouts, and every page is a small wooden object (a bent red batten, a round table, a railway, a folding ruler, a toy house, a marble run, an hourglass …) that is built from the numbers on the page. Asking for Assembly or 构合 still finds it. Decks already made with the old theme are not affected.

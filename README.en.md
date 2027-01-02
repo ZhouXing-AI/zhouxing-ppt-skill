@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.5.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
+**v1.6.0** · Five carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
 <picture>
   <source type="image/heic" srcset="assets/readme/en/motion.webp">
@@ -19,9 +19,9 @@
 - **Works with common agents**: a standard skill (`SKILL.md`) that any agent able to read skills and run Python can use, for example:
   - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
-- **Six themes**: Indigo, Steel, Warm, Overprint, Joinery and Pinboard
-- **100 sample pages in one theme**: Indigo, Steel, Warm and Joinery already have all 100; Overprint and Pinboard have 30 each for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
-- **30 original illustrations in each of three themes** (SVG), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Indigo, Steel and Joinery need none: cloth, steel and wood are the picture, drawn from your numbers
+- **Five themes**: Indigo, Steel, Warm, Joinery and Pinboard
+- **100 sample pages in one theme**: Indigo, Steel, Warm and Joinery already have all 100; Pinboard has 30 for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
+- **30 original illustrations each in Warm and Pinboard** (SVG): in Warm the agent picks them to fit your content, in Pinboard you can swap them while presenting; Indigo, Steel and Joinery need none: cloth, steel and wood are the picture, drawn from your numbers
 - **Indigo, Steel, Warm and Joinery download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts, Warm has 6 and Joinery has 10, and they follow when you change a number; all four keep their entrance animations; fonts are embedded; all checked in WPS for Mac
 - **Takes pictures your agent draws** (Indigo, Steel, Warm and Joinery): the guides have prompts ready to copy; write the file name and the white background is removed for you
 - **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
@@ -132,15 +132,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 </details>
 
-### [4. Overprint · 30 pages](references/overprint.md)
-
-**Highlights**: Two-colour overprinting on cream paper, condensed poster headlines, paper grain, zine layouts and fine engraved rosettes\
-**Best for**: `publishing` `content strategy` `events` `brand work` `research releases`
-
-<img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
-<img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
-
-### [5. Joinery · 100 pages](references/joinery.md)
+### [4. Joinery · 100 pages](references/joinery.md)
 
 **Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
 **Best for**: `frameworks` `process improvement` `business reviews` `comparing options` `product stories`
@@ -156,7 +148,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 </details>
 
-### [6. Pinboard · 30 pages](references/pinboard.md)
+### [5. Pinboard · 30 pages](references/pinboard.md)
 
 **Highlights**: Warm paper and moss green, print textures, sticky notes and tape collage, and the widest range of charts\
 **Best for**: `workshops` `co-creation sessions` `retrospectives` `research findings`

@@ -24,9 +24,9 @@ assets/styles/<id>/
 
 ## 给一套主题加版式（30 → 50 → 80 → 100 页）
 
-1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard 是下一个 `sNN`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
+1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard 是下一个 `sNN`）。SVG 的 `id` 都要带本页前缀。
 2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
-3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`（Overprint 除外），要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
+3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`，要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
 4. **动效**：Pinboard 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
 5. **配图位**：新版式需要配图时照样稿写配图位；配图库本身不用动。
 6. **检查和截图**：

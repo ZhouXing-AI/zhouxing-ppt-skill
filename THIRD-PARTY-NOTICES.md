@@ -19,9 +19,6 @@ No font has been subset, so new text can use any character the original font con
 | Caveat | SIL OFL 1.1 | Warm | Copyright 2014 The Caveat Project Authors; three static subsets renamed "Warm Hand", "Warm Hand Medium" and "Warm Hand Semi" for the PPTX |
 | Special Elite | Apache License 2.0 | Warm | Original TTF from Google Fonts; a subset renamed "Warm Type" for the PPTX |
 | LXGW WenKai GB | SIL OFL 1.1 | Warm (Chinese template) | Copyright 2022-2026 LXGW; converted to WOFF2 with a changed internal family name so it carries no Reserved Font Name; a subset renamed "Warm Kai" for the PPTX — see `warm/licenses/FONTS-NOTICE.txt` |
-| Barlow Condensed | SIL OFL 1.1 | Overprint | Copyright 2017 The Barlow Project Authors |
-| Fraunces | SIL OFL 1.1 | Overprint | Copyright 2018 The Fraunces Project Authors |
-| Glow Sans SC (Condensed Heavy, Normal Regular) | SIL OFL 1.1 | Overprint | Copyright (c) 2020 Celestial Phineas |
 | Noto Serif SC | SIL OFL 1.1 | Indigo | Copyright (c) 2017-2024 Adobe; subset to 8,230 Chinese characters plus Latin and punctuation, renamed "Indigo Song Title 2" and "Indigo Song Text 2" (TTF) — see `indigo-fabric/licenses/NotoSerifSC-OFL.txt` |
 | Bodoni Moda | SIL OFL 1.1 | Indigo | Copyright 2020 The Bodoni Moda Project Authors; subset to Latin and punctuation, renamed "Indigo Bodoni 2" and "Indigo Bodoni Text 2" (TTF), with heavier maths signs — see `indigo-fabric/licenses/BodoniModa-OFL.txt` |
 | Glow Sans SC Compressed ExtraBold | SIL OFL 1.1 | Pinboard | Copyright (c) 2020 Celestial Phineas; converted from OTF to WOFF2 — see `pinboard/licenses/GlowSansCompressed-NOTICE.txt` |

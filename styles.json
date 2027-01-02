@@ -1,6 +1,6 @@
 {
   "name": "zhouxing-ppt-skill",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "styles": [
     {
       "id": "indigo-fabric",
@@ -51,28 +51,12 @@
       "languages": ["en", "zh-CN"]
     },
     {
-      "id": "overprint",
-      "order": 4,
-      "name": "Overprint · 叠印",
-      "name_en": "Overprint",
-      "name_zh": "叠印",
-      "aliases": ["第四套", "Overprint", "叠印", "双色叠印主题", "小刊主题"],
-      "summary_en": "Two-ink overprint on cream stock: condensed poster headlines, paper grain, small-press layouts and fine-line engraved circles.",
-      "summary_zh": "米白纸上的双色叠印：窄体海报标题、纸张肌理、小刊编排与细线雕刻圆纹。",
-      "palette": ["#FFF6E8", "#075844", "#D7644F", "#EDB344"],
-      "guide": "references/overprint.md",
-      "previews": "assets/styles/overprint/previews/",
-      "pages": 30,
-      "artwork": 30,
-      "languages": ["en", "zh-CN"]
-    },
-    {
       "id": "joinery",
-      "order": 5,
+      "order": 4,
       "name": "Joinery · 红蓝木作",
       "name_en": "Joinery",
       "name_zh": "红蓝木作",
-      "aliases": ["第五套", "Joinery", "红蓝木作", "木作主题", "木头主题", "Assembly", "构合"],
+      "aliases": ["第四套", "Joinery", "红蓝木作", "木作主题", "木头主题", "Assembly", "构合"],
       "summary_en": "Vermilion lacquer, dusty blue and pale beech: every chart is a small piece of real joinery built from your numbers, with large serif headlines.",
       "summary_zh": "朱红漆、雾蓝和原木：每张图表都是按你的数字搭出来的木头小物，宋体大标题。",
       "palette": ["#F4EDE6", "#2B2623", "#DF4125", "#8FB2D3"],
@@ -84,11 +68,11 @@
     },
     {
       "id": "pinboard",
-      "order": 6,
+      "order": 5,
       "name": "Pinboard · 共创",
       "name_en": "Pinboard",
       "name_zh": "共创",
-      "aliases": ["第六套", "Pinboard", "共创", "纸张拼贴主题", "苔绿纸张主题"],
+      "aliases": ["第五套", "Pinboard", "共创", "纸张拼贴主题", "苔绿纸张主题"],
       "summary_en": "Warm paper and moss green: printed textures, stationery collage and a wide range of charts for working sessions.",
       "summary_zh": "暖纸与苔绿：印刷纹理、文具拼贴，以及适合共创讨论的多样图表。",
       "palette": ["#E6E2D8", "#344B3D", "#625348", "#D7C68F"],

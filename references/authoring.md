@@ -30,8 +30,8 @@
 ## 一页幻灯片的基本写法
 
 - 每页是 `slides.html` 里一个最外层的 `<section>`，顺序就是放映顺序。页数按内容定，可以少于或多于 30 页。
-- 画布固定 16:9：Steel、Warm、Joinery、Indigo 按 1920×1080 排版，Pinboard 按 1600×900，Overprint 每页是一张 `viewBox="0 0 1600 900"` 的 SVG。播放器整体缩放，不要写随窗口变化的布局。
-- **页标题**：除 Overprint 外，`<section>` 必须有非空的 `data-title`（目录、浏览器标题、无障碍朗读都用它），打包时会检查。Overprint 用每页 SVG 里的 `<desc>`。
+- 画布固定 16:9：Steel、Warm、Joinery、Indigo 按 1920×1080 排版，Pinboard 按 1600×900。播放器整体缩放，不要写随窗口变化的布局。
+- **页标题**：`<section>` 必须有非空的 `data-title`（目录、浏览器标题、无障碍朗读都用它），打包时会检查。
 - **深浅**：`data-tone`（`light`／`dark`，Steel 还有 `red`）和 `data-nav-tone` 告诉播放器这一页是深底还是浅底，工具栏、鼠标的颜色跟着变。换了底色就同步改。
 - **版式类名**：样稿每页靠自己的类名（如 Pinboard 的 `sNN`）套用 `theme.css` 里的版式规则。复用某个版式时**保留它的类名**，只换内容。
 - **复制一页时改掉重复的 id**：很多页里的 SVG 带 `id`（滤镜、遮罩、渐变、裁切，如 `pb02-stock`、`w2-grain`、`s03-paper-hatch`），用 `url(#…)` 引用。同一个版式用两次时，把第二份里这些 `id` 和对应的 `url(#…)`、`href="#…"` 一起加个后缀（如 `pb02b-stock`），否则两页会互相引用，隐藏页上的滤镜可能失效。
@@ -40,7 +40,7 @@
 ## 文字
 
 - 文字写成真正的文本（HTML 文字或 SVG `<text>`），不做成图片，这样能编辑、能被搜索、PDF 里清晰。
-- 成品里点「编辑文字」后，观众可以直接改字。可编辑的范围：Steel、Warm、Joinery 是带 `data-edit="true"` 的元素（每段文字一个，不要嵌套）；Pinboard 自动包括标题、段落和带 `data-edit` 的元素，SVG 图表里的文字也能改；Overprint 每页的 SVG 文字都能改。新写的文字照样稿的写法标好。
+- 成品里点「编辑文字」后，观众可以直接改字。可编辑的范围：Steel、Warm、Joinery 是带 `data-edit="true"` 的元素（每段文字一个，不要嵌套）；Pinboard 自动包括标题、段落和带 `data-edit` 的元素，SVG 图表里的文字也能改。新写的文字照样稿的写法标好。
 - 中文排版和字体见 [typography.md](typography.md)。字号下限见 SKILL.md。英文和中文样稿的字号、字距是分别调过的；换语言要用对应语言的模板，不要把中文页的字直接换成英文。
 
 ## 配图位
