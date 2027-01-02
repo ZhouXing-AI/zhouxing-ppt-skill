@@ -1,6 +1,7 @@
 """100 页计划第二批（12-17）——便当格、阶梯数字块、四字方针、竖排金句、杂志式长文、产品竖图卡、截图展示、多条做法网格、附录、发展历程。
 文案在 indigo_text（键名见 pages()），照片来源见 licenses/Photos-Pexels.txt。"""
 import math
+import indigo_a
 from indigo_base import P
 from indigo_text import T
 import indigo_chart as C
@@ -85,10 +86,11 @@ def steps(title, tr, total, items, x=660, y=300, w=1140, h=700):
     wide = max(tw(num(v), q) for v in vals)
     if wide > bw - 28: q = max(36, int(q * (bw - 28) / wide))      # 数字比块还宽：缩到块里放得下
     out = [i for i in range(n) if ph * vals[i] / top < q * .95 + 14 + 20]      # 块比“上留 14 + 一行数字 + 下留 20”还矮：数字写到块的上方
+    up = round(ph * .06, 2)      # 自动刻度的顶比最大的数高 6%（indigo_a.step）：PPTX 里的图框往上多出这一截，块的大小和位置就和网页一样；改大数字时顶自己抬
     xr = C.bar(cats, [dict(name=tr, vals=vals, fill=dict(pic=f'p{order[0]}'), pts={i: dict(pic=f'p{i}') for i in range(n)},
                            labels=dict(size=q, pos='inEnd', color='#FFFFFF', fmt='General' if dec else '#,##0' if big_ else '0',
                                        each=[dict(i=i, color=INK) for i in range(n) if light(keys[i]) and i not in out] + [dict(i=i, pos='outEnd', color='#FFFFFF') for i in out]))],
-               (0, 0, 1, ph / h), dict(max=top, min=0, size=32, color='#C3D8F2'), gap=0)
+               (0, 0, 1, ph * 1.06 / (h + up)), dict(unit=indigo_a.step(top, top * 1.06), min=0, size=32, color='#C3D8F2'), gap=0)
     sv = ''
     for i in range(n):
         bh = ph * vals[i] / top; sv += bars(f'p{i}', keys[i], [(X(i), ph - bh, bw, bh)])
@@ -107,7 +109,7 @@ def steps(title, tr, total, items, x=660, y=300, w=1140, h=700):
     s += P(112, 330 if S == 260 else 600 - round(S * 270 / 260), 'wn reveal', a + (f'<small style="font-size:{un(S)}px"> {u}</small>' if u else ''), None, 'p', f'font-size:{S}px;line-height:{270 if S == 260 else round(S * 270 / 260)}px;color:#fff')
     s += deco(0, 0, 1920, 1080, f'<line x1="120" x2="240" y1="640" y2="640" stroke="{RED}" stroke-width="6"/>')
     s += P(120, 672, 'reveal', b, 460, 'p', 'font-size:36px;line-height:1.5;color:#C3D8F2')
-    return s + fig(x, y, w, h, xr, sv, [f'p{i}' for i in range(n)], tr)
+    return s + fig(x, y, w, h, xr, sv, [f'p{i}' for i in range(n)], tr, up=up)
 
 
 # ---------- 四字方针 ----------
@@ -249,7 +251,7 @@ def plaid(title, items, top=236, bottom=1000, same='deep'):
     """八件事（12-17 重做）：一整块真织的布（Blender 渲染，b3-plaid），分成 4×2 八格，上排四格浅蓝、下排四格深靛蓝（每格深浅再差一点），格与格之间织着本白线；
     每格左上角绣一小段平针（第一格是红线），右上角大号编号，标题和说明放下半截、同一排对齐。浅格深字，深格白字。
     别的格数要按同样参数重渲（r3.sh plaid … cols= rows=），图和字的格子位置都从版心 120–1800、top–bottom 算。
-    12-24：八件事是并列的，上浅下深没有含义，所以多了两种“八格同色”的底图：same=True / 'light' 统一浅蓝（c1-plaid，深字），same='deep' 统一深蓝（c1-plaid-d，白字）；
+    12-24：八件事是并列的，上浅下深没有含义，所以多了两种“八格同色”的底图（tools/jw_fix1224.sh plaid）：same=True / 'light' 统一浅蓝（c1-plaid，深字），same='deep' 统一深蓝（c1-plaid-d，白字）；
     same=False / 'old' 是原来上浅下深那版（b3-plaid）。Skill 里只用统一深蓝这一版。"""
     deep = True
     c, rows = 4, 2; w = 1680 / c; h = (bottom - top) / rows; F = fit([a for a, _ in items], w - 80, 44); D = 28

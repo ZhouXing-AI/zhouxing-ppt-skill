@@ -2,12 +2,12 @@
 name: zhouxing-ppt-skill
 description: 用六套已定稿的主题——Indigo 深蓝布纹、Steel 银钢红漆、Warm 暖调水彩、Overprint 叠印、Assembly 构合、Pinboard 共创——制作或修改中英文离线 HTML 演示：按每页内容挑选版式、改写文案与图表，成品可在浏览器里编辑文字、下载 HTML 和 PDF（Indigo、Steel、Warm 还能下载图表可改数的 PPTX）。用户点名 zhouxing-ppt-skill、点名上述任一主题，或要求用这些主题做 PPT／演示、年度总结、工作汇报时使用。
 metadata:
-  version: 1.3.0
+  version: 1.4.0
 ---
 
 # zhouxing-ppt-skill
 
-六套演示主题，每套有中英文两份样稿（每套 30 页，Indigo、Steel、Warm 100 页；除了 Steel 都带 30 幅原创配图）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
+六套演示主题，每套有中英文两份样稿（每套 30 页，Indigo、Steel、Warm 100 页；除了 Indigo、Steel 都带 30 幅原创配图）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
 
 | 用户可能这样说 | 主题（ID） | 先读 |
 |---|---|---|
@@ -26,7 +26,7 @@ metadata:
 
 ## 做一份演示
 
-1. **读主题参考**：上表对应的 `references/<id>.md`，并看 `assets/styles/<id>/previews/` 里的页面截图（`slide-01.webp`…）和 `artwork.webp`（全部配图，Steel 没有）。再读 [references/authoring.md](references/authoring.md)（怎么写页面）。中文或中英混排读 [references/typography.md](references/typography.md)；材料文字多、表格多时读 [references/content-layout.md](references/content-layout.md)；有数据图时读 [references/chart-composition.md](references/chart-composition.md)。预览图拍的是英文样稿，中文样稿页数和版式相同。**Steel、Warm 各自只读一份**（`steel.md`、`warm.md`），里面什么都有，这一步列的别的文件都不用看。Indigo 写内容主要看 `references/indigo-fabric.md`：`authoring.md` 只用看开头和“打包和常见报错”，`chart-composition.md` 只看怎么选图。
+1. **读主题参考**：上表对应的 `references/<id>.md`，并看 `assets/styles/<id>/previews/` 里的页面截图（`slide-01.webp`…）和 `artwork.webp`（全部配图，Indigo、Steel 没有）。再读 [references/authoring.md](references/authoring.md)（怎么写页面）。中文或中英混排读 [references/typography.md](references/typography.md)；材料文字多、表格多时读 [references/content-layout.md](references/content-layout.md)；有数据图时读 [references/chart-composition.md](references/chart-composition.md)。预览图拍的是英文样稿，中文样稿页数和版式相同。**Steel、Warm 各自只读一份**（`steel.md`、`warm.md`），里面什么都有，这一步列的别的文件都不用看。Indigo 写内容主要看 `references/indigo-fabric.md`：`authoring.md` 只用看开头和“打包和常见报错”，`chart-composition.md` 只看怎么选图。
 
 2. **建工作副本**：
 
@@ -40,7 +40,7 @@ metadata:
 
    **Indigo、Steel、Warm 例外：只改 `source/pages.json`**，每页写版式名和内容，排版、图表几何和动画由程序按数量和数值算好，写法见 [references/indigo-fabric.md](references/indigo-fabric.md)、[references/steel.md](references/steel.md)、[references/warm.md](references/warm.md)。
 
-   逐页决定要不要配图：配图要帮助表达、不能挤占文字；不需要就去掉配图位并把空间还给文字。Steel 的画面由程序搭好，有 16 种版式能放用户自己的图、照片、标志或截图。
+   逐页决定要不要配图：配图要帮助表达、不能挤占文字；不需要就去掉配图位并把空间还给文字。Steel 的画面由程序搭好，有 16 种版式能放用户自己的图、照片、标志或截图；Indigo 有正文、大数字、问答、提问四种能换成自己画的图，还有几种能放照片和截图。
 
 4. **改 `deck.json`**：`title`（演示标题）、`subtitle`（可留空）、`download_name`（下载文件名）。`lang` 由 create_deck.py 设好，不要单独改（换语言要换整套中文/英文模板）。
 
@@ -62,10 +62,10 @@ metadata:
 - **字号下限**：按 1920×1080 画布计，要读的内容不小于 36px，参考信息（坐标刻度、图例、脚注、序号）不小于 30px；画布是 1600×900 的主题（Overprint、Pinboard）按比例是 30px 和 25px。放不下就重排或拆页，不靠缩字号硬塞，也不偷偷删掉必要信息。Steel、Warm 的字号由程序定，以它们的参考为准。
 - **装饰不抢文字**：纹理、配图、图形装饰都要让位于文字的可读性；文字压在装饰上看不清时，改装饰而不是改文字颜色硬顶。
 - **图表忠于数据**：柱、条从零基线按同一比例画；百分比合计、瀑布首尾、漏斗分母、流量守恒都要对得上；改了数据就同步改几何、标签和结论。详见 chart-composition.md。
-- **配图只用本主题的**：各套的配图只在本主题里用，不改色、不拉伸、不跨主题混用；也不从网上找图塞进来。Steel、Warm 例外：你会画图的话，可以照它们参考里讲画图的那一节画新的。不会画图也没关系，换不放图的版式，别留空框。
+- **配图只用本主题的**：各套的配图只在本主题里用，不改色、不拉伸、不跨主题混用；也不从网上找图塞进来。Indigo、Steel、Warm 例外：你会画图的话，可以照它们参考里讲画图的那一节画新的。不会画图也没关系，换不放图的版式，别留空框。
 - **字体**：只用主题自带的字体（都是可免费商用、可随开源项目再分发的字体，许可在主题的 `licenses/` 里）。不要引入新的网络字体或系统专有字体。
 - **不加常驻装饰信息**：不在四角加品牌、日期、页码、来源小字；用户要的来源放在用户指定的位置。
-- **如实说明成品能力**：成品是 HTML 演示，可编辑文字、替换配图（Steel、Warm 没有这一项）、下载 HTML 和 PDF；PDF 是每页高清图片，不是矢量、不能再编辑文字。只有 Indigo、Steel、Warm 能下载 PPTX（文字、原生图表和表格可再编辑，在 Mac 版 WPS 里核对过）；其他主题不是 PPTX，不要这样宣称。
+- **如实说明成品能力**：成品是 HTML 演示，可编辑文字、替换配图（Indigo、Steel、Warm 没有这一项）、下载 HTML 和 PDF；PDF 是每页高清图片，不是矢量、不能再编辑文字。只有 Indigo、Steel、Warm 能下载 PPTX（文字、原生图表和表格可再编辑，在 Mac 版 WPS 里核对过）；其他主题不是 PPTX，不要这样宣称。
 
 ## 维护：扩充版式、新增主题
 

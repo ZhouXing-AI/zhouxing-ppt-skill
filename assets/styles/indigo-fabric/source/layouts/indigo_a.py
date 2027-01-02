@@ -42,6 +42,12 @@ def automax(v):
     t=v*1.05; e=10**math.floor(math.log10(t))/10
     for k in (1,2,5,10,20,50,100):
         if math.ceil(t/(k*e))<=10: return math.ceil(t/(k*e))*k*e
+def step(v,mx):
+    """不把刻度顶写死，改写格距：自动刻度的顶 = 格距的整数倍，挑一个让它正好等于 mx 的格距（v = 最大的数）。
+    样子和写死 mx 一样，在 PPTX 里把数改得再大，WPS 也会自己把顶抬上去。v 离 mx 不到 5% 时做不到，返回 None（照旧写死）。"""
+    t=v*1.0502
+    for k in (2,3,1):
+        if mx*(k-1)/k*1.02<t<=mx: return mx/k
 def spools(cats,vals,unit=2000,mx=None,x=120,y=236,w=1680,h=790,lab='',top=72):
     """几年走势：线轴一个一个往上摞，一个线轴 = unit。原生柱状图，贴图按“层叠并缩放”填充，改数字，线轴个数跟着变。
     纵轴顶用自动刻度：在 PPTX 里把数字改大，WPS 自己把顶抬高，线轴变矮但不会被截掉；网页按同样的算法算，两边一致。上面留 top 放数字。"""

@@ -57,6 +57,10 @@ body {
     pointer-events: auto;
     z-index: 1;
 }
+/* the page being left: it stays on top, fades, and lets clicks through */
+.slide.leaving{visibility:visible;opacity:1;pointer-events:none;z-index:2}
+/* browsers sometimes keep text hidden after fast page turns; this makes them work it out again */
+.slide.active *{--zx-live:1}
 
 /* 5. Keep media inside authored slide bounds */
 img,

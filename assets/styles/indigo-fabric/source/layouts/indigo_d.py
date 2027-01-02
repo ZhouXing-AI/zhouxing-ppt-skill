@@ -5,6 +5,7 @@ from indigo_base import P
 from indigo_text import T
 import indigo_chart as C
 from indigo_a import INK, MUT, RED, em, big, BGI, H, TR, automax
+import indigo_a
 from indigo_b import fig, cols, txt, bars, deco, tw, money, show
 LINE = '#C5D3E4'; AX = '#9DB0C8'
 
@@ -22,9 +23,10 @@ def combo(cats, years, rev, mar, names, lab, x=120, y=236, w=1680, h=680, top=56
     lo, hi = min(mar), max(mar); R_ = max(hi - lo, .5) / (band[1] - band[0]); mn2 = lo - band[0] * R_; mx2 = mn2 + R_
     if bar is None: bar = max(.3, min([cap] + [((m - mn2) / R_ - (16 + .8 * (34 if i >= n - k else 30) + 7.5 + 22) / P_) * max(V) / v for i, (v, m) in enumerate(zip(V, mar)) if v > 0]))
     mx = max(V) / bar      # 左轴不显示刻度，最大值不用凑整
+    st = indigo_a.step(max(V), mx)      # 顶不写死，写格距：在 PPTX 里把营收改大，柱子整排变矮，不会顶到头
     dm = max(1, C.places(mar)); pf = C.code('0"%"', dm)      # 线上的百分数：至少一位小数，写了两位就两位
     xr = C.lines(cats, [dict(name=names[1], vals=mar, color=RED, w=4.5, fmt=C.code('0', dm), marker=dict(size=9, fill='#FFFFFF', line=(RED, 3)), labels=dict(size=30, pos='t', color=RED, fmt=pf))],
-                 (0, top / h, 1, P_ / h), dict(line=AX, lineW=3, size=32, color=MUT, max=mx, min=0),
+                 (0, top / h, 1, P_ / h), dict(line=AX, lineW=3, size=32, color=MUT, max=None if st else mx, unit=st, min=0),
                  bars=[dict(name=names[0], vals=V, fill=dict(pic='a'), pts={i: dict(pic='b') for i in range(n - k, n)},
                             labels=dict(size=30, pos='outEnd', color=MUT, fmt=T['fmt'], each=[dict(i=i, color=INK, size=34) for i in range(n - k, n)]))],
                  ax2=dict(min=round(mn2, 3), max=round(mx2, 3)), gap=gap)
@@ -74,7 +76,7 @@ def mline(cats, years, series, hl, lab, x=120, y=236, w=1680, h=690, top=40):
         s += f'<polyline points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in pts)}" fill="none" stroke="{c}" stroke-width="{6 if red else 4.5}" stroke-linejoin="round" stroke-linecap="round"/>'
         if red: s += ''.join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="6.5" fill="#FFFFFF" stroke="{RED}" stroke-width="3"/>' for a, b in pts)
         a, b = pts[-1]; s += txt(a + 2, b - 20 + dy, lbl, size, c, 'end')
-    xr = C.lines(cats, S, (0, top / h, 1, P_ / h), dict(line=AX, lineW=3, size=32, color=MUT, min=0, max=mx), between='between')
+    st = indigo_a.step(max(max(v) for _, v in series), mx); xr = C.lines(cats, S, (0, top / h, 1, P_ / h), dict(line=AX, lineW=3, size=32, color=MUT, min=0, max=None if st else mx, unit=st), between='between')
     s += f'<line x1="0" x2="{w}" y1="{ph}" y2="{ph}" stroke="{AX}" stroke-width="3"/>' + ''.join(txt(Xc(i), ph + 46, c, 32, MUT) for i, c in enumerate(cats))
     k = n // len(years)
     dv = deco(x, y, w, ph, ''.join(f'<line x1="{cw * k * j:.1f}" x2="{cw * k * j:.1f}" y1="{top - 10}" y2="{ph - 4}" stroke="{LINE}" stroke-width="2" stroke-dasharray="10 10"/>' for j in range(1, len(years))))

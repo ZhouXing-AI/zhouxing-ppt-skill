@@ -14,10 +14,10 @@ def tw(t, size):
     return sum(width('SongText' if ord(c) > 0x2E80 else 'BodoniText', c) for c in str(t)) * size / 100
 def money(v): return v / T['div'] if T['div'] != 1 else v
 def show(v): return T['show'](v)
-def fig(x, y, w, h, xr, svg, pics, lab, cls='abs reveal'):
-    """原生图表 + 网页上看的 SVG。pics：图表里用到的贴图键，SVG 里对应的 <image data-pic="键">"""
+def fig(x, y, w, h, xr, svg, pics, lab, cls='abs reveal', up=0):
+    """原生图表 + 网页上看的 SVG。pics：图表里用到的贴图键，SVG 里对应的 <image data-pic="键">。up：PPTX 里的图框比网页上往上多出几像素（刻度顶要留一点余量时用）"""
     xml, rows = xr
-    spec = json.dumps(dict(xml=xml, sheet=rows, pics=pics), ensure_ascii=False).replace('&', '&amp;').replace("'", '&#39;')
+    spec = json.dumps(dict(xml=xml, sheet=rows, pics=pics, **({'up': up} if up else {})), ensure_ascii=False).replace('&', '&amp;').replace("'", '&#39;')
     return (f"<figure class='{cls}' style='left:{x}px;top:{y}px;width:{w}px;height:{h}px' role='img' aria-label='{lab}' data-chart2='{spec}'>"
             f"<svg width='{w}' height='{h}' viewBox='0 0 {w} {h}' style='overflow:visible'>{svg}</svg></figure>")
 def cols(n, W, gap, ns=1, ov=0):
@@ -156,7 +156,7 @@ def pcts(vals):
 def mixfs(cats, vals, d=820, hole=54):
     """环形图每一段上的字号。先按弧长定（最大 36，样稿四段都是 36），再看“名称 + 百分数”两行字是不是真的落在这块扇面里：
     名字长、扇面窄时接着缩，最小到 30（Skill 的字号下限：参考信息不小于 30）；30 还出界，这一段返回 None（Skill 的检查会停下来，说名字最多能写几个字，或这一段太窄）。
-    12-24 下午第一版最小缩到 24：试做时“企业团购 6%”“门店订货系统 44%”缩得很小，看着像出了错，不如停下来让 AI 把名字改短。
+    12-24 下午第一版最小缩到 24：演练里“企业团购 6%”“门店订货系统 44%”缩得很小，看着像出了错，不如停下来让 AI 把名字改短。
     12-24 上午只按弧长缩，没量名字有多宽：6% 的一段弧长够 36 号字，四个字的名字却比扇面宽，最后一个字压到了旁边的深色布上。"""
     tot = sum(vals); R0 = d / 2; r0 = R0 * hole / 100; rm = (R0 + r0) / 2; out = []; a = 0; PC = pcts(vals)
     for j, (c, v) in enumerate(zip(cats, vals)):
@@ -305,7 +305,7 @@ def labels(items, xc=800, top=258, bot=946):
 
 def fishp(head, items, YS=620, Ln=340, gap=400, xc=840, xh=1420):
     """原因分析：鱼骨绣（3–6 根分支，底图 fish3–6）。分支从左往右一列一列排，每列上一根、下一根；上面的字压在分支末端上方，下面的在下方。"""
-    n = len(items); Cn = (n + 1) // 2; s = BGI(f'c1fish{n}', '一幅鱼骨绣：红绳当主骨，红线绣的鱼头，几根靛蓝鱼骨针的分支')      # 12-24：整幅左移 60、鱼头改成鱼骨针（底图 c1-fish3…6）；这里的 xc、xh 要和渲染参数一致
+    n = len(items); Cn = (n + 1) // 2; s = BGI(f'c1fish{n}', '一幅鱼骨绣：红绳当主骨，红线绣的鱼头，几根靛蓝鱼骨针的分支')      # 12-24：整幅左移 60、鱼头改成鱼骨针（底图 c1-fish3…6，tools/jw_fix1224.sh fish）；这里的 xc、xh 要和渲染参数一致
     EX = lambda i: xc + gap * (i - (Cn - 1) / 2) - Ln / 2; lim = lambda k: min(370, 2 * (EX(k // 2) - 120))      # 一句话最宽 370；最左那列两头都要留在版心里（左边到 120）
     G = max(24, min(30, int(min(30 * lim(k) / tw(w, 30) for k, (_, w) in enumerate(items))))); dy = Ln * math.sin(math.radians(60))
     for k, (c, w) in enumerate(items):

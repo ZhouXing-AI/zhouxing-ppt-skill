@@ -4,11 +4,11 @@
 
 样稿是一份市场运营部的《2026 年度工作总结》，中英文各 100 页（人名、公司、标志都是虚构的），一页一种版式；另有 20 种备用版式，样稿里没用到，一样能写进 `pages.json`。一共 120 种。预览：`assets/styles/indigo-fabric/previews/`。
 
-和别的主题比，它多一个按钮：**下载 PPTX**，也有 30 幅可以替换的配图。30 种图表导出后是 PPT 原生图表，在 WPS 或 PowerPoint 里右键“编辑数据”改数字，柱子、线、标签一起跟着变；6 种表格是原生表格；字体内嵌在文件里。
+**每一页都有自己的进场动画**：丝线织成布、红绳绕过去、柱子一根根染上来，数字跟着数到位。动画放一遍，四五秒内停成静止的一页；几项就播几项的，改了数也照新的数播，不用你写任何东西。能下载 HTML、PDF 和 **PPTX**。30 种图表导出后是 PPT 原生图表，在 WPS 或 PowerPoint 里右键“编辑数据”改数字，柱子、线、标签一起跟着变；6 种表格是原生表格；字体内嵌在文件里。
 
 ## 写法：只改 `source/pages.json`
 
-这一套不写 HTML：每页写“用哪个版式 + 内容是什么”，位置、字号、间距、颜色、图表几何都由 `source/layouts.py` 按内容算好。打包时自动生成页面，不要去改生成出来的 HTML。
+每页写“用哪个版式 + 内容是什么”，位置、字号、间距、颜色、图表几何都由 `source/layouts.py` 按内容算好。打包时自动生成页面，不要去改生成出来的 HTML。
 
 ```json
 [
@@ -98,7 +98,7 @@
 |---|---|
 | `layout` | 版式名，见下表 |
 | `title` | 标题。直接写结论，读者只看标题也能懂 |
-| `note` | 右上角的小字：口径、单位、时间。下表里列了 `note` 的版式才有 |
+| `note` | 右上角的小字：口径、单位、时间。下表里列了 `note` 的版式才有。`dot-matrix` 例外：它的 `note` 是大数字下面那行红字 |
 | `nav` | 播放器目录里这一页的名字。**可以不写**：不写就用这一页自己的标题（没有标题的版式用最像标题的那行字）。要写就写这一页自己的内容，2–8 个字 |
 | `chart_name` | 有图表的版式才有：这组数据的名字。**页面上不显示**，给读屏和导出的 PPTX 用（在 WPS 里“编辑数据”，它是表头那一格）。口径、单位这类要让人看见的话写进 `note` |
 
@@ -154,7 +154,7 @@
 | 4 | `badge-columns` | 上面深布放大标题，下面浅布斜着裁成几片一样的斜条，每片压一枚斜切的绣章 | `title`；`items` 3–5 个 `{name, text, badge}`；`badge` 写绣章的名字，见“绣章” |
 | 5 | `summary` | 几张数字卡：数字、名称、比去年 | `title`；`items` 2–5 个 `{value, name, text}` |
 | 6 | `stat-quilt` | 左边一条标题布，右边几个大圆角格子贴在一起，每格一个数＋一年走势 | `title`；`note`；`cards` 4–6 个 `{name, value, change, trend[], up}`；`months[]` 3–12 个；`cards` 只能 4 或 6 张 |
-| 7 | `prose` | 左边文字，右边一件配图 | `title`；`lead`；`paragraphs[]` 1–4 个；`artwork`（可不写） |
+| 7 | `prose` | 左边文字，右边一摞线装书，或你自己画的一件东西 | `title`；`lead`；`paragraphs[]` 1–4 个；`art`（可不写，见“自己画图”） |
 | 8 | `history` | 时间线：一年一件事，沿一根由细到粗的绳子排 | `title`；`items` 8–16 个 `{year, text}` |
 | 9 | `section-spool` | 章节过渡：丝筒（第几章就几个） | `number`；`title`；`text` |
 | 10 | `revenue-chart` | 满幅柱子是染蓝的丝，高度＝每月的数（营收、销量）；有每月目标就加一根红线 | `title`；`value`；`text`；`note`；`series`；`target`；`values[]` 3–12 个；`targets[]`；`months[]`；`max`（可不写，自动算）；`targets[]`、`target`（红线的名字）可不写：没有每月目标就都不写，图上只有柱子；只有一个全年目标时写进 `text`，不要平摊到每个月；柱子太矮时月份和数字自动写到柱子上面；`value` 是左上角的大数字，`text` 是它下面的一句话；`note` 最多十来个字 |
@@ -178,7 +178,7 @@
 | 28 | `gauges` | 一项指标一支玻璃量筒，染液没过红线就是超额 | `title`；`note`；`items` 3–6 个 `{name, value, text}`；`target {name, text}`；`value` 是百分数（10–200），可以带小数；数字比量筒宽会整排缩小 |
 | 29 | `rate-rings` | 四个同心圆环，一个比率一个环 | `title`；`note`；`items` 4 个 `{name, value}`；`chart_name`；`text`；`key_note` |
 | 30 | `dot-matrix` | 10×10 的编织布，一格 1%，染了多少就是多少 | `title`；`note`；`value`；`previous`；`hero {value, unit, text}`；`items` 3 个 `{name, value}`；`text`；`value`、`previous` 写 0–100 的整数 |
-| 31 | `big-number` | 一个大数字，右边一件配图 | `kicker`；`value`；`unit`；`text`；`artwork`（可不写） |
+| 31 | `big-number` | 一个大数字，右边一把色卡扇，或你自己画的一件东西 | `kicker`；`value`；`unit`；`text`；`art`（可不写） |
 | 32 | `section-sky` | 章节过渡：浅色天空布 | `number`；`title`；`text` |
 | 33 | `rank-lines` | 几条线交叉升降，看谁超过了谁，涨得最多的是红线 | `title`；`note`；`periods[]` 4–8 个；`items` 3–6 个 `{name, ranks[], text, swatch}`；`swatch` 写 1–6，挑一块布样；`key`（可不写，自动选涨得最多的） |
 | 34 | `bento` | 便当格：一大几小的亮点卡，可以有一格放照片 | `title`；`items` 5–9 个 `{value, text, style}`；`style` 写 `big`（只给第一格）、`red`、`photo`（照片格，`value` 留空，`text` 是照片上的小标签）或留空 |
@@ -238,8 +238,8 @@
 | 88 | `grid` | 多条做法网格；正好 8 条时是一整块织出来的深蓝布分成八格 | `title`；`items` 4–9 个 `{name, text}` |
 | 89 | `hoop-number` | 一个顶天立地的大数字，末尾两个 0 是两只绣绷，另外两件事绣在绷子里 | `title`；`main {name, value, text}`；`items` 2 个 `{name, value, text}`；末尾正好两个 0 的三四位数（`2,600 万`、`300 万`）才会把 0 换成绣绷，别的数单独写 |
 | 90 | `ribbon` | 整页大图＋一句话 | `title` |
-| 91 | `qa` | 常见问题，右边一件配图 | `title`；`items` 2–4 个 `{question, answer}`；`artwork`（可不写） |
-| 92 | `questions` | 欢迎提问，右边一件配图（深底） | `title`；`text`；`artwork`（可不写） |
+| 91 | `qa` | 常见问题，右边一块织片，或你自己画的一件东西 | `title`；`items` 2–4 个 `{question, answer}`；`art`（可不写） |
+| 92 | `questions` | 欢迎提问，右边一个红绳问号（深底），或你自己画的一件东西 | `title`；`text`；`art`（可不写，图上不能有影子） |
 | 93 | `glossary` | 附录：名词和口径 | `title`；`items` 8–16 个 `{name, text}` |
 | 94 | `closing` | 结束页 | `title`；`text`；`byline`；`size`（可不写，自动算） |
 | 95 | `cover-dark` | 备选封面：深底 | `kicker`；`title`；`subtitle`；`byline` |
@@ -274,18 +274,38 @@
 | `needs` | 需要的支持：几个数 | `title`；`items` 2–4 个 `{value, name, text}` | 事情有 3–4 件，都一样重要，没有一个大数 |
 | `multi-line` | 几条折线，重点那条红 | `title`；`note`；`categories[]` 4–8 个；`groups[]` 1–3 个；`series` 2–5 个 `{name, values[]}`；`key`；`chart_name` | 几条线互相穿插得多（没有谁一直在上面），或数里有负数 |
 
-## 配图（30 幅）
+## 右边的图：自带的，或你自己画的
 
-真实渲染的线、布和裁缝工具，透明底 WebP，不是 SVG；每幅都是靛蓝配白，点一处红。`artwork` 写下面的名字，写错会停下并列出全部名字：
+`prose`、`big-number`、`qa`、`questions` 这四种版式右边有一幅图。**不写就用自带的**：一摞线装书、一把色卡扇、一块织片、一个红绳问号，都是这套主题的线和布，配什么内容都不突兀。没有素材库，成品里也没有“替换素材”按钮；换图写 `art` 重新打包。
 
-- 线：`reel` 线轴、`yarn` 线团、`skeins` 绞线、`tassel` 流苏、`shuttle` 梭子、`knot` 绳结、`infinity` 无限绳
-- 布：`rolls` 布卷、`steps` 叠布台阶、`mend` 织补、`knit` 织片、`flag` 小旗、`plane` 布飞机、`heart` 布心、`zipper` 拉链
-- 工具：`scissors` 剪刀、`tape-measure` 卷尺、`pincushion` 针插、`magnifier` 放大镜、`hoop` 绣绷、`vat` 染缸
-- 标志：`rosette` 缎带花、`bow` 蝴蝶结、`tag` 吊牌、`question` 红绳问号、`target` 靶子、`bulb` 灯泡、`button` 扣子、`colour-fan` 色卡扇、`books` 线装书
+**不放自己的图也是完整的**：120 种版式都有自己的画面和动画。不会画图、用户没给图，照样好看，不要留空框，也别写“此处放图”。
 
-有配图位的版式是四个：`prose`（默认 `books`）、`big-number`（默认 `colour-fan`）、`qa`（默认 `knit`）、`questions`（默认 `question`）。不写 `artwork` 就用默认的那幅。图按比例放进配图位，横的、竖的、方的都能换。`prose` 和 `qa` 的字越少，图越大：引语两行、正文两段、每段两行以内，或者三问三答、每个答案一行，画面最稳；字多了图会自动收小、字栏放宽，再放不下就停下来提示要删多少。选图要和这一页说的事对得上：讲目标用 `target`，讲想法用 `bulb`，讲进度用 `steps`，讲续约用 `knot`。
+`prose` 和 `qa` 的字越少，图越大：引语两行、正文两段、每段两行以内，或者三问三答、每个答案一行，画面最稳；字多了图会自动收小、字栏放宽，再放不下就停下来提示要删多少。
 
-一览见 `previews/artwork.webp`，中英文名见 `graphics/catalog.json`。播放时这四页能点「替换素材」，别的页按钮是灰的：别的页上的丝、布、绳子是跟着内容画的，不能单独换。
+### 自己画图
+
+你有画图工具，而这一页说的是一件具体的东西（一辆货车、一栋房子、一副耳机），就自己画一件换上去。一份稿子画一两件就够。**提示词照抄，只换方括号里的字**，英文工具用英文那份：
+
+```text
+中文：一件用布缝成的软雕塑，形状是[小货车]，用鲜亮的宝蓝色织布缝成，填充得结实饱满。造型极度简化，只保留大轮廓和最有特征的部分，形体厚实干净，沿着接缝走一圈整齐的白色明线，看得见布纹。只有[后车门]是明亮的橙红色布，其余全部是宝蓝色和白色。从左前方略高处看，写实的产品抠图，光线明亮均匀。整件东西连成一体，完整居中，四周留白，纯白 #FFFFFF 平底，没有地面，没有影子，没有渐变，没有文字，没有标志，没有人。
+
+English: A soft fabric sculpture in the shape of [a delivery van], sewn from vivid royal blue woven cloth, firmly stuffed, extremely simplified form that keeps only the big silhouette and its most recognisable features, thick clean shapes, neat white running stitches along the seams, visible weave. Only [the cargo door] is bright orange-red vermilion cloth, everything else is clear royal blue and white. Seen from the front left slightly above, photorealistic product cut-out, bright even light, one connected object, fully visible and centered with an empty margin, isolated on a flat pure white #FFFFFF background, no ground, no shadow, no gradient, no text, no logo, no people
+```
+
+用这份提示词画的几件东西、放进页面的样子见 `assets/styles/indigo-fabric/previews/own-picture.webp`，画出来的质感要像这张。
+
+**放进去**：图存到工作副本的 `source/media/`，在 `pages.json` 里写文件名，再照常打包：
+
+```json
+{"layout": "prose", "title": "…", "lead": "…", "paragraphs": ["…"], "art": "van.png"}
+```
+
+- 画**纯白底**，或者透明底的 PNG；底色和空边由程序去掉，不用自己抠。底色不是纯色，或者主角顶到了画面边上，会停下来告诉你怎么改。
+- `prose`、`big-number`、`qa` 是浅色页，图上画出了一点影子也没关系，程序会把它变成淡淡的深蓝软影；影子拖到图的边上，就在边上慢慢淡掉。影子里有反光、很黑，或者主角本身是灰的、黑的，可能留下一点碎边：看截图，不干净就按提示词重画一张没有影子的。`questions` 是深蓝页，影子去不掉，会留一圈白边（打包时有一条 `note:`）：用没有影子的图，或者透明底的图；做不到就用自带的问号。
+- 一张图只画一件，能一眼认出来的东西；不要场景，不要一堆零散的小东西。抽象的词先换成东西：配送写“小货车”，客服写“耳机”，开店写“小房子”。
+- **红的只有一处**，写清楚是哪个零件（车门、耳罩、大门）。
+- 不要让它写字：画图工具写的字常常是乱的，字放在页面里。
+- **放完一定看截图**：和旁边页的线、布摆在一起像不像一套；有没有冒出来的标志、乱字；不像就换个随机数重画，两三次里通常有一张能用，还不行就用自带的。
 
 ## 换成自己的图片
 
@@ -322,11 +342,22 @@
 
 照片会原样显示：想和画面统一，先自己调成偏蓝的色调。样稿里的头像是示例，换成自己的内容时记得换掉或去掉，别把示例头像配上真人的名字。导出的 PPTX 里，每张图也都能右键“更改图片”。
 
+## 动画
+
+- 每种版式配好了自己的进场动画，打包时自动带上；播放时翻到哪页播哪页，放一遍就停成静止的一页，不循环。翻页时旧页很快淡掉，新页同时开始动。
+- 工具栏里的“动效”可以整份关掉；看的人在系统里开了“减少动态效果”，也会直接显示静止的一页。
+- 下载 PDF、编辑文字、目录里的缩略图，用的都是播完以后的画面。
+- 动画用浏览器的 WebGL 2 画；浏览器没有它时，页面只做简单的淡入，内容不会少。
+- **动画一起带进 PPTX**，换成 PPT 自带的擦除、淡入、移动、转圈：放映时翻到哪页就自动播，不用点，放一遍就停，五秒以内；翻页是很快的淡入。原生图表是整张一起展开，改了数动画照样对。编辑时看到的是完整的一页，在“动画”面板里能改能删。线绕着走、布慢慢染上色这类细动作，在 PPTX 里是近似的。
+- **改了内容要看一遍动**：翻到那一页，看它从头播到停，最后一格和截图一样。截图命令拍的是播完的画面，看不到动画；能控制浏览器的 Agent 打开 `index.html`，执行 `deck.go(页号 - 1)` 就从头播，隔半秒截一张、截到第 5 秒。没条件看就在交付时说明没看过动画。
+
 ## 下载 PPTX
 
 - 点播放器上的“下载 PPTX”。所有页都是可编辑的：文字是文本框，图表和表格是原生的，丝线、布、照片是图片。
 - `sankey` 的丝线是打包时按你的数画出来的一张图，名字和数字是文字：在 PPTX 里只改数字，线不会跟着变，要回到 `pages.json` 改数、重新打包、重新下载。`history` 的绳子是固定底图，和年份个数无关。
 - 原生图表的版式：`dashboard`、`revenue-chart`、`quarter-columns`、`bar-line`、`spool-columns`、`cumulative-line`、`stacked-band`、`share-shift`、`donut`、`multi-area`、`multi-line`、`rank-bars`、`stat-quilt`、`stair-numbers`、`bridge`、`budget`、`kpi-bars`、`rate-rings`、`dot-matrix`、`ring-wins`、`likert`、`pins`、`bubbles`、`radar`、`dumbbell`、`quarter-stack`、`gantt`、`status-table`、`gauges`、`rank-lines`。原生表格：`product-table`、`woven-table`、`status-table`、`agenda`、`heatmap`、`duty-matrix`。
+- **改大数字时，图会自己留出高度**：大部分图表的刻度是自动的，数改大了整张图一起重新排，不会顶出去。例外：`pins`、`dumbbell`、`bubbles`、`radar` 的刻度两头是按打包时的数定的，`gauges`、`kpi-bars`、`budget` 的条最长画到 140% 左右，`dashboard`、`stat-quilt` 里小走势线的高低也是定好的。这几种在 PPTX 里改小改都行，差得很多时要么在图表的坐标轴设置里改最大最小值，要么回到 `pages.json` 改数、重新打包。
+- **颜色不会自己换**：`budget` 超支的红条、`quarter-columns` 最高的红字，是打包时按数挑的；在 PPTX 里改了数，红的还是原来那一条，要自己换颜色。`rate-rings` 圈旁边的名字和百分比、`dot-matrix` 右边的家数是文本框，改了图表的数要自己跟着改。
 - 图表上的数字标签都设成了不折行：在 PPTX 里把数字改大（例如 15 改成 12,800）不会断成两行。`stair-numbers` 写在块上面的数字用的是图表自带的“数据标签外”位置，改了数它会跟着块走。
 - `radar` 四周的名字、`budget` 每一行的名称是图表外面的文本框（WPS 里图表自己排的名字位置对不准）：在 PPTX 里改名称，改的是这些文本框，不用进“编辑数据”。
 - `multi-area` 是原生面积图，一层一个系列、各贴一块布，改数字布的轮廓跟着变。`rank-bars` 右下角那个“合计占百分之几”的大数是普通文字，在 PPTX 里改了条的数，要自己把它也改掉。
@@ -334,10 +365,10 @@
 - 12 种排版页里，照片、绣章、绣绷、折角、扣子、珠针都是单独的图片，可以挪、可以换；布片、垂布、斜格、大圆是底图。`accordion`、`checker-swatches` 的中文竖排字在 PPTX 里一列一个窄文本框（内嵌字体没有竖排信息，用竖排文本框字会横躺），改字时一行一个字。
 - **在 PPTX 里少画一根柱子**：右键图表“编辑数据”，在表格里把那一行整行删掉（只清空格子会留下一个空位）。`revenue-chart`、`rank-bars`、`stair-numbers`、`spool-columns`、`quarter-stack`、`share-shift`、`donut`、`budget`、`likert`、`bar-line` 删掉一行后，剩下的会自己排开、标签跟着走。`gauges`、`radar`、`dumbbell`、`status-table`、`rate-rings`、`rank-lines`、`bridge` 里有按位置摆好的图片、文字或公式，少一项要回到 `pages.json` 改了重新打包；`cumulative-line`、`multi-area` 删掉最后一个月，末尾的大字标签会一起消失。
 - **图表里的数是活的，图表外面的字不是**：标题里的结论、左上角的大数字、`donut` 圆心和旁边的数、`summary`、`goal`、`big-number` 这些页上的数都是普通文字。在 PPTX 里改了图表的数，这些字要自己跟着改；交付时提醒用户一句。
-- **PPTX 只能在浏览器里下载**：用浏览器打开 `index.html`，调出工具栏（见 player.md），点“下载 PPTX”。没有命令行的导出办法。不能开浏览器点按钮的 Agent，交付时把这几步告诉用户，并请用户下载后在 WPS 或 PowerPoint 里打开看一遍；自己没看过，就不要说检查过了。
+- **PPTX 只能在浏览器里下载**：用浏览器打开 `index.html`，调出工具栏（见 player.md），点“下载 PPTX”。没有命令行的导出办法。能控制浏览器（后台的也行）的 Agent 可以自己点：按钮是 `#download-pptx`，等文件下载完，一般几秒钟。不能开浏览器点按钮的 Agent，交付时把这几步告诉用户，并请用户下载后在 WPS 或 PowerPoint 里打开看一遍；自己没看过，就不要说检查过了。
 - 字体（Indigo Song Title 2、Indigo Song Text 2、Indigo Bodoni 2、Indigo Bodoni Text 2）内嵌在 PPTX 里，没装字体的电脑也能正常显示。
 - 在 WPS 里改完存盘，会问要不要把字体嵌入文件：选“嵌入”，不然发到别的电脑上字体会变。
-- 中英文样稿共 200 页都在 Mac 版 WPS 里翻看过，断行、图表、配图和网页一致。PowerPoint 没有逐页核对，交付前打开看一遍。
+- 中英文样稿共 200 页都在 Mac 版 WPS 里放映核对过：动画、断行、图表、配图都对，停下来的画面和网页一致；30 种图表每种都真改过数，图都跟着变，改完存盘、重新打开也还在（抽查了三种）。PowerPoint 和 Windows 版 WPS 没有核对，交付前打开看一遍。
 
 ## 视觉
 
@@ -354,5 +385,7 @@
 一根约 34px 的钢针，针眼里穿着红线，针尖是热点。鼠标走到哪红线拖到哪，停下来线就躺在走过的地方；点一下针尖扎一下，留一个很快消失的小红叉。移到按钮上、编辑文字、看总览、关掉动效和触屏时恢复系统指针。程序在 `source/parts/cursor.js`。
 
 ## 维护
+
+动画：动作都在 `source/parts/motion.js`，一个名字一个动作（`window.indigoMotion`）；哪种版式播哪个、要哪些图记在 `source/layouts/indigo_motion.json`，打包时由 `indigo_motion.py` 写到每一页上，图在 `source/motion/`（用到哪页才带哪张）。多数动作直接量页面上的位置，个数变了不用改；量不到的（底图里画好的绳子、布）按个数记在 `by_count`。加了版式没有配动作，就只做淡入。改完要看三样：播到一半的画面、停下来那一格和静止页差不差、项数最少和最多时对不对。
 
 版式程序在 `source/layouts/indigo_*.py`（只用 Python 标准库），`source/layouts.py` 是入口。字段和数量规则在 `indigo_rules.py`（`COUNT`、`SAME`、`RANGE`、`ENUM`、`REF`），字段写法在 `indigo_schema.py` 和 `indigo_custom.py`。字长了怎么缩、什么时候停在 `indigo_fit.py`；每个版式标题能占几行记在 `indigo_fitplan.json`，加了版式（样稿或 `spare-pages.json`）或改了样稿标题后，在主题文件夹里运行 `python3 source/layouts/indigo_fit.py` 重新量。末行只剩一个词时怎么收窄在 `indigo_widow.py`（每页排好、`indigo_fit` 量过以后最后做；只动普通文字，大数字、带底色的签、竖排字、写了 `<br>` 的不动；导出 PPTX 时文本框会放宽一点，`indigo_widow.py` 里的 `pptx()` 照着 `parts/pptx-export.js` 的放宽算，改了其中一个要一起改；放宽后行数会变少的那几段，`text()` 会反过来收窄，让 WPS 和网页在同一处折行）。改了版式之后，用样稿 `pages.json` 打包一遍，再每个版式按最少、最多的数量各打一页，并把字写长一半、写短一半各打一页看一遍。

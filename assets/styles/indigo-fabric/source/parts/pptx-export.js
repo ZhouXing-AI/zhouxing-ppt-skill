@@ -42,8 +42,142 @@ const line=(c,w,op,dash,cap)=>c&&w>0?`<a:ln w="${E(w)}"${cap==='round'?' cap="rn
 
 /* ---------- 一页 ---------- */
 const LG=(document.documentElement.lang||'zh').startsWith('en')?'en-US':'zh-CN';
+/* ---------- 放映动画：让网页的动画空跑一遍，只记下每样东西什么时候、从哪边、动多久，再写成 PPT 自带的擦除、淡入、移动 ---------- */
+const MO={T:16,lerp:(a,b,u)=>a+(b-a)*u};
+/* 弹进来：从偏开、转开、放大的样子弹回原位 */
+const SWING=(at,ms,{x=0,y=0,s=1,r=0},k=4.6,w=5)=>({fade:[at,at+160],move:Array.from({length:17},(_,i)=>{const u=i/16,v=i===16?0:Math.exp(-k*u*ms/1000)*Math.cos(w*u*ms/1000);return{t:at+ms*u,x:x*v,y:y*v,r:r*v,s:1+(s-1)*v}})});
+const UNION=L=>{const x=Math.min(...L.map(b=>b[0])),y=Math.min(...L.map(b=>b[1]));return [x,y,Math.max(...L.map(b=>b[0]+b[2]))-x,Math.max(...L.map(b=>b[1]+b[3]))-y]};
+const one=(dir,t0,t1)=>({async cut(o){const L=await o.parts();return L.length?[{box:UNION(L),wipe:[dir,t0,t1]}]:[]}});
+/* 网页上用画布画的动作，PPT 里怎么拆：ground = 空底（'frame' = 让网页画一张第一帧），cut = 从原图上裁哪几块、从哪边、几毫秒到几毫秒（没写的自动找），on = 页面里单独的图怎么出来，chart = 图表怎么出来 */
+const FILM={
+ cover:{cut:()=>[{box:[780,0,1140,1080],wipe:['down',200,2100]},{box:[360,0,420,1080],wipe:['right',1300,2200]}]},
+ badge:{ground:'p3-paper',cut:({A})=>{const m=A.filter(a=>a.move).sort((a,b)=>b.move.length-a.move.length||Math.abs(b.move[0].y)-Math.abs(a.move[0].y))[0];return m?[{box:[1160,0,634,1062],move:m.move,pivot:[1474,-300]}]:[]}},
+ sheets:{cut:({c})=>{const S=c.sheets||[[114.7,259.3,512.7,922],[546.7,259.3,945.3,962.7],[978.7,259.3,1376,910.7],[1406,260,1804.7,955.3]];return [{box:[0,230,1920,40],wipe:['left',0,900]},...S.map(([x,y,X,Y],i)=>({box:[x-17,260,X-x+34,Y-222],wipe:['up',500+i*150,1220+i*150]}))]}},
+ bobbins:{async cut(o){return o.pic?[{box:UNION(await o.parts()),wipe:['left',700,2600]}]:(await o.parts()).map(b=>({box:b,wipe:['left',250+b[0]*.5,750+b[0]*.5+b[2]*.8]}))},pic:(r,c)=>c.x?r.querySelector('img.abs'):null,ground:c=>c.art},
+ fan:{on:r=>[['.artwork-slot img',{wipe:['right',80,2000]}]]},
+ hoop:{on:()=>[['img.reveal',{wipe:['up',60,1400]}]]},
+ rosette:{cut:()=>[{box:[1100,740,680,340],wipe:['up',800,1600]},{box:[1100,80,680,680],wipe:['circle',60,1000]}]},
+ across:{cut:()=>[{box:[0,0,1920,1080],wipe:['left',0,2100]}]},
+ vat:{ground:'frame',cut:()=>[{box:[190,170,570,720],wipe:['down',100,2700]},{box:[190,0,570,172],fade:[2600,2900]}]},
+ cycle:one('wheel',150,2050),
+ silk:{ground:'frame',...one('left',500,2700)},
+ loupe:{ground:'frame',cut:()=>[{box:[962,0,120,1080],wipe:['up',0,1500]},{src:'l62',at:[1080,0,840,1080],box:[1080,0,840,1080],wipe:['up',0,1500]},{box:[1190,340,730,740],poly:GLASS,fade:[750,900],move:Array.from({length:17},(_,i)=>{const k=(1-i/16)**3.4;return{t:750+100*i,x:760*k,y:430*k,r:0,s:1}})},{box:[1082,0,838,1080],fade:[2380,2700]}]},
+ fold:{ground:'frame',...one('right',350,2250)},
+ tangle:{on:()=>[['img.reveal',{wipe:['left',0,2300]}]]},
+ soak:{pic:r=>r.querySelector('img.abs'),ground:()=>'l72-u',base:{wipe:['up',0,1200]},async cut({b,parts}){const L=await parts('l72-d');return [{src:'l72-d',covers:true,at:b,box:b,wipe:['circle',700,2400]},...(L.length?[{box:UNION(L),wipe:['left',2300,3300]}]:[])]}},
+ inch:{ground:'frame',cut:()=>[{box:[955,496,965,584],wipe:['down',450,3000]},{box:[955,0,965,498],fade:[2900,3300]}]},
+ seam:{ground:'frame',cut:({c})=>[{box:[0,c.seam[0]-4,1920,c.seam[1]-c.seam[0]+8],wipe:['left',250,2350]}]},
+ contact:{ground:'frame',cut:({c})=>[{box:[0,c.seam[0]-4,1920,c.seam[1]-c.seam[0]+8],wipe:['left',200,2400]}]},
+ zip:{cut:()=>[{box:[690,190,540,890],wipe:['down',150,2300]}]},
+ fly:{ground:null,cut:()=>[{src:'l76',at:[0,530,1920,310],box:[0,530,1920,310],still:true},{box:[0,530,972,310],wipe:['left',1080,2200]},{src:'l76-s',at:[960,530,780,280],box:[960,530,780,280],move:Array.from({length:17},(_,i)=>{const k=(1-i/16)**2.7;return{t:700+137.5*i,x:-1760*k,y:34*k-26*Math.sin(Math.PI*Math.min(1,k)),r:0,s:1}})},{box:[972,530,948,310],fade:[2950,3250]}]},
+ target:{on:r=>{const I=[...r.querySelectorAll('img.abs')].sort((a,b)=>b.getBoundingClientRect().width-a.getBoundingClientRect().width);return [[I[0],{wipe:['circle',800,2500],center:[419.5,690]}],[I[1],{wipe:['circle',300,1550],center:[419.5,690]}]]}},
+ hanks:{on:r=>[...r.querySelectorAll('.hank')].map((e,i)=>[e,{wipe:['left',40+i*150,1500+i*150]}])},
+ hoops:{on:r=>{const I=[...r.querySelectorAll('img.reveal')];return I.map((e,i)=>[e,i===I.length-1?{wipe:['down',1150,2700]}:SWING(250+i*250,1300,{y:-60,s:1.5,r:-51})])}},
+ knit:{on:()=>[['img:not(.bg)',{wipe:['up',60,2700]}]]},
+ ask:{on:()=>[['img:not(.bg)',{wipe:['up',80,2300]}]]},
+ farewell:{ground:'frame',async cut(o){return [{src:'l94',covers:true,at:[0,0,1920,1080],box:[860,0,1060,1080],wipe:['up',0,1900]},{box:UNION(await o.parts('l94')),wipe:['left',2050,3250]}]}},
+ sunup:{ground:'frame',async cut(o){return [{src:'l95',covers:true,at:[0,0,1920,1080],box:[0,0,1920,1080],fade:[0,1500],move:Array.from({length:17},(_,i)=>({t:137.5*i,x:0,y:150*(1-i/16)**3,r:0,s:1}))},{box:UNION(await o.parts('l95')),wipe:['down',1750,2950]}]}},
+ drop:{pic:r=>r.querySelector('img:not(.bg)')||r.querySelector('img'),ground:()=>'l96',cut:({b:[x,y,w,h]})=>{const E=[[0,0],[.352,.010],[.634,.022],[1,0]];return [0,1,2].map(i=>{const [a,da]=E[i],[c,dc]=E[i+1],m=Math.max(c,c+dc),k=i<2?4:0;return{box:[x+a*w,y,(m-a)*w+k,h],poly:`polygon(0px 0px,${(c-a)*w+k}px 0px,${(c+dc-a)*w+k}px ${h}px,${da*w}px ${h}px)`,wipe:['up',150+i*270,850+i*270]}})}},
+ tubes:{chart:['down',430,2000]},
+ basket:{chart:['up',30,2100]},
+ radar:{chart:['wheel',350,1900]},
+};
+/* 放大镜的外形：一个圆加一根斜柄（相对那一块左上角） */
+const GLASS=`polygon(${[...Array.from({length:33},(_,i)=>{const a=(30-i*10)*Math.PI/180;return[217.4+230*Math.cos(a),218.4+230*Math.sin(a)]}),[330,440],[650,655],[688,614],[448,330]].map(p=>p.map(v=>v.toFixed(1)+'px').join(' ')).join(',')})`;
+class Motion{
+ constructor(s){this.s=s;this.of=[];this.q=[]}
+ /* 每写一个对象就记住它是网页上的哪个元素 */
+ seen(xml){const id=+xml.match(/<p:cNvPr id="(\d+)"/)?.[1],q=xml.match(/<a:off x="(-?\d+)" y="(-?\d+)"\/>\s*<a:ext cx="(\d+)" cy="(\d+)"/);if(id&&q)this.of.push({id,el:this.s.cur,chart:xml.startsWith('<p:graphicFrame'),native:/drawingml\/2006\/chart/.test(xml),pic:xml.startsWith('<p:pic'),text:/<a:t>/.test(xml),b:{x:q[1]/PX,y:q[2]/PX,w:q[3]/PX,h:q[4]/PX}})}
+ /* 一段动画 → 一串画面（时间、裁切、透明、位移）：直接把网页动画拨到各个时刻去量 */
+ read(a){const el=a.effect?.target,t=a.effect?.getComputedTiming?.();if(!el||!t)return null;const D=+t.duration||1,d=+t.delay||0,cs=getComputedStyle(el),S=[];a.pause();
+  for(let i=0;i<=MO.T;i++){a.currentTime=d+D*i/MO.T-(i===MO.T?.01:0);const c=cs.clipPath.match(/inset\(([^)]*?)(?: round.*)?\)/),r=c&&c[1].trim().split(/\s+/).map(parseFloat),p=v=>(v&&v!=='none'?v.split(' ').map(parseFloat):null),tr=p(cs.translate)||[0,0],sc=p(cs.scale)||[1,1],ro=parseFloat(cs.rotate)||0,m=new DOMMatrix(cs.transform==='none'?'':cs.transform);
+   S.push({t:d+D*i/MO.T,clip:r?[r[0],r[1]??r[0],r[2]??r[0],r[3]??r[1]??r[0]]:null,circle:/^circle/.test(cs.clipPath)?parseFloat(cs.clipPath.slice(7)):null,o:+cs.opacity,see:cs.visibility!=='hidden',dash:parseFloat(cs.strokeDashoffset)||0,x:tr[0]+m.e,y:(tr[1]||0)+m.f,r:ro+Math.atan2(m.b,m.a)*180/Math.PI,s:sc[0]*Math.hypot(m.a,m.b)})}
+  return {el,S,o:cs.transformOrigin.split(' ').map(parseFloat)}}
+ /* 某个量从头走到尾：大致从几毫秒走到几毫秒（掐掉两头最慢的一点） */
+ span(S,f,lo=.03,hi=.95){const a=f(S[0]),b=f(S.at(-1)),p=S.map(s=>(f(s)-a)/(b-a||1)),at=v=>{for(let i=1;i<S.length;i++)if(p[i]>=v)return MO.lerp(S[i-1].t,S[i].t,(v-p[i-1])/((p[i]-p[i-1])||1));return S.at(-1).t};return [at(lo),at(hi)]}
+ /* 一段动画 → 出现、擦除、淡入、移动 */
+ act(R){const S=R.S,a=S[0],z=S.at(-1),out={};
+  if(a.clip&&z.clip){const d=a.clip.map((v,i)=>v-z.clip[i]),i=d.reduce((b,v,i)=>v>d[b]?i:b,0);if(d[i]>20){const f=s=>-s.clip[i],[t0,t1]=this.span(S,f);out.wipe=[['down','left','up','right'][i],t0,t1]}}      /* 裁掉上边 → 从下往上露 */
+  else if(a.circle!==null&&z.circle>a.circle+5){const [t0,t1]=this.span(S,s=>s.circle);out.wipe=['circle',t0,t1]}
+  if(Math.abs(a.dash-z.dash)>4){const [t0,t1]=this.span(S,s=>-s.dash*Math.sign(a.dash-z.dash));out.wipe=['pen',t0,t1]}
+  if(a.o<.05&&z.o>.05){const [t0,t1]=this.span(S,s=>s.o,.02,.9);out.fade=[t0,t1]}
+  if(!a.see&&z.see)out.show=S.find(s=>s.see).t;
+  if(S.some(s=>Math.abs(s.x-z.x)>.8||Math.abs(s.y-z.y)>.8||Math.abs(s.r-z.r)>.15||Math.abs(s.s-z.s)>.006))out.move=S.map(s=>({t:s.t,x:s.x-z.x,y:s.y-z.y,r:s.r-z.r,s:s.s/z.s}));
+  return out}
+ /* 跑完一页：哪个对象做什么 */
+ async plan(){const s=this.s,root=s.root,P=window.indigoPlan?.(root);if(!P)return;const A=P.list.map(a=>this.read(a)).filter(Boolean),acts=A.map(r=>({...r,...this.act(r)})),PA=new Map(P.pieces.map(p=>{const r=this.read(p.a);return[p,{...this.act(r),pivot:[p.box[0]+r.o[0],p.box[1]+r.o[1]]}]}));P.done();await this.lift(P,PA,acts);
+  const over=(p,q)=>Math.max(0,Math.min(p.x+p.w,q.x+q.w)-Math.max(p.x,q.x))*Math.max(0,Math.min(p.y+p.h,q.y+q.h)-Math.max(p.y,q.y)),DIR=b=>b.d===4?'left':b.d>=3&&b.d<4?'wheel':b.d>4?'left':['down','left','up'][b.d]||'left',F=FILM[P.motion]||{},ON=new Map((F.on?.(root)||[]).flatMap(([e,v])=>(typeof e==='string'?[...root.querySelectorAll(e)]:[e]).filter(Boolean).map(x=>[x,v])));
+  const bars=P.grown.filter(g=>!g.ground).flatMap(g=>g.B.map(b=>({b:{x:b.r[0],y:b.r[1],w:b.r[2]-b.r[0],h:b.r[3]-b.r[1]},d:DIR(b),t0:b.at,t1:b.at+b.ms*.66})));
+  for(const o of this.of){if(!o.el||o.el===root||o.el.matches?.('img.bg')||o.done)continue;
+   if(ON.has(o.el)){const v=ON.get(o.el);if(v.center&&o.pic)await this.centre(o,v.center);this.q.push({...o,...v,pivot:[o.b.x+o.b.w/2,o.b.y+o.b.h/2]});continue}
+   if(F.chart&&o.chart){this.q.push({...o,wipe:F.chart});continue}
+   if(o.chart){const I=acts.filter(a=>o.el.contains(a.el)||a.el.contains(o.el)),B=bars.filter(b=>over(b.b,o.b)>.5*b.b.w*b.b.h),T=[...I.flatMap(a=>[a.wipe?.slice(1),a.fade].filter(Boolean)),...B.map(b=>[b.t0,b.t1])];if(!T.length)continue;
+    const t0=Math.min(...T.map(t=>t[0])),t1=Math.min(Math.max(...T.map(t=>t[1])),B.length?Math.max(...B.map(b=>b.t1))+450:1e9),w=B.length?B:I.filter(a=>a.wipe).map(a=>({d:a.wipe[0]==='pen'?'left':a.wipe[0]})),c={};w.forEach(b=>c[b.d]=(c[b.d]||0)+1);let d=Object.entries(c).sort((a,b)=>b[1]-a[1])[0]?.[0]||'left';if(o.native&&(d==='down'||d==='up')&&c[d]>1)d='left';      /* 几根柱子的图：从左往右一根根出来 */
+    this.q.push({...o,wipe:[d,t0,Math.min(t1,t0+2600)]});continue}
+   const B=o.pic?bars.filter(b=>over(b.b,o.b)>.5*b.b.w*b.b.h):[];
+   if(B.length>1&&B.every(b=>b.d!=='wheel')&&B.reduce((a,b)=>a+b.b.w*b.b.h,0)>.9*o.b.w*o.b.h){await this.carve(o,null,B.map(b=>({box:[b.b.x,b.b.y,b.b.w+1.5,b.b.h+1.5],wipe:[b.d,b.t0,b.t1]})));continue}
+   if(B.length){const t0=Math.min(...B.map(b=>b.t0)),t1=Math.max(...B.map(b=>b.t1));this.q.push({...o,wipe:[B[0].d,t0,t1]});continue}
+   const a=acts.filter(a=>a.el===o.el||a.el.contains(o.el)).sort((a,b)=>(b.el===o.el)-(a.el===o.el)),m=a.find(x=>x.move||x.wipe||x.fade||x.show!==undefined);if(!m)continue;
+   const all=Object.assign({},...[...a].reverse().map(x=>Object.fromEntries(['wipe','fade','move','show'].filter(k=>x[k]!==undefined).map(k=>[k,x[k]]))));
+   if(all.wipe?.[0]==='pen')all.wipe=[o.b.w>=o.b.h*.8?'left':'down',...all.wipe.slice(1)];
+   if(all.move){const r=a.find(x=>x.move),b=s.box(r.el.getBoundingClientRect?.()||{left:0,top:0,width:0,height:0}),svg=r.el instanceof SVGElement;all.pivot=svg?[b.x+b.w/2,b.y+b.h/2]:[b.x+(r.o[0]||0),b.y+(r.o[1]||0)]}
+   this.q.push({...o,...all})}
+ }
+ /* 画在底图里的东西：底图换成空的纸或布，那几块从原图上裁下来，一块一块露出来（引用的是同一张图，文件不会变大） */
+ async lift(P,acts,A){const s=this.s,F=FILM[P.motion]||{},g=P.grown.find(g=>g.ground),el=F.pic?.(s.root,P.cfg)||s.root.querySelector('img.bg'),o=this.of.find(o=>o.el===el);if(!o)return;const bg=el.matches('img.bg');
+  let ground,cut=[];const B=[o.b.x,o.b.y,o.b.w,o.b.h];
+  if(g){ground=g.ground;cut=g.B.map(b=>({box:[b.r[0],b.r[1],b.r[2]-b.r[0]+1.5,b.r[3]-b.r[1]+1.5],wipe:[b.d>=3&&b.d<4?'wheel':['down','left','up'][b.d]||'left',b.at,b.at+b.ms*.66]}))}
+  else if(P.pieces.length){ground=P.pieces[0].ground;cut=P.pieces.map(p=>({box:p.box,poly:p.clip,...acts.get(p)}))}
+  else if(P.films.length||F.cut){ground=F.ground===undefined||bg&&typeof F.ground==='function'?P.films[0]?.ids.find(i=>/paper|cloth|^g\d|^[cl]\d+$/.test(i)):typeof F.ground==='function'?F.ground(P.cfg,o):F.ground;if(ground===undefined)return}
+  else return;
+  const src=ground==='frame'?await P.films[0]?.frame():ground&&await this.asset(ground);if(ground&&!src)return;
+  const parts=async(id,tol=ground==='frame'?9:4,skip)=>this.parts(el,id?await this.asset(id):src,B,tol,skip);
+  if(!cut.length)cut=F.cut?await F.cut({c:P.cfg,r:s.root,A,parts,b:B,pic:!bg}):(await parts()).map(([x,y,w,h])=>({box:[x,y,w,h],wipe:h>w*1.8?['down',250+x*.5,1500+x*.5]:['left',250+x*.5,250+x*.5+500+w*.8]}));
+  if(!cut.length)return;
+  /* 有没有漏掉的地方：原图和空底不一样、又没有哪一块盖住，就在最后淡进来 */
+  if(src){const end=Math.max(...cut.flatMap(c=>[c.wipe?.[2]||0,c.fade?.[1]||0,c.move?.at(-1).t||0])),rest=await parts(null,undefined,cut.filter(c=>(!c.src||c.covers)&&!c.poly).map(c=>c.box));rest.forEach(b=>cut.push({box:b,fade:[end-250,end+100],rest:true}))}
+  await this.carve(o,src,cut,F.base);}
+ /* 随页带着的图；PPT 认不全的格式先换成 PNG */
+ async asset(id){const e=document.getElementById('mo-'+id);if(!e)return null;const u='data:'+e.dataset.mime+';base64,'+e.textContent.trim();if(!/webp/.test(e.dataset.mime))return u;const i=new Image();i.src=u;await i.decode();const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);return c.toDataURL('image/png')}
+ /* 一张图换成：空底（可以没有）+ 几块裁出来的 */
+ async carve(o,src,cut,base){const s=this.s,k=s.xml.findIndex(x=>x.includes(`<p:cNvPr id="${o.id}"`)),old=s.xml[k],rid=old.match(/r:embed="(\w+)"/)[1],add=[],q0=old.match(/<a:srcRect([^/]*)\/>/)?.[1]||'',at=n=>+(q0.match(new RegExp(`\\b${n}="(-?\\d+)"`))?.[1]||0)/1e5,own=[at('l'),at('t'),at('r'),at('b')];o.done=true;
+  for(const c of cut){let [x,y,w,h]=c.box;const A=c.src?{x:c.at[0],y:c.at[1],w:c.at[2],h:c.at[3]}:o.b,O=c.src?[0,0,0,0]:own,x1=Math.min(x+w,A.x+A.w),y1=Math.min(y+h,A.y+A.h);x=Math.max(x,A.x);y=Math.max(y,A.y);w=x1-x;h=y1-y;if(w<2||h<2)continue;const geo=this.cutout(c,x,y,w,h);[x,y,w,h]=geo.box;const X1=x+w,Y1=y+h;
+   const id=++s.id,r=(v,a,b)=>Math.round((a+v*(1-a-b))*1e5),pic=c.src?s.rel('image',await s.pack.addMedia(await this.asset(c.src))):rid;
+   add.push(`<p:pic><p:nvPicPr><p:cNvPr id="${id}" name="图片 ${id}" descr="${c.src||src?'':esc(o.el.alt||'')}"/><p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr><p:blipFill><a:blip r:embed="${pic}"/><a:srcRect l="${r((x-A.x)/A.w,O[0],O[2])}" t="${r((y-A.y)/A.h,O[1],O[3])}" r="${r(1-(X1-A.x)/A.w,O[2],O[0])}" b="${r(1-(Y1-A.y)/A.h,O[3],O[1])}"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr><a:xfrm><a:off x="${E(x)}" y="${E(y)}"/><a:ext cx="${E(w)}" cy="${E(h)}"/></a:xfrm>${geo.xml}</p:spPr></p:pic>`);
+   if(!c.still)this.q.push({...c,id,pic:true,b:{x,y,w,h},pivot:c.pivot||[x+w/2,y+h/2]})}
+  const keep=src?old.replace(`r:embed="${rid}"`,`r:embed="${s.rel('image',await s.pack.addMedia(src))}"`):o.el.matches('img.bg')?old:null;if(keep&&base)this.q.push({...o,...base});Array.prototype.splice.call(s.xml,k,1,...(keep?[keep]:[]),...add)}
+ /* 圆形展开以图片的正中为圆心：贴着页边裁过的圆，四周补上透明边，让图片正中落回圆心 */
+ async centre(o,[cx,cy]){const s=this.s,k=s.xml.findIndex(x=>x.includes(`<p:cNvPr id="${o.id}"`)),old=s.xml[k],{x,y,w,h}=o.b,n=Math.max(cx-x,x+w-cx,cy-y,y+h-cy);if(k<0||/<a:srcRect [^/]*[1-9]/.test(old))return;const z=Math.min(o.el.naturalWidth/w,2400/(2*n)),c=document.createElement('canvas');c.width=c.height=Math.round(2*n*z);c.getContext('2d').drawImage(o.el,(x-cx+n)*z,(y-cy+n)*z,w*z,h*z);const id=s.rel('image',await s.pack.addMedia(c.toDataURL('image/png')));
+  s.xml[k]=old.replace(/r:embed="\w+"/,`r:embed="${id}"`).replace(/<a:off x="-?\d+" y="-?\d+"\/>(\s*)<a:ext cx="\d+" cy="\d+"/,`<a:off x="${E(cx-n)}" y="${E(cy-n)}"/>$1<a:ext cx="${E(2*n)}" cy="${E(2*n)}"`);o.b={x:cx-n,y:cy-n,w:2*n,h:2*n}}
+ /* 斜着切的零件：外框写成多边形，旁边那块不会露一条边。图片框要和多边形的边界一样大：WPS 按多边形的边界铺图，不按外框 */
+ cutout(c,x,y,w,h){const rect={box:[x,y,w,h],xml:'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom>'},m=c.poly?.match(/^polygon\((.*)\)$/);if(!m)return rect;const V=(v,n)=>/%/.test(v)?parseFloat(v)/100*n:parseFloat(v);let P=m[1].split(',').map(p=>p.trim().split(/\s+/)).map(([a,b])=>[V(a,c.box[2])+c.box[0]-x,V(b,c.box[3])+c.box[1]-y]);
+  for(const [k,lim,s] of [[0,0,1],[0,w,-1],[1,0,1],[1,h,-1]]){const Q=[],ok=p=>(p[k]-lim)*s>=0;P.forEach((p,i)=>{const o=P[(i+P.length-1)%P.length];if(ok(p)!==ok(o)){const u=(lim-o[k])/(p[k]-o[k]),z=[o[0]+(p[0]-o[0])*u,o[1]+(p[1]-o[1])*u];z[k]=lim;Q.push(z)}if(ok(p))Q.push(p)});P=Q}
+  if(P.length<3)return rect;const u=Math.min(...P.map(p=>p[0])),v=Math.min(...P.map(p=>p[1]));w=Math.max(...P.map(p=>p[0]))-u;h=Math.max(...P.map(p=>p[1]))-v;
+  return {box:[x+u,y+v,w,h],xml:`<a:custGeom><a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/><a:rect l="0" t="0" r="r" b="b"/><a:pathLst><a:path w="${E(w)}" h="${E(h)}">${P.map(([a,b],i)=>`<a:${i?'lnTo':'moveTo'}><a:pt x="${E(a-u)}" y="${E(b-v)}"/></a:${i?'lnTo':'moveTo'}>`).join('')}<a:close/></a:path></a:pathLst></a:custGeom>`}}
+ /* 原图和空底不一样的地方：一块一块的外框（页面坐标）；skip = 已经有着落的几块 */
+ async parts(el,src,B,tol=4,skip=[],sure=tol>6?48:18){if(!src)return [];const im=new Image();im.src=src;await im.decode();const w=Math.round(B[2]/4),h=Math.round(B[3]/4),kx=B[2]/w,ky=B[3]/h,px=i=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(i,0,0,w,h);return x.getImageData(0,0,w,h).data},a=px(el),b=px(im),on=new Uint8Array(w*h),far=new Uint8Array(w*h),out=[],held=(X,Y)=>skip.some(k=>B[0]+X*kx>=k[0]-2&&B[0]+(X+1)*kx<=k[0]+k[2]+2&&B[1]+Y*ky>=k[1]-2&&B[1]+(Y+1)*ky<=k[1]+k[3]+2);
+  for(let i=0;i<w*h;i++)if(!held(i%w,i/w|0)&&(far[i]=Math.max(Math.abs(a[i*4]-b[i*4]),Math.abs(a[i*4+1]-b[i*4+1]),Math.abs(a[i*4+2]-b[i*4+2])))>tol)for(let y=-2;y<3;y++)for(let x=-2;x<3;x++){const X=i%w+x,Y=(i/w|0)+y;if(X>=0&&X<w&&Y>=0&&Y<h&&!held(X,Y))on[Y*w+X]=1}
+  for(let i=0;i<w*h;i++)if(on[i]===1){const S=[i];on[i]=2;let n=0,m=0,x0=w,x1=0,y0=h,y1=0;while(S.length){const j=S.pop(),X=j%w,Y=j/w|0;n++;m=Math.max(m,far[j]);x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y);for(const [u,v] of [[X-1,Y],[X+1,Y],[X,Y-1],[X,Y+1]])if(u>=0&&u<w&&v>=0&&v<h&&on[v*w+u]===1){on[v*w+u]=2;S.push(v*w+u)}}if(n>60&&m>sure)out.push([B[0]+x0*kx,B[1]+y0*ky,(x1-x0+1)*kx,(y1-y0+1)*ky])}
+  for(let again=true;again;){again=false;for(let i=0;i<out.length&&!again;i++)for(let j=i+1;j<out.length;j++){const [a,b,c,d]=out[i],[x,y,z,u]=out[j];if(a<x+z&&x<a+c&&b<y+u&&y<b+d){const l=Math.min(a,x),t=Math.min(b,y);out[i]=[l,t,Math.max(a+c,x+z)-l,Math.max(b+d,y+u)-t];out.splice(j,1);again=true;break}}}
+  return out.sort((a,b)=>a[0]-b[0])}
+ xml(){
+  if(!this.q.length)return'';let n=2;const id=()=>++n,tgt=i=>`<p:tgtEl><p:spTgt spid="${i}"/></p:tgtEl>`,ms=v=>Math.max(1,Math.round(v)),f=v=>String(+v.toFixed(5)),out=[],build=[];
+  const show=(i,d=0)=>`<p:set><p:cBhvr><p:cTn id="${id()}" dur="1" fill="hold"><p:stCondLst><p:cond delay="${ms(d)-1}"/></p:stCondLst></p:cTn>${tgt(i)}<p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val="visible"/></p:to></p:set>`;
+  const eff=(i,filter,dur,d=0)=>`<p:animEffect transition="in" filter="${filter}"><p:cBhvr><p:cTn id="${id()}" dur="${ms(dur)}"${d>1?`><p:stCondLst><p:cond delay="${ms(d)}"/></p:stCondLst></p:cTn>`:'/>'}${tgt(i)}</p:cBhvr></p:animEffect>`;
+  const run=(i,attr,dur,V,num)=>V.every(v=>v[1]===V.at(-1)[1])?'':`<p:anim calcmode="lin" valueType="num"><p:cBhvr additive="base"><p:cTn id="${id()}" dur="${ms(dur)}" fill="hold"/>${tgt(i)}<p:attrNameLst><p:attrName>${attr}</p:attrName></p:attrNameLst></p:cBhvr><p:tavLst>${V.map(([t,v])=>`<p:tav tm="${Math.round(t*100000)}"><p:val>${num?`<p:fltVal val="${v}"/>`:`<p:strVal val="${v}"/>`}</p:val></p:tav>`).join('')}</p:tavLst></p:anim>`;
+  const SUB={down:4,left:8,up:1,right:2},FL={down:'wipe(down)',left:'wipe(left)',up:'wipe(up)',right:'wipe(right)',circle:'circle(out)',wheel:'wheel(1)'};
+  for(const q of this.q){const mv=q.move,T=[q.wipe?.[1],q.fade?.[0],q.show,mv&&!q.wipe&&!q.fade&&q.show===undefined?mv[0].t:undefined].filter(v=>v!==undefined);if(!T.length)continue;const t0=Math.max(0,Math.min(...T)),me=id();let body=show(q.id);
+   if(q.wipe)body+=eff(q.id,FL[q.wipe[0]]||FL.left,q.wipe[2]-q.wipe[1],q.wipe[1]-t0);else if(q.fade)body+=eff(q.id,'fade',q.fade[1]-q.fade[0],q.fade[0]-t0);
+   if(mv){const V=mv.filter(m=>m.t>=t0-1),W0=V.length>1?V:mv,a=W0[0].t,len=W0.at(-1).t-a,cx=q.b.x+q.b.w/2,cy=q.b.y+q.b.h/2,[px,py]=q.pivot,pos=W0.map(m=>{const r=m.r*Math.PI/180,dx=(cx-px)*m.s,dy=(cy-py)*m.s;return{t:(m.t-a)/len,x:px+dx*Math.cos(r)-dy*Math.sin(r)+m.x-cx,y:py+dx*Math.sin(r)+dy*Math.cos(r)+m.y-cy,r:m.r,s:m.s}}),str=(k,g)=>pos.map(p=>{const v=g(p);return[p.t,Math.abs(v)<.0001?`#${k}`:`#${k}${v>0?'+':'-'}${f(Math.abs(v))}`]}),mul=k=>pos.map(p=>[p.t,Math.abs(p.s-1)<.001?`#${k}`:`#${k}*${f(p.s)}`]);
+    if(len>30)body+=run(q.id,'ppt_x',len,str('ppt_x',p=>p.x/W))+run(q.id,'ppt_y',len,str('ppt_y',p=>p.y/H))+run(q.id,'ppt_w',len,mul('ppt_w'))+run(q.id,'ppt_h',len,mul('ppt_h'))+(pos.some(p=>Math.abs(p.r)>.05)?run(q.id,'style.rotation',len,pos.map(p=>[p.t,f(p.r)]),true):'')}
+   const g=q.pic?'':' grpId="0"',[pre,sub]=q.wipe?q.wipe[0]==='circle'?[6,32]:q.wipe[0]==='wheel'?[21,1]:[22,SUB[q.wipe[0]]||8]:[10,0];
+   out.push({t0,x:`<p:par><p:cTn id="${me}" presetID="${pre}" presetClass="entr" presetSubtype="${sub}" fill="hold"${g} nodeType="withEffect"><p:stCondLst><p:cond delay="${ms(t0)-1}"/></p:stCondLst><p:childTnLst>${body}</p:childTnLst></p:cTn></p:par>`});
+   if(q.chart&&q.graphic)build.push(`<p:bldGraphic spid="${q.id}" grpId="0"><p:bldAsOne/></p:bldGraphic>`);else if(!q.pic&&!q.chart)build.push(`<p:bldP spid="${q.id}" grpId="0"${q.text?'':' animBg="1"'}/>`)}
+  if(!out.length)return'';out.sort((a,b)=>a.t0-b.t0);const a=++n,b=++n;
+  return `<p:timing><p:tnLst><p:par><p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot"><p:childTnLst><p:seq concurrent="1" nextAc="seek"><p:cTn id="2" dur="indefinite" nodeType="mainSeq"><p:childTnLst><p:par><p:cTn id="${a}" fill="hold"><p:stCondLst><p:cond delay="indefinite"/><p:cond evt="onBegin" delay="0"><p:tn val="2"/></p:cond></p:stCondLst><p:childTnLst><p:par><p:cTn id="${b}" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>${out.map(o=>o.x).join('')}</p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn><p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst><p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst></p:seq></p:childTnLst></p:cTn></p:par></p:tnLst>${build.length?`<p:bldLst>${build.join('')}</p:bldLst>`:''}</p:timing>`}
+}
 class Slide{
- constructor(pack,root){this.pack=pack;this.root=root;this.o=root.getBoundingClientRect();this.k=W/this.o.width;this.xml=[];this.rels=[];this.id=1;this.titled=false;this.name=''}
+ constructor(pack,root){this.cur=null;this.mo=new Motion(this);this.pack=pack;this.root=root;this.o=root.getBoundingClientRect();this.k=W/this.o.width;this.xml=[];this.xml.push=(...x)=>{for(const i of x){Array.prototype.push.call(this.xml,i);this.mo.seen(i)}return this.xml.length};this.rels=[];this.id=1;this.titled=false;this.name=''}
  nid(n){return `<p:cNvPr id="${++this.id}" name="${esc(n||this.name||'对象')} ${this.id}"/>`}
  rel(type,target){const id='rId'+(this.rels.length+2);this.rels.push([id,type,target]);return id}
  box(r){return{x:(r.left-this.o.left)*this.k,y:(r.top-this.o.top)*this.k,w:r.width*this.k,h:r.height*this.k}}
@@ -101,7 +235,7 @@ class Slide{
   if(el.dataset.chart2){  /* 新图表：XML 在 Python 里写好了，这里只把 {{PIC:键}} 换成图片编号；表格按 sheet 原样写（{f,v} 是公式） */
    const d=JSON.parse(el.dataset.chart2),media=[];let x=d.xml;
    for(const k of d.pics||[]){const im=el.querySelector(`[data-pic="${k}"]`),t=await this.pack.addMedia(im.getAttribute('href')||im.getAttribute('src'));let j=media.indexOf(t);if(j<0)j=media.push(t)-1;x=x.split(`{{PIC:${k}}}`).join('rId'+(j+2))}
-   const n=this.pack.addChart2(x,media,d.sheet),id=this.rel('chart',`../charts/chart${n}.xml`),b=this.box(el.getBoundingClientRect());
+   const n=this.pack.addChart2(x,media,d.sheet),id=this.rel('chart',`../charts/chart${n}.xml`),b=this.box(el.getBoundingClientRect());if(d.up){b.y-=d.up;b.h+=d.up}
    this.xml.push(`<p:graphicFrame><p:nvGraphicFramePr><p:cNvPr id="${++this.id}" name="图表 ${this.id}" descr="${esc(el.getAttribute('aria-label')||'')}"/><p:cNvGraphicFramePr/><p:nvPr/></p:nvGraphicFramePr>${this.xfrm(b,'p')}<a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart"><c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="${id}"/></a:graphicData></a:graphic></p:graphicFrame>`);return}
   const d=JSON.parse(el.dataset.chart),media=[];
   /* pics:true 的柱子：把网页里那批 <image class="cbar"> 原样填进原生图表，改数据后贴图跟着柱子伸缩 */
@@ -129,7 +263,7 @@ class Slide{
  svg(svg){
   const pt=(m,x,y)=>({x:(m.a*x+m.c*y+m.e-this.o.left)*this.k,y:(m.b*x+m.d*y+m.f-this.o.top)*this.k});
   for(const n of svg.querySelectorAll('rect,line,circle,ellipse,polygon,polyline,path,text')){
-   if(n.closest('defs,clipPath,mask,[data-pptx="skip"]'))continue;const cs=getComputedStyle(n);if(cs.display==='none'||cs.visibility==='hidden')continue;
+   this.cur=n;if(n.closest('defs,clipPath,mask,[data-pptx="skip"]'))continue;const cs=getComputedStyle(n);if(cs.display==='none'||cs.visibility==='hidden')continue;
    let op=1;for(let e=n;e&&e!==svg.parentElement;e=e.parentElement)op*=+getComputedStyle(e).opacity;
    const m=n.getScreenCTM(),sc=Math.hypot(m.a,m.b)*this.k,f=fill(rgba(cs.fill),op*+cs.fillOpacity),l=line(rgba(cs.stroke),parseFloat(cs.strokeWidth)*sc,op*+cs.strokeOpacity,cs.strokeDasharray!=='none',cs.strokeLinecap),v=k=>n[k].baseVal.value;
    if(n.tagName==='text'){const b=this.box(n.getBoundingClientRect()),size=parseFloat(cs.fontSize)*sc,al={middle:'ctr',end:'r'}[cs.textAnchor]||'l';
@@ -144,7 +278,8 @@ class Slide{
    const tag={M:'moveTo',L:'lnTo',C:'cubicBezTo'},body=P.map(s=>s[0]==='Z'?'<a:close/>':`<a:${tag[s[0]]}>${s.slice(1).map(P1).join('')}</a:${tag[s[0]]}>`).join('');
    this.shape({x:x0,y:y0,w,h},`<a:custGeom><a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/><a:rect l="0" t="0" r="r" b="b"/><a:pathLst><a:path w="${E(w)}" h="${E(h)}">${body}</a:path></a:pathLst></a:custGeom>`,f,l,'图形');
   }}
- async walk(el,op=1){
+ async walk(el,op=1){const was=this.cur;this.cur=el;try{return await this.step(el,op)}finally{this.cur=was}}
+ async step(el,op=1){
   if(el.dataset?.pptx==='skip')return;const cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||+cs.opacity===0)return;
   if(!this.rot&&el!==this.root&&cs.transform!=='none'){const m=new DOMMatrix(cs.transform),a=Math.atan2(m.b,m.a);if(Math.abs(a)>.0005){const o=cs.transformOrigin.split(' ').map(parseFloat),old=el.style.transform,tr0=el.style.transition;/* 先关掉过渡再摆正：页面元素带 transition:.2s，不关的话 transform 是慢慢变回去的，这时量到的还是歪着的外框（456 的布片量成 494），大小偏大、位置多转一次，而且每次导出差一两个像素 */el.style.transition='none';el.style.transform='none';const b=this.box(el.getBoundingClientRect());this.rot={a,x:b.x+o[0],y:b.y+o[1]};try{await this.walk(el,op)}finally{this.rot=null;el.style.transform=old;void el.offsetWidth;el.style.transition=tr0}return}}
   op*=+cs.opacity;
@@ -226,14 +361,16 @@ const rels=l=>HEAD+`<Relationships xmlns="http://schemas.openxmlformats.org/pack
 const TREE='<p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>';
 function theme(t){const c=(k,v)=>`<a:${k}><a:srgbClr val="${v.replace('#','').toUpperCase()}"/></a:${k}>`,f=(l,e)=>`<a:latin typeface="${l}"/><a:ea typeface="${e}"/><a:cs typeface=""/>`,g='<a:solidFill><a:schemeClr val="phClr"/></a:solidFill>',ln=w=>`<a:ln w="${w}">${g}</a:ln>`,ef='<a:effectStyle><a:effectLst/></a:effectStyle>';
  return HEAD+`<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="${esc(t.name)}"><a:themeElements><a:clrScheme name="${esc(t.name)}">${['dk1','lt1','dk2','lt2','accent1','accent2','accent3','accent4','accent5','accent6','hlink','folHlink'].map(k=>c(k,t.colors[k])).join('')}</a:clrScheme><a:fontScheme name="${esc(t.name)}"><a:majorFont>${f(t.fonts.headLatin,t.fonts.head)}</a:majorFont><a:minorFont>${f(t.fonts.bodyLatin,t.fonts.body)}</a:minorFont></a:fontScheme><a:fmtScheme name="Office"><a:fillStyleLst>${g.repeat(3)}</a:fillStyleLst><a:lnStyleLst>${ln(6350)}${ln(12700)}${ln(19050)}</a:lnStyleLst><a:effectStyleLst>${ef.repeat(3)}</a:effectStyleLst><a:bgFillStyleLst>${g.repeat(3)}</a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>`}
+/* 翻页：旧页很快淡掉，和网页一样 */
+const TURN='<mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"><mc:Choice xmlns:p14="http://schemas.microsoft.com/office/powerpoint/2010/main" Requires="p14"><p:transition spd="fast" p14:dur="300"><p:fade/></p:transition></mc:Choice><mc:Fallback><p:transition spd="fast"><p:fade/></p:transition></mc:Fallback></mc:AlternateContent>';
 window.buildPPTX=async function({slides,meta,progress=()=>{}}){
  await document.fonts.ready;const t=meta.pptx,em=t.embed||[],ef=await embedded(em);scheme={};headFam=em.length?t.fonts.headLatin:'';
  const M={accent1:'accent1',accent2:'accent2',accent3:'accent3',accent4:'accent4',accent5:'accent5',accent6:'accent6',lt2:'bg2',dk2:'tx2',lt1:'bg1',dk1:'tx1'};for(const k in M)scheme[t.colors[k].replace('#','').toUpperCase()]=M[k];
  const pack=new Pack(meta),out=[],host=document.createElement('div');host.id='pptx-export-host';host.setAttribute('aria-hidden','true');host.style.cssText='position:fixed;left:-24000px;top:0;width:1920px;height:1080px;pointer-events:none';document.body.append(host);
  try{for(let i=0;i<slides.length;i++){progress(i+1,slides.length);
   const copy=slides[i].cloneNode(true);copy.classList.add('active');copy.style.cssText+=';position:relative;inset:auto;width:1920px;height:1080px;visibility:visible;opacity:1;transform:none;translate:none;scale:none';host.replaceChildren(copy);await Promise.all([...copy.querySelectorAll('img')].map(im=>im.decode().catch(()=>{})));
-  const s=new Slide(pack,copy);await s.walk(copy);const bg=rgba(getComputedStyle(copy).backgroundColor)||{hex:'FFFFFF',a:1};
-  out.push([`ppt/slides/slide${i+1}.xml`,HEAD+`<p:sld ${NS}><p:cSld><p:bg><p:bgPr>${fill(bg)}<a:effectLst/></p:bgPr></p:bg><p:spTree>${TREE}${s.xml.join('')}</p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sld>`],[`ppt/slides/_rels/slide${i+1}.xml.rels`,rels([['rId1','slideLayout','../slideLayouts/slideLayout1.xml'],...s.rels])]);
+  const s=new Slide(pack,copy);await s.walk(copy);await s.mo.plan();const bg=rgba(getComputedStyle(copy).backgroundColor)||{hex:'FFFFFF',a:1};
+  out.push([`ppt/slides/slide${i+1}.xml`,HEAD+`<p:sld ${NS}><p:cSld><p:bg><p:bgPr>${fill(bg)}<a:effectLst/></p:bgPr></p:bg><p:spTree>${TREE}${s.xml.join('')}</p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>${TURN}${s.mo.xml()}</p:sld>`],[`ppt/slides/_rels/slide${i+1}.xml.rels`,rels([['rId1','slideLayout','../slideLayouts/slideLayout1.xml'],...s.rels])]);
  }}finally{host.remove()}
  const n=slides.length,list=k=>Array.from({length:n},(_,i)=>k(i+1)).join(''),title=esc(meta.title||'演示文稿'),lv=(sz,f)=>Array.from({length:9},(_,i)=>`<a:lvl${i+1}pPr marL="0" algn="l"><a:buNone/><a:defRPr sz="${sz}"><a:solidFill><a:schemeClr val="tx1"/></a:solidFill><a:latin typeface="+${f}-lt"/><a:ea typeface="+${f}-ea"/></a:defRPr></a:lvl${i+1}pPr>`).join('');
  const ph=(id,type,name,x,y,w,h,txt)=>`<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="${name}"/><p:cNvSpPr><a:spLocks noGrp="1"/></p:cNvSpPr><p:nvPr><p:ph type="${type}"/></p:nvPr></p:nvSpPr><p:spPr><a:xfrm><a:off x="${E(x)}" y="${E(y)}"/><a:ext cx="${E(w)}" cy="${E(h)}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></p:spPr><p:txBody><a:bodyPr lIns="0" tIns="0" rIns="0" bIns="0"${type==='title'?' anchor="ctr"':''}><a:normAutofit/></a:bodyPr><a:lstStyle/><a:p><a:r><a:rPr lang="${LG}"/><a:t>${txt}</a:t></a:r></a:p></p:txBody></p:sp>`;

@@ -35,7 +35,7 @@ def _goal_label(R,G,mx,h):
     return (i,'#FFFFFF') if d(i)>=56 else (max(0,n-2),RED)
 def chart(x,y,w,h,mx,gap=2):
     """满幅：丝线从页底往上染，染到多高就是多少。导出时同一批图填进 PPT 原生图表，月份和数字是数据标签，改数字全都跟着变。
-    纵轴顶：和 WPS 自动刻度一样时不写（在 PPTX 里改大数字，WPS 自己抬顶）；为了让开左上角大数字把顶抬高了，就写进 PPTX，不然 WPS 里柱子会顶到字上。"""
+    纵轴顶：和 WPS 自动刻度一样时不写（在 PPTX 里改大数字，WPS 自己抬顶）；为了让开左上角大数字把顶抬高了，就写格距（indigo_a.step），顶一样高，改大数字照样自己抬。"""
     REAL,GOAL=T['_values'],T['_targets']; n=len(REAL); has=GOAL is not None      # 12-24：没写 targets 就没有红线，只画柱子
     if not has: GOAL=[]
     gi,gc=_goal_label(REAL,GOAL,mx,h) if has else (0,RED); gs='#fff' if gc=='#FFFFFF' else gc; MON=T['months']; dv=T['div']; R2=[r/dv if dv>1 else r for r in REAL]; G2=[g/dv if dv>1 else g for g in GOAL]; ph=h; cw=w/n; bw=cw/(1+gap/100); Y=lambda v:ph*(1-v/mx); s=[]
@@ -43,7 +43,7 @@ def chart(x,y,w,h,mx,gap=2):
     F=max(20,min(33,int(33*(bw-14)/max(indigo_b.tw(T['show'](r),33) for r in R2)))); hb=[h-Y(r) for r in REAL]; line=[Y(r)-95<Y(g)<Y(r)-8 for r,g in zip(REAL,GOAL)] if has else [False]*n      # line：目标线正好从柱顶上面那两行字的位置穿过
     # 柱里的字是白的，落在柱子上半截的浅色上看不清（越靠前的月份柱子越浅）：不够高的柱子，两行字整个挪到柱子上面、改深色；目标线正好挡在那儿、柱子又还放得下字的，留在柱里；贴地的（不到 20）留在原位、改深色
     up=[20<=hb[i]<96 or (96<=hb[i]<230-9*i and not line[i]) for i in range(n)]; low=[hb[i]<20 or up[i] for i in range(n)]; lc=lambda i:INK if low[i] else '#FFFFFF'; lw_=lambda i:INK if low[i] else '#fff'
-    lab=T['chart'][4]; spec=dict(fmt=T['fmt'],categories=MON,plot=dict(x=0,y=0,w=1,h=1),max=None if abs(mx-indigo_a.automax(max(R2+G2)))<1e-9 else mx,unit=None,gap=gap,axis=dict(size=30,color=MUT,grid=None,line='#9DB0C8',hideValues=True,hideCats=True),series=[
+    lab=T['chart'][4]; auto=abs(mx-indigo_a.automax(max(R2+G2)))<1e-9; st=indigo_a.step(max(R2+G2),mx); spec=dict(fmt=T['fmt'],categories=MON,plot=dict(x=0,y=0,w=1,h=1),max=None if auto or st else mx,unit=None if auto else st,gap=gap,axis=dict(size=30,color=MUT,grid=None,line='#9DB0C8',hideValues=True,hideCats=True),series=[
         dict(name=T['chart'][4],type='bar',color='#1F5FA8',pics=True,values=R2,labels=dict(size=F,bold=False,pos='inBase',cat=True,each=[dict(i=i,color=lc(i),**(dict(pos='outEnd') if up[i] else {})) for i in range(n)])),
         dict(name=T['chart'][5],type='line',color=RED,width=5.5,smooth=True,shadow=True,values=G2,labels=dict(size=33,bold=False,pos='t',name=True,each=[dict(i=gi,color=gc)]))][:2 if has else 1])
     for i,r in enumerate(REAL):
@@ -184,7 +184,7 @@ def styles(kind='宋'):
     return css+indigo_type.css(kind)
 def media():
     """图片表：版式里写的 {{名字}} → source/media 里的文件"""
-    return {k: v.split('/')[-1] for k, v in dict(hero='cover3.jpg',needle='needle.png',cloth='cloth.jpg',menu2='menu2.jpg',menu3='menu3.jpg',menu5='menu5.jpg',menu6='menu6.jpg',veil='veil.jpg',veilh='veilh.jpg',menu='menu.jpg',ring='ring.png',tangle='tangle.png',stripa='strip-a.jpg',stripb='strip-b.jpg',cord='cord.png',knot='knot.png',knotr='knot-r.png',rolls='rolls.jpg',stitch='stitch.png',**indigo_a.MEDIA,**indigo_b.MEDIA,**indigo_c.MEDIA,**indigo_d.MEDIA,**indigo_e.MEDIA,**indigo_f.MEDIA,**indigo_g.MEDIA,**indigo_h.MEDIA,**indigo_i.MEDIA,**indigo_j.MEDIA,**indigo_k.MEDIA,**indigo_l.MEDIA,**{f'sect{i}':f'sect{i}.jpg' for i in (1,2,3,4)},**{f'rope{i}':f'rope{i}.jpg' for i in (3,4,5,6)}).items()}
+    return {k: v.split('/')[-1] for k, v in dict(hero='cover3.jpg',needle='needle.png',cloth='cloth.jpg',menu2='menu2.jpg',menu3='menu3.jpg',menu5='menu5.jpg',menu6='menu6.jpg',veil='veil.jpg',veilh='veilh.jpg',menu='menu.jpg',ring='ring.png',tangle='tangle.png',stripa='strip-a.jpg',stripb='strip-b.jpg',cord='cord.png',knot='knot.png',knotr='knot-r.png',rolls='rolls.jpg',stitch='stitch.png',**{f'art_{k}':f'art-{k}.webp' for k in ('books','colour-fan','knit','question')},**indigo_a.MEDIA,**indigo_b.MEDIA,**indigo_c.MEDIA,**indigo_d.MEDIA,**indigo_e.MEDIA,**indigo_f.MEDIA,**indigo_g.MEDIA,**indigo_h.MEDIA,**indigo_i.MEDIA,**indigo_j.MEDIA,**indigo_k.MEDIA,**indigo_l.MEDIA,**{f'sect{i}':f'sect{i}.jpg' for i in (1,2,3,4)},**{f'rope{i}':f'rope{i}.jpg' for i in (3,4,5,6)}).items()}
 def pptx(kind='宋'):
     """导出 PPTX 用的主题名、字体、配色"""
     return dict(name='Indigo',fonts=indigo_type.theme(kind),embed=[indigo_type.fam(n) for n in indigo_type.faces(kind)],colors=dict(dk1=INK,lt1='#FFFFFF',dk2=MUT,lt2=BG,accent1='#1F5FA8',accent2=RED,accent3='#82B5E0',accent4='#0A2D64',accent5='#9DB0C8',accent6='#CFE3F2',hlink='#1F5FA8',folHlink=MUT))

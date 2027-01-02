@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — 2027-01-01
+
+- Every page of Indigo now has its own entrance, in both languages and for all 120 layouts: thread is woven into cloth, a red rope runs along its route, columns are dyed up to their height, and figures count up with them. Each one plays once and comes to rest on the still page within about five seconds. They follow the number of entries and the values you write, and need WebGL 2; without it a page simply fades in.
+- In Indigo, text could stay hidden when you left a page and came straight back. Fixed.
+- Indigo no longer has an artwork library or the replace-artwork panel. `prose`, `big-number`, `qa` and `questions` keep the picture they came with, or take one of your own in `art`: the plain background is removed. `indigo-fabric.md` has the prompt. `artwork` is no longer a field.
+- In Indigo the dye in the glasses of `gauges` is clearer, and the cloth discs of `ring-layers` have softer shadows.
+- The PPTX of Indigo now plays: every entrance comes along as native PowerPoint animation that starts by itself, rests within five seconds and can be changed in the animation pane, and pages fade into one another. Charts open as a whole, so a changed number still animates correctly.
+- In the PPTX of Indigo, `revenue-chart`, `bar-line`, `multi-line` and `stair-numbers` now rescale when you type a much larger number; before, the bar could run off the top and lose its label.
+- In Indigo the old page now fades out while the new one starts, so turning a page no longer shows an empty one in between. With motion switched off, and while editing, pages still change at once.
+
 ## 1.3.0 — 2027-01-01
 
 - **Steel** is now Steel · 银钢红漆 (it was 精钢), rebuilt from the first page to the last: 100 sample pages in English and Chinese, 100 layouts. Every page has one large piece of real steel with a single part in red lacquer, and the charts are machines: springs carry the trend, a cut ingot shows the shares, a telescope narrows with every step, dominoes stop at the red one. Asking for 精钢 still finds it. Decks already made with the old theme are not affected.

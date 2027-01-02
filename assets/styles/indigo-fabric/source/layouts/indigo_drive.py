@@ -58,10 +58,9 @@ def build(pages, lang):
     for i, p in enumerate(pages, 1):
         name = p.get('layout'); where = f'page {i} ({name})'
         if name not in LAYOUT: raise PageError(f'page {i}: unknown layout "{name}". The layouts are listed in references/indigo-fabric.md')
-        pk, key, spec = LAYOUT[name]; body = {k: v for k, v in p.items() if k not in ('layout', 'nav') and not (k == 'artwork' and name in indigo_art.DEFAULT)}
+        pk, key, spec = LAYOUT[name]; body = {k: v for k, v in p.items() if k not in ('layout', 'nav') and not (k == 'art' and name in indigo_art.OWN)}
         try:
-            indigo_art.PICK[0] = None
-            if name in indigo_art.DEFAULT: indigo_art.pick(name, p.get('artwork'))
+            indigo_art.pick(name, p.get('art') if name in indigo_art.OWN else None, p.get('title', ''), where)
             body = textify(name, body); check(name, body, where); body = from_friendly(name, body, where)
             inner = spec.inner(body) if key is None else {key: to_inner(spec, body, where)}
         except PageError as e:

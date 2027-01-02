@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.3.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
+**v1.4.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
 <picture>
   <source type="image/heic" srcset="assets/readme/en/motion.webp">
@@ -21,9 +21,9 @@
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
 - **Six themes**: Indigo, Steel, Warm, Overprint, Assembly and Pinboard
 - **100 sample pages in one theme**: Indigo, Steel and Warm already have all 100; Overprint, Assembly and Pinboard have 30 each for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
-- **30 original illustrations in each of five themes** (rendered thread and cloth in Indigo, SVG in the other four), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Steel needs none: its steel parts are the charts, drawn from your numbers
-- **Indigo, Steel and Warm download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts and Warm has 6, and they follow when you change a number; Steel and Warm keep their entrance animations; fonts are embedded; all checked in WPS for Mac
-- **Takes pictures your agent draws** (Steel and Warm): the guides have prompts ready to copy; write the file name and the white background is removed for you
+- **30 original illustrations in each of four themes** (SVG), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Indigo and Steel need none: cloth and steel are the picture, drawn from your numbers
+- **Indigo, Steel and Warm download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts and Warm has 6, and they follow when you change a number; all three keep their entrance animations; fonts are embedded; all checked in WPS for Mac
+- **Takes pictures your agent draws** (Indigo, Steel and Warm): the guides have prompts ready to copy; write the file name and the white background is removed for you
 - **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
 - The result is **a single HTML file**: edit text in the browser, replace artwork, toggle motion, download HTML or PDF
 - Each theme has its own **cursor** and **entrance motion**
@@ -80,13 +80,13 @@ python3 scripts/create_deck.py --style steel --lang en --title "Project review" 
 python3 scripts/build_deck.py --project ~/Desktop/project-review
 ```
 
-While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Steel and Warm), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo, Steel and Warm, the output is not a PPTX file.
+While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Indigo, Steel and Warm), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo, Steel and Warm, the output is not a PPTX file.
 
 ## Themes
 
 ### [1. Indigo · 100 pages](references/indigo-fabric.md)
 
-**Highlights**: 100 templates; HTML, PDF and PPTX; charts follow your numbers\
+**Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
 **Best for**: `annual reviews` `performance reviews` `quarterly reports` `project reports`
 
 <img src="assets/styles/indigo-fabric/previews/slide-01.webp" alt="Indigo page 1" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-13.webp" alt="Indigo page 13" width="32%" /> <img src="assets/styles/indigo-fabric/previews/slide-29.webp" alt="Indigo page 29" width="32%" />
@@ -102,7 +102,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [2. Steel · 100 pages](references/steel.md)
 
-**Highlights**: 100 templates; HTML, PDF and PPTX; charts follow your numbers\
+**Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
 **Best for**: `business reviews` `project updates` `annual recaps` `proposals` `product launches`
 
 <img src="assets/styles/steel/previews/slide-01.webp" alt="Steel page 1" width="32%" /> <img src="assets/styles/steel/previews/slide-07.webp" alt="Steel page 7" width="32%" /> <img src="assets/styles/steel/previews/slide-16.webp" alt="Steel page 16" width="32%" />
@@ -118,7 +118,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [3. Warm · 100 pages](references/warm.md)
 
-**Highlights**: 100 templates; HTML, PDF and PPTX; charts follow your numbers\
+**Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
 **Best for**: `lessons` `event planning` `team sharing` `community projects` `brand stories`
 
 <img src="assets/styles/warm/previews/slide-89.webp" alt="Warm page 89" width="32%" /> <img src="assets/styles/warm/previews/slide-85.webp" alt="Warm page 85" width="32%" /> <img src="assets/styles/warm/previews/slide-72.webp" alt="Warm page 72" width="32%" />

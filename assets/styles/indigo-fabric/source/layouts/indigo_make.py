@@ -1,6 +1,6 @@
 """打包入口：deck 项目 → {'slides': 全部页面, 'styles': 版式样式, 'pages': 页数}。由 source/layouts.py 调用。"""
 import collections, json, pathlib, re
-import indigo_env, indigo_text, indigo_core, indigo_drive
+import indigo_env, indigo_text, indigo_core, indigo_drive, indigo_motion
 from indigo_schema import PageError
 ID = re.compile(r'(\sid=)(["\'])([^"\'{}$]+)\2')
 def unique_ids(made):
@@ -27,19 +27,18 @@ def make(project):
     if not isinstance(pages, list) or not pages or not all(isinstance(p, dict) for p in pages):
         raise PageError('source/pages.json must be a list of pages, each one an object with "layout"')
     made = indigo_drive.build(pages, lang)
-    html = ''.join(unique_ids(made))
+    made = [indigo_motion.dress(h, p) for h, p in zip(unique_ids(made), pages)]; art = [f for _, fs in made for f in fs]; html = ''.join(h for h, _ in made)
     if lang == 'en': html = indigo_text.alts(html)
     M = indigo_core.media()
     def pic(m):      # 主题自带的图按名字找；不是自带的名字，就当作 source/media/ 里用户放进去的文件（screenshot 的 image、contact 的 codes[].image）
-        if m[1].startswith('lib_'): return f'data:image/webp;base64,@@zx:b64:graphics/{m[1][4:]}.webp@@'      # 素材库的图
         f = M.get(m[1])
         if not f:
             f = m[1]
-            if not re.fullmatch(r'[\w.-]+\.(png|jpe?g)', f, re.I) or not (project / 'source/media' / f).is_file():
+            if not re.fullmatch(r'[\w.-]+\.(png|jpe?g|webp)', f, re.I) or not (project / 'source/media' / f).is_file():
                 raise PageError(f'picture "{m[1]}" not found: copy the picture (PNG or JPG) into source/media/ and write its file name, e.g. "my-qr.png"')
         return f'data:image/{dict(png="png", webp="webp").get(f.lower().rsplit(".", 1)[-1], "jpeg")};base64,@@zx:b64:source/media/{f}@@'
     html = re.sub(r'\{\{([\w.-]+)\}\}', pic, html)
     dup = [k for k, n in collections.Counter(re.findall(r'\sid=["\']([^"\'{}$]+)["\']', html)).items() if n > 1]
     if dup: raise PageError('two pages made the same element id: ' + ', '.join(dup[:8]))
     first, rest = html.split('class="slide', 1)
-    return {'slides': first + 'class="slide active' + rest, 'styles': indigo_core.styles(), 'pages': len(made)}
+    return {'slides': first + 'class="slide active' + rest + indigo_motion.pictures(art), 'styles': indigo_core.styles(), 'pages': len(made)}

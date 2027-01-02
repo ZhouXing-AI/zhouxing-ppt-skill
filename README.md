@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.3.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
+**v1.4.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
 <picture>
   <source type="image/heic" srcset="assets/readme/zh-CN/motion.webp">
@@ -21,9 +21,9 @@
   - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
 - **六套主题**：深蓝布纹、银钢红漆、暖调水彩、叠印、构合、共创
 - **一套就有 100 页样稿**：深蓝布纹、银钢红漆、暖调水彩已经做满 100 页；叠印、构合、共创现在各 30 页，会继续加到 100 页。封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式
-- **五套各带 30 幅原创配图**（深蓝布纹是渲染的线和布，其余四套是 SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；银钢红漆不用配图，钢件就是图表，按你的数字画好
-- **深蓝布纹、银钢红漆、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，改了数字图会跟着变；银钢红漆、暖调水彩放映时带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
-- **能放 Agent 自己画的图**（银钢红漆、暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
+- **四套各带 30 幅原创配图**（SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；深蓝布纹、银钢红漆不用配图，布和钢件就是画面，按你的数字画好
+- **深蓝布纹、银钢红漆、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，改了数字图会跟着变；三套放映时都带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
+- **能放 Agent 自己画的图**（深蓝布纹、银钢红漆、暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
 - **中英文两份模板**，字号、字距分别调过；字体全部内嵌，断网也能打开
 - 成品是**一个 HTML 文件**：浏览器里可编辑文字、替换配图、开关动效、下载 HTML 和 PDF
 - 每套都有自己的**鼠标指针**和**进场动效**
@@ -77,13 +77,13 @@ python3 scripts/create_deck.py --style warm --lang zh-CN --title "年度总结" 
 python3 scripts/build_deck.py --project ~/Desktop/annual-review
 ```
 
-播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（银钢红漆、暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、银钢红漆、暖调水彩外，成品不是 PPTX 文件。
+播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（深蓝布纹、银钢红漆、暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、银钢红漆、暖调水彩外，成品不是 PPTX 文件。
 
 ## 主题
 
 ### [1、深蓝布纹 · 100 页](references/indigo-fabric.md)
 
-**特点**：100 页模板；可导出 HTML、PDF、PPTX；改数字，图表跟着变\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，改数字，图表跟着变\
 **适合**：`年度总结` `述职` `季度汇报` `项目汇报`
 
 <img src="assets/readme/zh-CN/indigo-fabric-01.webp" alt="深蓝布纹 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-13.webp" alt="深蓝布纹 第 13 页" width="32%" /> <img src="assets/readme/zh-CN/indigo-fabric-29.webp" alt="深蓝布纹 第 29 页" width="32%" />
@@ -99,7 +99,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [2、银钢红漆 · 100 页](references/steel.md)
 
-**特点**：100 页模板；可导出 HTML、PDF、PPTX；改数字，图表跟着变\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，改数字，图表跟着变\
 **适合**：`经营分析` `项目汇报` `年度复盘` `方案评审` `产品发布`
 
 <img src="assets/readme/zh-CN/steel-01.webp" alt="银钢红漆 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/steel-07.webp" alt="银钢红漆 第 7 页" width="32%" /> <img src="assets/readme/zh-CN/steel-16.webp" alt="银钢红漆 第 16 页" width="32%" />
@@ -115,7 +115,7 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 
 ### [3、暖调水彩 · 100 页](references/warm.md)
 
-**特点**：100 页模板；可导出 HTML、PDF、PPTX；改数字，图表跟着变\
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，改数字，图表跟着变\
 **适合**：`教学课件` `活动策划` `团队分享` `社区公益` `品牌故事`
 
 <img src="assets/readme/zh-CN/warm-89.webp" alt="暖调水彩 第 89 页" width="32%" /> <img src="assets/readme/zh-CN/warm-85.webp" alt="暖调水彩 第 85 页" width="32%" /> <img src="assets/readme/zh-CN/warm-72.webp" alt="暖调水彩 第 72 页" width="32%" />

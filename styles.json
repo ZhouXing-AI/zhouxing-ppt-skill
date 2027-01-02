@@ -1,6 +1,6 @@
 {
   "name": "zhouxing-ppt-skill",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "styles": [
     {
       "id": "indigo-fabric",
@@ -15,7 +15,7 @@
       "guide": "references/indigo-fabric.md",
       "previews": "assets/styles/indigo-fabric/previews/",
       "pages": 100,
-      "artwork": 30,
+      "artwork": 0,
       "languages": ["en", "zh-CN"]
     },
     {

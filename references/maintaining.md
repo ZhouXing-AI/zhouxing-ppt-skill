@@ -13,7 +13,7 @@ assets/styles/<id>/
   source/ui.json            界面文字
   source/media/             页面内嵌的少量图片
   fonts/                    字体文件 + 中文字体的覆盖记录 *-coverage.json
-  graphics/                 catalog.json + 配图（SVG；Indigo 是 WebP；Steel 没有）
+  graphics/                 catalog.json + 配图（SVG；Indigo、Steel 没有，登记表里 `artwork` 写 0）
   licenses/                 字体与第三方库的许可（打包进成品）
   locales/zh-CN/            中文模板：和上面同样的相对路径，只放与英文不同的文件；
                             deck.json 只写与英文不同的键
@@ -87,7 +87,8 @@ source/layouts/indigo_*.py   版式程序（只用标准库）：indigo_core、i
                              indigo_chart 写 PPTX 原生图表的 XML，indigo_metrics 是字宽表，
                              indigo_text 是两种语言的月份、数字格式和默认页名，indigo_navs 记着样稿每一页的名字和标题
                              （内容换了、nav 还是样稿的名字时，目录改用新标题），
-                             indigo_art 是 30 幅配图的名字、分类和每个配图位的默认图（和 graphics/catalog.json 对应）
+                             indigo_art 是四种版式右边那幅图：自带的，或 `art` 写的自己画的图；indigo_cutout 去掉它的底色
+                             indigo_motion（.py 和 .json）是每种版式播哪个进场动画、要哪些图；动作在 source/parts/motion.js，图在 source/motion/
 source/parts/pptx-export.js  “下载 PPTX”：网页里的图表换成原生图表、表格换成原生表格，字体内嵌
 source/media/                渲染好的丝线、布、照片（换数量时按数量挑对应的那一张）
 ```

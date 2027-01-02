@@ -96,7 +96,7 @@ def qa(items, x=120, top=300):
 
 def intro(card, paras, facts, x=120, top=262, w=900, bx=1210, by=262, bw=530, bh=748, band=.428, photo='b1team1'):
     """个人介绍：右边一张挂在红挂绳上的工牌（上半截是头像，名字、职位、入职年份写在牌上，都能改）；左边两段简介，底下三个数。
-    工牌是底图 c1-badge（位置大小就是这里的 bx / by / bw / bh / band）；头像盖在工牌上半截那块靛蓝布上，没有照片就把它删掉、露出布。"""
+    工牌是底图 c1-badge（tools/jw_fix1224.sh badge，位置大小就是这里的 bx / by / bw / bh / band）；头像盖在工牌上半截那块靛蓝布上，没有照片就把它删掉、露出布。"""
     nm, role, since = card; F = max(30, min(fit([nm], bw - 80, 84, 48), int((bw - 80) * .9 / (tw(nm, 100) / 100 + .06 * len(nm)))));   # 按真实字宽 + 字距算，WPS 里也不换行
     if int((bw - 80) * .9 / (tw(nm, 100) / 100 + .06 * len(nm))) < 30:
         import indigo_fit as FT; raise FT.too_long('"person.name"', (bw - 80) * .9, 30)
