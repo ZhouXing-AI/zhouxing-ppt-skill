@@ -22,12 +22,14 @@ assets/styles/<id>/
 
 `create_deck.py` 先复制主题根目录，再把 `locales/<语言>/` 叠上去，`deck.json` 合并；`build_deck.py` 按记号拼成单个 HTML。
 
-## 给一套主题加版式（30 → 50 → 80 → 100 页）
+## 给一套主题加版式
+
+这一节讲 Pinboard（页面写在 `slides.html` 里，现在 30 页，要加到 100 页）；Steel、Warm、Joinery、Indigo 看后面各自的“版式”一节。
 
 1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard 是下一个 `sNN`）。SVG 的 `id` 都要带本页前缀。
 2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
 3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`，要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
-4. **动效**：Pinboard 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
+4. **动效**：Pinboard 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。
 5. **配图位**：新版式需要配图时照样稿写配图位；配图库本身不用动。
 6. **检查和截图**：
    ```sh
@@ -110,7 +112,7 @@ source/media/                渲染好的丝线、布、照片（换数量时按
 
 ## 新增一套主题
 
-1. 先在 Skill 之外把这套主题做完整、给用户确认（中英文各一份完整样稿、配图库、鼠标、动效）。
+1. 先在 Skill 之外把这套主题做完整、给用户确认（中英文各一份完整样稿、鼠标、动效）。
 2. 按上面的结构放进 `assets/styles/<新ID>/`：外壳里用 `@@zx:slides@@`、`@@zx:include:source/parts/…@@`、`@@zx:b64:fonts/…@@`、`@@zx:json:deck-meta@@`、`@@zx:json:deck-ui@@`、`@@zx:json:artwork-library@@`、`@@zx:json:font-licenses@@`、`@@zx:lang@@`、`@@zx:title@@` 这些记号（完整列表见 `scripts/build_deck.py` 开头的说明），字体、配图、图片都放成文件，不要把 base64 直接写进源文件。
 3. 中文字体要有覆盖记录 `fonts/<字体文件名去掉扩展名>-coverage.json`：`{"file": "<字体文件名>", "font_sha256": "…", "ranges": [[起, 止], …]}`，范围取字体 cmap 的全部码位。字体换了文件就要重新生成。
 4. 字体只用许可明确允许商用、嵌入和再分发的（SIL OFL、Apache 2.0 等），许可全文放进 `licenses/`，修改过的字体（转格式、改内部名）写一份 NOTICE 说明来源和改动。

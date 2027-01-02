@@ -7,7 +7,7 @@ metadata:
 
 # zhouxing-ppt-skill
 
-五套演示主题，每套有中英文两份样稿（Indigo、Steel、Warm、Joinery 各 100 页，Pinboard 30 页；Warm、Pinboard 带 30 幅原创配图）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
+五套演示主题，每套有中英文两份样稿（Indigo、Steel、Warm、Joinery 各 100 页，Pinboard 30 页）、自己的字体、配色和动效。登记表是 [styles.json](styles.json)。用户已经点名主题时直接用，不必再请用户挑。
 
 | 用户可能这样说 | 主题（ID） | 先读 |
 |---|---|---|
@@ -25,7 +25,7 @@ metadata:
 
 ## 做一份演示
 
-1. **读主题参考**：上表对应的 `references/<id>.md`，并看 `assets/styles/<id>/previews/` 里的页面截图（`slide-01.webp`…）和 `artwork.webp`（全部配图，Indigo、Steel、Joinery 没有）。再读 [references/authoring.md](references/authoring.md)（怎么写页面）。中文或中英混排读 [references/typography.md](references/typography.md)；材料文字多、表格多时读 [references/content-layout.md](references/content-layout.md)；有数据图时读 [references/chart-composition.md](references/chart-composition.md)。预览图拍的是英文样稿，中文样稿页数和版式相同。**Steel、Warm、Joinery 各自只读一份**（`steel.md`、`warm.md`、`joinery.md`），里面什么都有，这一步列的别的文件都不用看。Indigo 写内容主要看 `references/indigo-fabric.md`：`authoring.md` 只用看开头和“打包和常见报错”，`chart-composition.md` 只看怎么选图。
+1. **读主题参考**：上表对应的 `references/<id>.md`，并看 `assets/styles/<id>/previews/` 里的页面截图（`slide-01.webp`…）（Warm、Pinboard 还有 `artwork.webp`，是自带的画一览）。再读 [references/authoring.md](references/authoring.md)（怎么写页面）。中文或中英混排读 [references/typography.md](references/typography.md)；材料文字多、表格多时读 [references/content-layout.md](references/content-layout.md)；有数据图时读 [references/chart-composition.md](references/chart-composition.md)。预览图拍的是英文样稿，中文样稿页数和版式相同。**Steel、Warm、Joinery 各自只读一份**（`steel.md`、`warm.md`、`joinery.md`），里面什么都有，这一步列的别的文件都不用看。Indigo 写内容主要看 `references/indigo-fabric.md`：`authoring.md` 只用看开头和“打包和常见报错”，`chart-composition.md` 只看怎么选图。
 
 2. **建工作副本**：
 
@@ -35,11 +35,13 @@ metadata:
 
    语言：用户的输入有汉字就用中文版（`zh-CN`），纯英文就用英文版（`en`）；用户明确指定输出语言时，传 `--lang zh-CN` 或 `--lang en`，不要只因为对话是中文就改掉英文输入。`--prompt`／`--prompt-file` 只用来判断语言，不会替你写内容。`--title` 可以顺便设好标题和下载文件名。新副本一开始就是该主题完整的样稿（Indigo、Steel、Warm、Joinery 是 100 页），里面现成的 `index.html` 也是样稿：写完内容要重新打包（第 5 步），它才会换成你的。
 
-3. **写页面**：改工作副本里的 `source/slides.html`。从样稿里挑适合每一页内容的版式，删掉用不到的页，需要时复制某页再改，按内容增删页数——样稿的 30 页是版式库，不是固定结构。文字、数字、图表几何都要换成用户的内容（数据图的坐标要按新数据重新计算）。
+3. **写页面**：从样稿里挑适合每一页内容的版式，按内容定页数——样稿是版式库，不是固定结构。
 
-   **Indigo、Steel、Warm、Joinery 例外：只改 `source/pages.json`**，每页写版式名和内容，排版、图表几何和动画由程序按数量和数值算好，写法见 [references/indigo-fabric.md](references/indigo-fabric.md)、[references/steel.md](references/steel.md)、[references/warm.md](references/warm.md)、[references/joinery.md](references/joinery.md)。
+   **Indigo、Steel、Warm、Joinery 只改 `source/pages.json`**，每页写版式名和内容，排版、图表几何和动画由程序按数量和数值算好，写法见 [references/indigo-fabric.md](references/indigo-fabric.md)、[references/steel.md](references/steel.md)、[references/warm.md](references/warm.md)、[references/joinery.md](references/joinery.md)。
 
-   逐页决定要不要配图：配图要帮助表达、不能挤占文字；不需要就去掉配图位并把空间还给文字。Steel 的画面由程序搭好，有 16 种版式能放用户自己的图、照片、标志或截图；Indigo 有正文、大数字、问答、提问四种能换成自己画的图，还有几种能放照片和截图；Joinery 有 9 种能放自己画的图、照片、截图或二维码。
+   **Pinboard 改 `source/slides.html`**：删掉用不到的页，需要时复制某页再改；文字、数字、图表几何都要换成用户的内容（数据图的坐标要按新数据重新计算）。只有封面和结尾有配图位，不需要就去掉，并把空间还给文字。
+
+   前四套的画面由程序按内容画好，不用另外配图。要放用户自己的图，或者你画的图：Steel 有 16 种版式能放图、照片、标志或截图；Indigo 有正文、大数字、问答、提问四种能换成自己画的图，还有几种能放照片和截图；Warm 见 `warm.md` 的“图”；Joinery 有 9 种能放自己画的图、照片、截图或二维码。
 
 4. **改 `deck.json`**：`title`（演示标题）、`subtitle`（可留空）、`download_name`（下载文件名）。`lang` 由 create_deck.py 设好，不要单独改（换语言要换整套中文/英文模板）。
 
@@ -64,8 +66,8 @@ metadata:
 - **配图只用本主题的**：各套的配图只在本主题里用，不改色、不拉伸、不跨主题混用；也不从网上找图塞进来。Indigo、Steel、Warm、Joinery 例外：你会画图的话，可以照它们参考里讲画图的那一节画新的。不会画图也没关系，换不放图的版式，别留空框。
 - **字体**：只用主题自带的字体（都是可免费商用、可随开源项目再分发的字体，许可在主题的 `licenses/` 里）。不要引入新的网络字体或系统专有字体。
 - **不加常驻装饰信息**：不在四角加品牌、日期、页码、来源小字；用户要的来源放在用户指定的位置。
-- **如实说明成品能力**：成品是 HTML 演示，可编辑文字、替换配图（Indigo、Steel、Warm、Joinery 没有这一项）、下载 HTML 和 PDF；PDF 是每页高清图片，不是矢量、不能再编辑文字。只有 Indigo、Steel、Warm、Joinery 能下载 PPTX（文字、原生图表和表格可再编辑，在 Mac 版 WPS 里核对过）；其他主题不是 PPTX，不要这样宣称。
+- **如实说明成品能力**：成品是 HTML 演示，可编辑文字、下载 HTML 和 PDF（Pinboard 还能换封面和结尾的配图）；PDF 是每页高清图片，不是矢量、不能再编辑文字。只有 Indigo、Steel、Warm、Joinery 能下载 PPTX（文字、原生图表和表格可再编辑，在 Mac 版 WPS 里核对过）；其他主题不是 PPTX，不要这样宣称。
 
 ## 维护：扩充版式、新增主题
 
-样稿以后会从 30 页扩到 50、80、100 页，主题也会增加。怎么加页、加主题、重拍预览图、做发布前检查，见 [references/maintaining.md](references/maintaining.md)。普通的演示制作只改工作副本，不回写本 Skill 的模板。
+Pinboard 以后会扩到 100 页，主题也会增加。怎么加页、加主题、重拍预览图、做发布前检查，见 [references/maintaining.md](references/maintaining.md)。普通的演示制作只改工作副本，不回写本 Skill 的模板。

@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.6.0** · Five carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
+**v1.6.0** · Five carefully crafted presentation themes that let an AI agent build editable, offline presentations in English or Chinese and download them as HTML, PDF and PPTX.
 
 <picture>
   <source type="image/heic" srcset="assets/readme/en/motion.webp">
@@ -19,13 +19,14 @@
 - **Works with common agents**: a standard skill (`SKILL.md`) that any agent able to read skills and run Python can use, for example:
   - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
-- **Five themes**: Indigo, Steel, Warm, Joinery and Pinboard
-- **100 sample pages in one theme**: Indigo, Steel, Warm and Joinery already have all 100; Pinboard has 30 for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
-- **30 original illustrations each in Warm and Pinboard** (SVG): in Warm the agent picks them to fit your content, in Pinboard you can swap them while presenting; Indigo, Steel and Joinery need none: cloth, steel and wood are the picture, drawn from your numbers
-- **Indigo, Steel, Warm and Joinery download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts, Warm has 6 and Joinery has 10, and they follow when you change a number; all four keep their entrance animations; fonts are embedded; all checked in WPS for Mac
-- **Takes pictures your agent draws** (Indigo, Steel, Warm and Joinery): the guides have prompts ready to copy; write the file name and the white background is removed for you
-- **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
-- The result is **a single HTML file**: edit text in the browser, replace artwork, toggle motion, download HTML or PDF
+- **Five themes**: Indigo, Steel, Warm and Joinery have 100 sample pages each; Pinboard has 30 for now and will grow to 100
+- **A layout for every page**: covers, contents, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks one for each page's content
+- **Downloads HTML, PDF and PPTX**: the HTML is a single file that plays offline; each PDF page is a high-resolution image; text in the PPTX stays editable (Pinboard has no PPTX yet)
+- **Animated PPTX with charts that follow your numbers**: 30 native charts each in Indigo and Steel, 10 in Joinery and 6 in Warm; fonts are embedded; every page in both languages was checked in WPS for Mac
+- **No pictures to find**: cloth, steel, watercolour and wood are the picture, drawn from your content and your numbers
+- **Takes your own pictures too** (except Pinboard): photos, screenshots, or something your agent draws, if it can. The guides have prompts ready to copy, and the white background of a drawn picture is removed for you
+- **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded
+- **Edit it in the browser**: click to change the text, toggle motion, then download the new HTML
 - Each theme has its own **cursor** and **entrance motion**
 - Build scripts use only the Python 3 standard library — **nothing to install**
 
@@ -76,11 +77,11 @@ The agent follows [SKILL.md](SKILL.md) (written in Chinese): create a working co
 
 ```sh
 python3 scripts/create_deck.py --style steel --lang en --title "Project review" --out ~/Desktop/project-review
-# edit ~/Desktop/project-review/source/pages.json (Indigo, Steel, Warm and Joinery; source/slides.html in the other themes)
+# edit ~/Desktop/project-review/source/pages.json (source/slides.html in Pinboard)
 python3 scripts/build_deck.py --project ~/Desktop/project-review
 ```
 
-While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Indigo, Steel, Warm and Joinery), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo, Steel, Warm and Joinery, the output is not a PPTX file.
+While presenting: ← → to move, O for contents, E to edit text, F for full screen; click ⋯ in the bottom-right corner or press T for the toolbar, which edits text, toggles motion and downloads HTML, PDF and PPTX (no PPTX in Pinboard).
 
 ## Themes
 
@@ -150,7 +151,7 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 
 ### [5. Pinboard · 30 pages](references/pinboard.md)
 
-**Highlights**: Warm paper and moss green, print textures, sticky notes and tape collage, and the widest range of charts\
+**Highlights**: 30 templates; HTML and PDF; animated while presenting\
 **Best for**: `workshops` `co-creation sessions` `retrospectives` `research findings`
 
 <img src="assets/styles/pinboard/previews/slide-01.webp" alt="Pinboard page 1" width="32%" /> <img src="assets/styles/pinboard/previews/slide-02.webp" alt="Pinboard page 2" width="32%" /> <img src="assets/styles/pinboard/previews/slide-03.webp" alt="Pinboard page 3" width="32%" />
@@ -165,12 +166,12 @@ SKILL.md                 instructions the agent reads
 styles.json              theme registry
 references/              per-theme guides, writing and chart rules, maintenance notes
 scripts/                 create_deck.py · build_deck.py · capture_previews.py · check_skill.py
-assets/styles/<theme>/   templates, fonts, artwork, licences, previews
-assets/readme/           buttons and Chinese screenshots for the two READMEs
+assets/styles/<theme>/   templates, fonts, pictures, licences, previews
+assets/readme/           buttons, animations and screenshots for the two READMEs
 ```
 
 To add layouts or themes see [references/maintaining.md](references/maintaining.md) (Chinese); run `python3 scripts/check_skill.py` before a release.
 
 ## Licence
 
-Code, documentation, templates and all artwork are released under the [MIT licence](LICENSE) and free for commercial use. The bundled fonts (SIL OFL 1.1 / Apache 2.0) and two JavaScript libraries (MIT) keep their own licences — see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Code, documentation, templates and all pictures are released under the [MIT licence](LICENSE) and free for commercial use. The bundled fonts (SIL OFL 1.1 / Apache 2.0) and two JavaScript libraries (MIT) keep their own licences — see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

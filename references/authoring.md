@@ -19,7 +19,7 @@
 | `source/ui.json` | 工具栏、目录、提示等界面文字（中英文） | 一般不改 |
 | `source/media/` | 少数页面内嵌的图片 | 一般不改（Indigo、Steel、Warm、Joinery 换照片、截图、自己画的图就放这里，见各自的参考） |
 | `fonts/` | 字体文件和中文字体的字符覆盖记录（`*-coverage.json`） | 不改 |
-| `graphics/` | 配图库：`catalog.json` 加 30 幅配图（SVG；Indigo、Steel、Joinery 没有这个文件夹） | 不改 |
+| `graphics/` | 配图库：`catalog.json` 加 30 幅配图（SVG；只有 Warm、Pinboard 有：Warm 在 `pages.json` 里写代号用，Pinboard 给配图位用） | 不改 |
 | `licenses/` | 字体和第三方库的许可，会一起打包进成品 | 不改 |
 
 `build_deck.py` 把这些拼成一个 `index.html`。拼的时候会替换这些记号（写页面时只会用到第一个）：
@@ -43,16 +43,16 @@
 - 成品里点「编辑文字」后，观众可以直接改字。可编辑的范围：Steel、Warm、Joinery 是带 `data-edit="true"` 的元素（每段文字一个，不要嵌套）；Pinboard 自动包括标题、段落和带 `data-edit` 的元素，SVG 图表里的文字也能改。新写的文字照样稿的写法标好。
 - 中文排版和字体见 [typography.md](typography.md)。字号下限见 SKILL.md。英文和中文样稿的字号、字距是分别调过的；换语言要用对应语言的模板，不要把中文页的字直接换成英文。
 
-## 配图位
+## 配图位（只有 Pinboard 有）
 
-- 有配图的版式里，配图放在一个带 `data-artwork-slot` 的元素里。写法照该主题样稿，各主题略有不同，常见属性：
+- 有配图的版式里，配图放在一个带 `data-artwork-slot` 的元素里。写法照样稿，常见属性：
   - `data-artwork-slot`：本页唯一的位置名（如 `hero`、`closing`）；
   - `data-artwork-id`、`data-artwork-default`：当前和默认的配图 ID（`graphics/catalog.json` 里的 `id`）；
   - `data-artwork-label`：这个位置在「替换素材」面板里显示的名字，用这一稿的语言写；
   - 里面的 `<img src="data:image/svg+xml;base64,@@zx:b64:graphics/<文件>.svg@@" alt="…">` 或 SVG `<image href="…">` 就是默认显示的图。
 - 换默认配图：同时改 `data-artwork-id`／`data-artwork-default`（有的话）、记号里的文件名和 `alt`。文件名和 ID 的对应关系在 `graphics/catalog.json`。
 - 某页不需要配图：删掉整个配图位元素，并把版式调整到不留空洞（加宽文字栏、调整对齐）。
-- 成品工具栏的「替换素材」只在当前页有配图位时可用；观众可以在 30 幅里挑别的图，下载 HTML 时一起保存。Indigo、Steel、Warm、Joinery 没有这个按钮，图在 `pages.json` 里写。
+- 成品工具栏的「替换素材」只在当前页有配图位时可用；观众可以在 30 幅里挑别的图，下载 HTML 时一起保存。
 
 ## 数据图
 
