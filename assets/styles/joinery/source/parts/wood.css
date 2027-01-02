@@ -1,0 +1,553 @@
+/* browsers sometimes keep text hidden after fast page turns; this makes them work it out again */.slide.active *{--zx-live:1}/* 红蓝木作 2026-12-29：前三页重做。真木头 + 漆面板；标题统一思源宋体 600（样稿里本来就有的可变字重），红只用 #DF4125 */
+.slide.as-key{--as-ink:#2B2623;--as-sub:#6A5D54;--as-red:#DF4125;--as-paper:#F4EDE6;background:var(--as-paper);color:var(--as-ink)}
+.as-key .as-title{position:absolute;z-index:4;left:112px;margin:0 0 0 -5px;font:600 96px/1.22 JoinerySerif,serif;letter-spacing:-.01em;color:var(--as-ink)}
+.as-key .as-title span{display:block;white-space:nowrap}.as-key .as-title i{display:inline-block;font-style:normal;white-space:pre}
+.as-film{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}.as-film video{position:absolute;inset:0;width:1920px;height:1080px;max-width:none;max-height:none;opacity:0}.as-film video.on{opacity:1}
+.as-key .as-lead{position:absolute;z-index:4;left:112px;margin:0;font:400 30px/1.6 JoinerySans,sans-serif;letter-spacing:.02em;color:var(--as-sub);white-space:nowrap}
+.as-key img{display:block;max-width:none;max-height:none}
+/* —— 1 封面 —— */
+.as-cover .as-title{top:104px;margin-left:-7px;font-size:158px;line-height:1.16;letter-spacing:-.02em}
+.as-cover .as-lead{top:auto;bottom:104px;font-size:34px;line-height:1.55}
+.as-cover .as-art{position:absolute;z-index:1;inset:0}
+.as-cover .as-art [data-artwork-slot]{position:absolute;left:760px;top:70px;width:1090px;height:940px}
+.as-cover .as-art [data-artwork-slot] img{width:100%;height:100%;object-fit:contain}
+.as-cover .as-art [data-artwork-slot]:is([data-artwork-id=chair-exploded],[data-artwork-id=__original__]){left:0;top:0;width:1920px;height:1080px}
+/* —— 2 一级一级往上：台阶数 = 步骤数，2–5 级自动排 —— */
+.as-steps .as-title,.as-chart .as-title{top:84px}.as-steps .as-title{font-size:92px;line-height:1.24}.as-steps .as-lead,.as-chart .as-lead{top:336px}
+.as-stairs{--k:.96;--rise:112px;--low:236px;position:absolute;inset:0;display:flex;align-items:flex-end}
+.as-stairs:has(>:nth-child(2):last-child){--rise:170px;--k:1.06}.as-stairs:has(>:nth-child(4):last-child){--rise:86px;--k:.74}.as-stairs:has(>:nth-child(5):last-child){--rise:74px;--k:.6}
+.as-stair:nth-child(2){--i:1}.as-stair:nth-child(3){--i:2}.as-stair:nth-child(4){--i:3}.as-stair:nth-child(5){--i:4}
+.as-stair{--i:0;--top:calc(192px*var(--k));position:relative;flex:1 1 0;min-width:0;height:calc(var(--low) + var(--i)*var(--rise));background:linear-gradient(180deg,#E9DDCE,#E2D4C3)}
+.as-stair::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:var(--top);background:linear-gradient(180deg,#F8F2EA,#FCF8F2)}
+.as-stair:not(:last-child)::after{content:"";position:absolute;right:0;top:calc(-1*var(--top));bottom:0;width:70px;background:linear-gradient(90deg,rgba(104,70,48,0),rgba(104,70,48,.09))}
+.as-fig{position:absolute;z-index:2;left:0;right:0;bottom:100%;height:900px;clip-path:inset(0)}
+.as-fig [data-artwork-slot]{position:absolute;left:50%;bottom:-12px;width:750px;height:560px;margin-left:-375px;transform:scale(var(--k));transform-origin:50% 100%}.as-fig img{position:relative;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.as-fig [data-artwork-slot]:not([data-artwork-id^=chair-]):not([data-artwork-id=__original__]){left:50%;bottom:30px;width:440px;height:400px;margin-left:-220px}
+.as-fig img.as-temp{position:absolute;inset:0}
+.as-cap{position:absolute;z-index:3;left:0;right:0;top:34px;padding:0 36px 0 64px}.as-stair:first-child .as-cap{padding-left:112px}
+.as-cap h2{margin:0;font:700 44px/1.3 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}.as-cap p{margin:12px 0 0;font:400 28px/1.55 JoinerySans,sans-serif;letter-spacing:.01em;color:#5F5249}
+.as-stairs:has(>:nth-child(5)) .as-cap{padding:0 24px 0 36px}.as-stairs:has(>:nth-child(5)) .as-cap h2{font-size:38px}.as-stairs:has(>:nth-child(5)) .as-cap p{font-size:28px}.as-stairs:has(>:nth-child(5)) .as-stair:first-child .as-cap{padding-left:112px}
+/* —— 3 木梁：整根 = 之前，红段 = 之后；--a 之后、--b 之前、--u 每 1 单位多少像素 —— */
+.as-chart{--w-red:url(data:image/webp;base64,@@zx:b64:source/media/beam_red.webp@@);--w-pale:url(data:image/webp;base64,@@zx:b64:source/media/beam_pale.webp@@)}
+.as-sum{position:absolute;z-index:4;right:112px;top:84px;text-align:right}.as-sum p{margin:0;font:400 32px/1.4 JoinerySans,sans-serif;color:var(--as-sub)}
+.as-big{margin:0;font:600 300px/1.02 JoinerySerif,serif;letter-spacing:-.05em;color:var(--as-red);white-space:nowrap}.as-big span{font-size:.5em;letter-spacing:0;margin-left:.08em}
+.as-beams{--u:51;--z:1;position:absolute;z-index:2;left:112px;right:112px;top:432px;bottom:60px;display:flex;flex-direction:column;justify-content:space-between}
+.as-beam{--A:calc(var(--a)*var(--u)*1px);--B:calc(var(--b)*var(--u)*1px);--gap:56px;position:relative;height:140px;zoom:var(--z)}
+.as-name{position:absolute;left:0;top:0;margin:0;font:600 30px/1.3 JoinerySans,sans-serif;color:var(--as-ink);white-space:nowrap}
+.as-wood{position:absolute;left:0;top:-31px;height:250px}
+.as-wood b{position:absolute;top:0;height:250px}.as-wood i{position:absolute;top:0;height:250px;background-size:1911px 250px;background-repeat:no-repeat}
+.as-wood .red{left:0;width:var(--A)}.as-wood .pale{left:calc(var(--A) + var(--gap));width:calc(var(--B) - var(--A))}
+.as-wood .red i{background-image:var(--w-red)}.as-wood .pale i{background-image:var(--w-pale)}
+/* 红段：左端贴着左边、榫头贴着右边；木段：榫槽贴着左边、平头贴着右边 */
+.as-wood .red i:first-child{left:-74px;width:134px;background-position:0 0;-webkit-mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,#000 calc(100% - 20px),transparent) 0 100%/100% 85px no-repeat;mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,#000 calc(100% - 20px),transparent) 0 100%/100% 85px no-repeat}.as-wood .red i:last-child{left:40px;right:-121px;background-position:100% 0;-webkit-mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,transparent,#000 20px) 0 100%/100% 85px no-repeat;mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,transparent,#000 20px) 0 100%/100% 85px no-repeat}
+.as-wood .pale i:first-child{left:-55px;right:3px;background-position:0 0;-webkit-mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,#000 calc(100% - 37px),transparent) 0 100%/100% 85px no-repeat;mask:linear-gradient(#000,#000) 0 0/100% 165px no-repeat,linear-gradient(90deg,#000 calc(100% - 37px),transparent) 0 100%/100% 85px no-repeat}.as-wood .pale i:last-child{width:180px;right:-140px;background-position:100% 0;-webkit-mask:linear-gradient(90deg,transparent,#000 34px) 0 0/100% 165px no-repeat,linear-gradient(90deg,transparent,#000 37px) 0 100%/100% 85px no-repeat;mask:linear-gradient(90deg,transparent,#000 34px) 0 0/100% 165px no-repeat,linear-gradient(90deg,transparent,#000 37px) 0 100%/100% 85px no-repeat}
+.as-after{position:absolute;z-index:3;left:26px;top:43px;font:700 46px/60px JoinerySerif,serif;color:#FFF6EC;white-space:nowrap}
+.as-before{position:absolute;z-index:3;left:calc(var(--B) + var(--gap) + 24px);top:43px;font:700 46px/60px JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}
+.as-after small,.as-before small{margin-left:.32em;font:500 26px/1 JoinerySans,sans-serif;letter-spacing:.02em}
+.as-key-label{position:absolute;top:2px;margin:0;font:400 28px/1.3 JoinerySans,sans-serif;white-space:nowrap}.as-key-label.after{right:calc(100% - var(--A));color:var(--as-red);font-weight:600}.as-key-label.before{right:calc(100% - var(--B) - var(--gap));color:var(--as-sub)}
+/* 之后没有变少：不画拉开的那一截 */
+.as-beam.same .pale,.as-beam.same .as-key-label{display:none}.as-beam.same .red{clip-path:inset(0 0 0 -40px)}.as-beam.same .as-before{left:calc(var(--A) + 24px)}
+/* 红蓝木作 2026-12-29：第 4–6 页重做，接着前三页的样式往下写 */
+.slide.as-key :is(.as-bend,.as-table,.as-tray) img{display:block;max-width:none;max-height:none}
+/* —— 4 弯木条：--v 是每一轮的数，板子、木条、木销全部按数算 —— */
+.as-trail .as-title,.as-split .as-title{top:84px;font-size:92px;line-height:1.24}.as-trail .as-lead{top:336px}.as-split .as-lead{top:336px}
+.as-bend{position:absolute;inset:0;z-index:2}.as-bend-art,.as-bend canvas{position:absolute;left:0;top:150px;width:1920px;height:930px;max-width:none;max-height:none}
+.as-pt{position:absolute;left:var(--x);top:0;width:0;height:0}.as-pt>*{position:absolute;margin:0;white-space:nowrap;transform:translateX(-50%);color:var(--as-ink)}
+.as-pt b{top:var(--y);font:700 46px/1.2 JoinerySerif,serif}.as-pt b span{font-size:.62em;margin-left:.04em}.as-pt small{top:calc(var(--y) + 62px);font:500 28px/1.4 JoinerySans,sans-serif}.as-pt p{top:920px;font:400 28px/1.4 JoinerySans,sans-serif;color:#33404C}
+.as-pt.last b{left:var(--r);top:var(--y);transform:translateX(-100%);font-weight:600;font-size:var(--fs,300px);line-height:.82;letter-spacing:-.045em}.as-pt.last b span{font-size:.5em;letter-spacing:0;margin-left:.08em}.as-pt.last small{left:var(--r);top:calc(var(--y) + var(--fs,300px)*.82 + 30px);transform:translateX(-100%);font-size:32px;font-weight:400}
+.as-goal{position:absolute;margin:0;left:var(--x);top:var(--y);transform:translate(-100%,-100%);font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub);white-space:nowrap}
+/* —— 5 圆桌：三块漆面按比例拼满桌面 —— */
+.as-split{--top-red:url(data:image/webp;base64,@@zx:b64:source/media/top_red.webp@@);--top-blue:url(data:image/webp;base64,@@zx:b64:source/media/top_blue.webp@@);--top-ivory:url(data:image/webp;base64,@@zx:b64:source/media/top_ivory.webp@@)}
+.as-table{position:absolute;z-index:1;left:545px;top:40px;width:1400px;height:1080px;transform:scale(1.1);transform-origin:700px 0}.as-table>img{position:absolute;inset:0;width:1400px;height:1080px}
+.as-tops i{position:absolute;left:165px;top:45px;width:1070px;height:685px;background:0 0/100% 100% no-repeat}.as-tops .red{background-image:var(--top-red)}.as-tops .blue{background-image:var(--top-blue)}.as-tops .ivory{background-image:var(--top-ivory)}
+.as-seams{position:absolute;inset:0;width:1400px;height:1080px;max-width:none;max-height:none;overflow:visible}
+.as-share{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);text-align:center;white-space:nowrap;color:var(--as-ink)}.as-share[data-m=red]{color:#FFF6EC}
+.as-share b{display:block;font:600 var(--fs)/.92 JoinerySerif,serif;letter-spacing:-.03em}.as-share b span{font-size:.5em;letter-spacing:0;margin-left:.06em}.as-share em{display:block;margin-top:.28em;font:600 calc(20px + var(--fs)*.09)/1.2 JoinerySans,sans-serif}.as-share em{font-size:max(28px,calc(20px + var(--fs)*.09))}
+.as-list{position:absolute;z-index:3;left:112px;top:470px;bottom:84px;width:500px;display:flex;flex-direction:column;justify-content:space-between}
+.as-list article{position:relative;padding-left:86px}.as-list h2{margin:0;font:700 44px/1.25 JoinerySerif,serif;color:var(--as-ink)}.as-list p{margin:8px 0 0;font:400 28px/1.5 JoinerySans,sans-serif;color:#5F5249;white-space:nowrap}
+.as-list article>i{position:absolute;left:-12px;top:-7px;width:84px;height:84px;background:0 0/100% 100% no-repeat}.as-list .red>i{background-image:url(data:image/webp;base64,@@zx:b64:source/media/chip_red.webp@@)}.as-list .blue>i{background-image:url(data:image/webp;base64,@@zx:b64:source/media/chip_blue.webp@@)}.as-list .wood>i{background-image:url(data:image/webp;base64,@@zx:b64:source/media/chip_wood.webp@@)}.as-list .ivory>i{background-image:url(data:image/webp;base64,@@zx:b64:source/media/chip_ivory.webp@@)}
+.as-list:not(:has(>:nth-child(3))){justify-content:center;gap:72px}.as-list:has(>:nth-child(4)){top:446px}.as-list:has(>:nth-child(4)) h2{font-size:38px}.as-list:has(>:nth-child(4)) p{margin-top:4px;font-size:28px;line-height:1.34}
+.as-list:has(>:nth-child(5)){top:424px;bottom:70px}.as-list:has(>:nth-child(5)) h2{font-size:34px}.as-list:has(>:nth-child(5)) p{margin-top:2px;font-size:28px;line-height:1.3}.as-list:has(>:nth-child(5)) article>i{top:-14px}
+/* —— 6 四格托盘：--e 投入、--b 收益，0–10 —— */
+.as-sort .as-title{top:84px;font-size:92px;line-height:1.24}.as-sort .as-title span{display:inline-block;vertical-align:top}.as-sort .as-lead{top:216px}
+.as-tray{position:absolute;z-index:1;left:104px;top:266px;width:1800px;height:800px}.as-tray>img{position:absolute;inset:0;width:1800px;height:800px}
+.as-cell{position:absolute;margin:0;font:700 40px/1.2 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}.as-cell.a{left:150px;top:114px;color:#FFF6EC}.as-cell.b{left:940px;top:114px}.as-cell.c{left:150px;top:420px}.as-cell.d{left:940px;top:420px}
+.as-tile{position:absolute;left:calc(var(--x) - 140px);top:calc(var(--y) - 70px);width:290px;height:140px;background:url(data:image/webp;base64,@@zx:b64:source/media/tile.webp@@) 0 0/100% 100% no-repeat}
+.as-tile span{position:absolute;left:36px;width:208px;top:21px;height:69px;display:grid;place-items:center;font:600 33px/1.2 JoinerySans,sans-serif;color:var(--as-ink);white-space:nowrap}
+.as-axis{position:absolute;z-index:2;color:var(--as-sub);font:400 28px/1 JoinerySans,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:16px}.as-axis b{font-weight:600;color:var(--as-ink)}.as-axis::before,.as-axis::after{content:"";flex:1;background:#A89788}.as-axis>*{margin:0}
+.as-axis.v{left:112px;top:322px;height:640px;width:58px;flex-direction:column}.as-axis.v::before,.as-axis.v::after{width:1.5px}.as-axis.v .hi{order:-3}.as-axis.v::before{order:-2}.as-axis.v b{order:-1}.as-axis.v::after{order:1}.as-axis.v .lo{order:2}
+.as-axis.h{left:224px;width:1560px;top:1003px;height:32px}.as-axis.h::before,.as-axis.h::after{height:1.5px}.as-axis.h .lo{order:-3}.as-axis.h::before{order:-2}.as-axis.h b{order:-1}.as-axis.h::after{order:1}.as-axis.h .hi{order:2}
+/* 红蓝木作 2026-12-30：第 7–9 页重做，接着第 4–6 页往下写 */
+.as-pic,.as-stage79 canvas{position:absolute;left:0;top:0;width:1920px;height:1080px;max-width:none;max-height:none}
+.as-stage79{position:absolute;inset:0;z-index:2}.as-stage79>*{margin:0}
+:is(.as-plan,.as-saw,.as-short) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-plan,.as-saw,.as-short) .as-lead{z-index:5}
+/* —— 7 木料排期：--s 开始、--e 结束（以周计），--n 总周数 —— */
+.slide.as-key.as-plan{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-plan .as-lead{top:336px}
+.as-bar{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);box-sizing:border-box;padding:0 0 0 28px;display:flex;flex-direction:column;justify-content:center;color:var(--as-ink);white-space:nowrap}
+.as-bar b{font:700 var(--f,42px)/1.22 JoinerySerif,serif}.as-bar span{margin-top:2px;font:500 30px/1.3 JoinerySans,sans-serif;opacity:.86}.as-bar[data-m=red]{color:#FFF6EC}.as-bar[data-m=red] span{opacity:1}
+.as-gantt.flat .as-bar{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding-left:22px}.as-gantt.flat .as-bar span{margin:0;font-size:28px}
+.as-week{position:absolute;left:var(--x);top:var(--y);width:var(--w);text-align:center;font:500 28px/1 JoinerySans,sans-serif;color:#4A3524;white-space:nowrap}
+.as-flag{position:absolute;left:var(--x);top:var(--y);height:58px;display:flex;align-items:center;font:600 28px/1 JoinerySans,sans-serif;color:var(--as-ink);white-space:nowrap}
+/* —— 8 锯短的木料 —— */
+.as-saw .as-title span{display:inline-block;vertical-align:top}.as-saw .as-lead{top:216px}
+.as-from{position:absolute;z-index:3;left:112px;width:1696px;top:var(--y);height:34px;display:flex;align-items:center;gap:20px;font:400 28px/1 JoinerySans,sans-serif;color:var(--as-sub);white-space:nowrap}.as-from b{font-weight:600;color:var(--as-ink)}.as-from::before,.as-from::after{content:"";flex:1;height:18px;background:linear-gradient(#A89788,#A89788) 0 50%/100% 1.5px no-repeat}.as-from::before{border-left:1.5px solid #A89788}.as-from::after{border-right:1.5px solid #A89788}
+.as-kept{position:absolute;left:var(--x);top:calc(var(--y) - 11px);height:var(--h);display:flex;align-items:center;color:#FFF6EC;white-space:nowrap}.as-kept b{font:600 var(--f,190px)/1 JoinerySerif,serif;letter-spacing:-.045em}.as-kept p{margin:0 0 0 .8em;font:500 30px/1.36 JoinerySans,sans-serif}.as-kept p b{display:block;font:600 56px/1.3 JoinerySerif,serif;letter-spacing:0}
+.as-off{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--as-ink);white-space:nowrap}.as-off b{font:600 var(--f,78px)/1.05 JoinerySerif,serif;letter-spacing:-.02em}.as-off span{margin-top:8px;font:500 28px/1.3 JoinerySans,sans-serif}
+.as-off.add b{font-size:min(var(--f,78px),50px)}.as-off.add span{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);margin:0;color:var(--as-sub)}
+.as-gone{position:absolute;left:var(--x);top:calc(var(--y) - 4px);width:var(--w);height:var(--h);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--as-red);white-space:nowrap}.as-gone strong{font:600 var(--f,190px)/.98 JoinerySerif,serif;letter-spacing:-.05em}.as-gone strong span{font-size:.5em;letter-spacing:0;margin-left:.08em}.as-gone p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}
+/* —— 9 木桶：--a 初版、--b 优化后，满分 100 —— */
+.as-short .as-lead{top:auto;bottom:70px}
+.as-dim{position:absolute;left:var(--x);top:var(--y);color:var(--as-ink);white-space:nowrap}.as-dim h3{margin:0;font:600 32px/1.3 JoinerySans,sans-serif}.as-dim b{display:block;font:600 96px/1.02 JoinerySerif,serif;letter-spacing:-.03em}.as-dim small{display:block;margin-top:4px;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}
+.as-dim.l{transform:translateX(-100%);text-align:right}.as-dim.c{transform:translateX(-50%);display:flex;align-items:baseline;gap:18px}.as-dim.c b{order:2}.as-dim.c small{order:3;margin:0}
+.as-dim.f{transform:translateX(-50%);text-align:center;color:#FFF6EC}.as-dim.f b{font-size:var(--f,132px);line-height:.9;margin-top:4px}.as-dim.f small{margin-top:2px}.as-dim.f.row{display:flex;align-items:baseline;gap:16px}.as-dim.f.row b{margin:0}.as-dim.f small{color:#FFE6DA}
+/* 红蓝木作 2026-12-30：第 10–12 页重做，接着第 7–9 页往下写 */
+:is(.as-cabinet,.as-bent,.as-range) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-cabinet,.as-bent,.as-range) .as-title span{display:inline-block;vertical-align:top}:is(.as-cabinet,.as-bent,.as-range) .as-lead{top:216px;z-index:5}
+/* —— 10 抽屉柜：--v 问题发生率，抽屉拉出多少跟着它变 —— */
+.as-mean{position:absolute;right:112px;top:86px;text-align:right;white-space:nowrap}.as-mean p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}.as-mean strong{display:block;margin-bottom:4px;font:600 136px/.98 JoinerySerif,serif;letter-spacing:-.045em;color:var(--as-red)}.as-mean strong span{font-size:.5em;letter-spacing:0;margin-left:.08em}
+.as-col,.as-row h3{position:absolute;left:var(--x);top:var(--y);margin:0;font:600 30px/1 JoinerySans,sans-serif;color:#22303D;white-space:nowrap}.as-col{width:var(--w);text-align:center;font-size:var(--f,30px)}
+.as-pull{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);box-sizing:border-box;padding-top:calc(var(--h)*.17);display:flex;align-items:center;justify-content:center;font:600 36px/1 JoinerySans,sans-serif;color:var(--as-ink);white-space:nowrap}.as-pull.hot{color:#FFF6EC;font-size:42px}
+/* —— 11 弯木条：as-flow 的 --c 第几段、--a 从哪块、--b 到哪块、--v 多少 —— */
+.as-flow{display:none!important}
+.as-head{position:absolute;left:var(--x);top:var(--y);font:400 28px/1 JoinerySans,sans-serif;color:var(--as-sub);white-space:nowrap}
+.as-node{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);box-sizing:border-box;padding-left:26px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:var(--as-ink);white-space:nowrap}
+.as-node h3{margin:0;font:600 32px/1.2 JoinerySans,sans-serif}.as-node b{font:600 var(--f,92px)/1.04 JoinerySerif,serif;letter-spacing:-.03em}.as-node:is([data-m=red],[data-m=wal]){color:#FFF6EC}
+.as-node.flat{display:grid;grid-auto-flow:column;align-content:center;align-items:baseline;justify-content:start;gap:12px;padding:0 0 6px 24px}.as-node.flat h3{font-size:30px}
+/* —— 12 木山：--a 最短、--q1、--m 中位、--q3、--z 最长 —— */
+.slide.as-key.as-range{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-hill{position:absolute;left:var(--x);top:var(--y);color:var(--as-ink);white-space:nowrap;display:grid;grid-template-columns:auto auto;column-gap:18px;align-items:baseline;justify-content:start}.as-hill h3{margin:0;font:600 32px/1.3 JoinerySans,sans-serif}.as-hill b{order:3;grid-column:1/3;font:600 var(--f,100px)/.94 JoinerySerif,serif;letter-spacing:-.03em}.as-hill b span{font:500 30px/1 JoinerySans,sans-serif;letter-spacing:0;margin-left:.35em}.as-hill small{font:400 28px/1.45 JoinerySans,sans-serif;color:var(--as-sub)}
+.as-less{position:absolute;left:var(--x);top:var(--y);transform:translateX(-50%);white-space:nowrap}.as-less p{margin:0;font:500 30px/36px JoinerySans,sans-serif;color:var(--as-ink)}.as-less strong{font:700 40px/36px JoinerySerif,serif}
+.as-tick{position:absolute;left:var(--x);top:var(--y);transform:translateX(-50%);font:500 28px/1 JoinerySans,sans-serif;color:#4A3524;white-space:nowrap}
+/* 红蓝木作 2026-12-30：第 13–15 页重做，接着第 10–12 页往下写 */
+:is(.as-pound,.as-weigh,.as-spindle) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-pound,.as-weigh,.as-spindle) .as-title span{display:inline-block;vertical-align:top}:is(.as-pound,.as-weigh,.as-spindle) .as-lead{top:216px;z-index:5}
+/* —— 13 敲桩台：--v 当前进度、--g 目标；木桩露在外面的 = 还没做完的，其中红色一截 = 离目标还差的 —— */
+.as-task{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);box-sizing:border-box;padding-bottom:4px;display:grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:baseline;column-gap:16px;color:var(--as-ink);white-space:nowrap}
+.as-task h3{grid-column:1/3;margin:0;font:600 32px/1.3 JoinerySans,sans-serif}.as-task b{font:600 var(--f,88px)/1 JoinerySerif,serif;letter-spacing:-.03em}.as-task b span{font-size:.5em;letter-spacing:0;margin-left:.06em}.as-task small{font:500 28px/1 JoinerySans,sans-serif;color:#4A3524}
+.as-gap{position:absolute;left:var(--gx);top:var(--gy);transform:translate(-50%,-50%);font:600 calc(30px*var(--k,1))/1 JoinerySans,sans-serif;font-style:normal;color:#22303D;white-space:nowrap;text-align:center}.as-gap.short{color:#FFF6EC}.as-gap strong{font-weight:600;margin-left:.22em}.as-gap.two strong{display:block;margin:4px 0 0;font:600 calc(60px*var(--k,1))/1 JoinerySerif,serif;letter-spacing:-.03em}.as-gap.side{transform:translateY(-50%);font-size:30px;text-align:left}.as-gap.side.left{transform:translate(-100%,-50%)}.as-gap.side.short{color:#B3260C}
+/* —— 14 跷跷板：--v 发生次数；从大到小排，凑够八成的几类在左边 —— */
+.slide.as-key.as-weigh{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-load{display:contents}.as-load h3,.as-load b{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%) rotate(var(--r));white-space:nowrap;color:var(--as-ink)}.as-load h3{font:600 var(--f,32px)/1 JoinerySans,sans-serif}.as-load b{font:600 var(--f,64px)/1 JoinerySerif,serif;letter-spacing:-.03em}.as-load.hot b.in{color:#FFF6EC}
+.as-side{position:absolute;white-space:nowrap;color:var(--as-ink)}.as-side p{margin:0;font:500 32px/1.3 JoinerySans,sans-serif}.as-side strong{display:block;font:600 100px/.98 JoinerySerif,serif;letter-spacing:-.045em}.as-side strong span{font-size:.5em;letter-spacing:0;margin-left:.08em}.as-side.many{left:112px;top:292px}.as-side.many strong{font-size:200px;color:#C9290D}.as-side.few{right:112px;top:var(--y);text-align:right}
+/* —— 15 串在木棍上的圆木：--v 占比，每根加起来 100 —— */
+.slide.as-key.as-spindle{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-pile{display:contents}.as-pile h3,.as-pile b{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;color:var(--as-ink);font:600 32px/1 JoinerySans,sans-serif}.as-pile b{font:600 var(--f,48px)/1 JoinerySans,sans-serif}.as-pile b[data-m=red]:not(.out){color:#FFF6EC}
+.as-tag{position:absolute;left:var(--x,112px);top:var(--y);margin:0;transform:translateY(-50%);font:600 34px/1 JoinerySans,sans-serif;color:var(--as-ink);white-space:nowrap}.as-tag[data-m=red]{color:var(--as-red)}
+.as-gain{position:absolute;right:112px;top:86px;text-align:right;white-space:nowrap}.as-gain p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}.as-gain strong{display:block;margin-bottom:4px;font:600 136px/.98 JoinerySerif,serif;letter-spacing:-.045em;color:var(--as-red)}.as-gain strong span{font:500 34px/1 JoinerySans,sans-serif;letter-spacing:0;margin-left:.5em}
+/* 红蓝木作 2026-12-30：第 16–18 页重做，接着第 13–15 页往下写 */
+:is(.as-pegs,.as-spin,.as-mondrian) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-pegs,.as-spin,.as-mondrian) .as-title span{display:inline-block;vertical-align:top}:is(.as-pegs,.as-spin,.as-mondrian) .as-lead{top:216px;z-index:5}
+:is(.as-best,.as-total){position:absolute;right:112px;top:86px;text-align:right;white-space:nowrap}:is(.as-best,.as-total) p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}:is(.as-best,.as-total) strong{display:block;margin-bottom:4px;font:600 136px/.98 JoinerySerif,serif;letter-spacing:-.045em;color:var(--as-red)}:is(.as-best,.as-total) strong span{font-size:.5em;letter-spacing:0;margin-left:.08em}
+/* —— 16 洞洞板：--a 横轴、--b 纵轴、--n 大小（面积）；编辑时按住圆木饼可以直接拖 —— */
+.slide.as-key.as-pegs{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}.as-pegs .as-best strong{color:#C9290D}
+.as-disc{position:absolute;left:var(--x);top:var(--y);width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--as-ink);white-space:nowrap}.as-disc b{font:600 var(--f,60px)/1 JoinerySerif,serif}.as-disc small{font:500 28px/1 JoinerySans,sans-serif;margin-bottom:.12em}.as-disc[data-m=red]{color:#FFF6EC}body.editing .as-disc{cursor:grab;touch-action:none}
+.as-xt,.as-yt{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:500 28px/1 JoinerySans,sans-serif;font-style:normal;color:#5A4A3B;white-space:nowrap}.as-yt{transform:translateY(-50%)}
+.as-yname{position:absolute;left:146px;top:330px;transform:translateY(-50%);margin:0;font:500 28px/1 JoinerySans,sans-serif;color:#5A4A3B;white-space:nowrap}
+/* —— 17 木陀螺：--v 人数，一圈的粗细跟着它变 —— */
+.as-step{display:contents}.as-step h3,.as-step b{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;color:var(--as-ink)}.as-step h3{left:112px;transform:translateY(-50%);font:600 36px/1 JoinerySans,sans-serif}.as-step b{font:600 var(--f,60px)/1 JoinerySerif,serif;letter-spacing:-.02em}.as-step.red b{color:#FFF6EC}
+.as-keep{position:absolute;left:var(--x);top:var(--y);transform:translateY(-50%);font:500 32px/1.1 JoinerySans,sans-serif;font-style:normal;color:var(--as-ink);white-space:nowrap}.as-keep strong{font-weight:600;margin-left:.25em}.as-keep.hot{color:var(--as-red);font-weight:600}.as-keep.hot strong{font:600 64px/1 JoinerySerif,serif;letter-spacing:-.03em}.as-keep small{display:block;font:500 28px/1.3 JoinerySans,sans-serif}
+/* —— 18 柜子：--v 占比，门的面积跟着它变 —— */
+.slide.as-key.as-mondrian{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-door{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);box-sizing:border-box;padding:var(--p,26px) 0 0 var(--p,26px);color:var(--as-ink);white-space:nowrap}.as-door h3{margin:0;font:600 var(--g,34px)/1.25 JoinerySans,sans-serif}.as-door b{display:block;font:600 var(--f,100px)/1.02 JoinerySerif,serif;letter-spacing:-.04em}.as-door b span{font-size:.5em;letter-spacing:0;margin-left:.08em}.as-door:is([data-m=red],[data-m=wal]){color:#FFF6EC}
+/* 红蓝木作 2026-12-30：第 19–21 页重做，接着第 16–18 页往下写 */
+:is(.as-signpost,.as-marbles,.as-racing) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-signpost,.as-marbles,.as-racing) .as-title span{display:inline-block;vertical-align:top}:is(.as-signpost,.as-marbles,.as-racing) .as-lead{top:216px;z-index:5}
+:is(.as-worst,.as-packed,.as-saved){position:absolute;right:112px;top:86px;text-align:right;white-space:nowrap}:is(.as-worst,.as-packed,.as-saved) p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}:is(.as-worst,.as-packed,.as-saved) strong{display:block;margin-bottom:4px;font:600 136px/.98 JoinerySerif,serif;letter-spacing:-.045em;color:var(--as-red)}:is(.as-worst,.as-packed,.as-saved) strong span{font-size:.5em;letter-spacing:0;margin-left:.08em}
+/* —— 19 路标：--v 变化的分数，正的牌子朝右、负的朝左，最长的下降自动刷红 —— */
+.slide.as-key.as-signpost{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-worst strong{color:#C9290D}.as-worst strong span{font:600 .3em/1 JoinerySans,sans-serif}.as-worst.low{top:auto;bottom:92px}.as-worst.low strong{font-size:210px}.as-worst.low p{font-size:32px;font-weight:500;color:var(--as-ink)}
+.as-arm{display:contents}.as-arm h3,.as-arm b{position:absolute;top:var(--y);margin:0;transform:translateY(-50%);white-space:nowrap;color:var(--as-ink)}.as-arm h3{left:var(--x);font:600 36px/1 JoinerySans,sans-serif}.as-arm.up h3{transform:translate(-100%,-50%)}.as-arm b{left:var(--x);font:600 var(--f,54px)/1 JoinerySerif,serif;letter-spacing:-.02em}.as-arm.up:not(.out) b,.as-arm.out:not(.up) b{transform:translate(-100%,-50%)}.as-arm.hot:not(.out) b{color:#FFF6EC}
+/* —— 20 木珠盘：--v 次数，一颗木珠代表几次自动算 —— */
+.slide.as-key.as-marbles{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-packed strong span{font-size:.5em}.as-bin{display:contents}.as-bin b,.as-bin span{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);white-space:nowrap;color:var(--as-ink)}.as-bin b{font:600 60px/1 JoinerySerif,serif;letter-spacing:-.02em}.as-bin span{font:500 var(--f,32px)/1 JoinerySans,sans-serif}
+/* —— 21 跑道：--a 上一版（方格）、--b 本轮（小车停的位置），省得最多的那辆自动刷红 —— */
+.slide.as-key.as-racing{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-saved strong span{font:600 .3em/1 JoinerySans,sans-serif}.as-car{display:contents}.as-car h3,.as-car b,.as-car small{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;color:var(--as-ink)}.as-car h3{left:142px;transform:translateY(-50%);font:600 var(--g,36px)/1 JoinerySans,sans-serif}.as-car b{transform:translate(-100%,-50%);font:600 var(--f,64px)/1 JoinerySerif,serif;letter-spacing:-.02em}.as-car.slow b{transform:translateY(-50%)}.as-car small{font:600 var(--h,42px)/1 JoinerySerif,serif;color:#5A4230}.as-car.hot b{color:#C9290D}
+.as-tk{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:500 30px/1 JoinerySans,sans-serif;font-style:normal;color:#4A3220;white-space:nowrap}
+/* 红蓝木作 2026-12-30：第 22–24 页重做，接着第 19–21 页往下写 */
+:is(.as-railway,.as-buildup,.as-beadmaze) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-railway,.as-buildup,.as-beadmaze) .as-title span{display:inline-block;vertical-align:top}:is(.as-railway,.as-buildup,.as-beadmaze) .as-lead{top:216px;z-index:5}
+:is(.as-grand,.as-rise){position:absolute;right:112px;top:86px;text-align:right;white-space:nowrap}:is(.as-grand,.as-rise) p{margin:0;font:400 28px/1.3 JoinerySans,sans-serif;color:var(--as-sub)}:is(.as-grand,.as-rise) strong{display:block;margin-bottom:4px;font:600 136px/.98 JoinerySerif,serif;letter-spacing:-.045em;color:var(--as-red)}:is(.as-grand,.as-rise) strong span{font:600 .3em/1 JoinerySans,sans-serif;letter-spacing:0;margin-left:.12em}
+/* —— 22 小火车：.as-stop 是主线上的站房（.sign 是判断牌，data-back 说“否”回到第几站前面），.as-spur 是绕圈路上的站 —— */
+.slide.as-key.as-railway{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+:is(.as-stop,.as-spur){position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);text-align:center;white-space:nowrap;color:var(--as-ink)}:is(.as-stop,.as-spur) h3{margin:0;font:600 var(--f,38px)/1.2 JoinerySans,sans-serif}:is(.as-stop,.as-spur) p{margin:5px 0 0;font:400 var(--g,28px)/1.25 JoinerySans,sans-serif;color:#4A3B30}.as-stop.sign h3{font:600 38px/1.22 JoinerySans,sans-serif}
+:is(.as-yes,.as-no){position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 36px/1 JoinerySans,sans-serif;color:var(--as-ink)}
+.as-redo{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);text-align:center;white-space:nowrap;font:600 var(--f,76px)/1.1 JoinerySerif,serif;letter-spacing:-.01em;color:#C9290D}
+/* —— 23 三层拼木：.as-layer 的 data-v 是每一周的条数，从下往上叠 —— */
+.slide.as-key.as-buildup{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-layer{position:absolute;left:var(--x);top:var(--y);transform:translate(-100%,-50%);display:flex;align-items:baseline;gap:22px;white-space:nowrap;color:#FFF6EC}.as-layer.dk{color:var(--as-ink)}.as-layer h3{margin:0;font:600 var(--g,36px)/1 JoinerySans,sans-serif}.as-layer b{font:600 var(--f,100px)/1 JoinerySerif,serif;letter-spacing:-.03em}
+.as-tot{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 56px/1 JoinerySerif,serif;letter-spacing:-.02em;color:var(--as-ink)}.as-wk{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:500 32px/1 JoinerySans,sans-serif;white-space:nowrap;color:#4A3220}
+/* —— 24 绕珠架：.as-wire 的 data-r 是这一类每一轮的名次 —— */
+.slide.as-key.as-beadmaze{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-wire{display:contents}.as-wire b{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 var(--f,38px)/1 JoinerySans,sans-serif;white-space:nowrap;color:var(--as-ink)}.as-wire:is([data-m=red],[data-m=wal]) b{color:#FFF6EC}
+.as-rd{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:500 34px/1 JoinerySans,sans-serif;white-space:nowrap;color:#4A3220}.as-no1{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 46px/1 JoinerySerif,serif;font-style:normal;color:#5A3416}
+/* 红蓝木作 2026-12-30：第 25–27 页重做，接着第 22–24 页往下写 */
+:is(.as-chooser,.as-hanging,.as-fishy) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-chooser,.as-hanging,.as-fishy) .as-title span{display:inline-block;vertical-align:top}:is(.as-chooser,.as-hanging,.as-fishy) .as-lead{top:216px;z-index:5}
+/* —— 25 木板评分表：.as-crit 的 --w 是权重，b 的 --v 是每个方案的分数；综合得分自动算，红板自动站到最高的那一列 —— */
+.slide.as-key.as-chooser{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-crit{display:contents}:is(.as-crit h3,.as-crit small,.as-crit b,.as-opt,.as-ovr,.as-ovl,.as-wtag){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;color:var(--as-ink)}
+:is(.as-crit h3,.as-ovl){transform:translateY(-50%);font:600 40px/1 JoinerySans,sans-serif}.as-crit small{font:500 36px/1 JoinerySans,sans-serif;color:#4A3220}.as-crit b{font:600 var(--f,60px)/1 JoinerySerif,serif;letter-spacing:-.02em}.as-crit b.on{color:#FFF6EC}
+.as-wtag{font:400 30px/1 JoinerySans,sans-serif;color:var(--as-sub)}.as-opt{font:600 40px/1 JoinerySans,sans-serif}.as-ovr{font:600 var(--t0,104px)/1 JoinerySerif,serif;letter-spacing:-.04em}.as-ovr.on{font-size:var(--t1,132px)}:is(.as-opt,.as-ovr).on{color:#FFF6EC}
+/* —— 26 吊牌：.as-mod 是一根木条，里面有几块 .as-leaf 就挂几块牌子 —— */
+.slide.as-key.as-hanging{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-mod{display:contents}:is(.as-root,.as-mod>h3,.as-leaf){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;text-align:center}
+.as-root{font:600 54px/1 JoinerySerif,serif;color:#FFF6EC}.as-mod>h3{font:600 44px/1 JoinerySerif,serif;color:var(--as-ink)}.as-leaf h3{margin:0;font:600 var(--f,40px)/1.2 JoinerySans,sans-serif;color:var(--as-ink)}.as-leaf p{margin:12px 0 0;font:400 var(--g,28px)/1.3 JoinerySans,sans-serif;color:#4A3B30;text-wrap:balance}
+/* —— 27 木头鱼：.as-rib 是一根刺，前一半朝上、后一半朝下，里面的 span 是线索 —— */
+.slide.as-key.as-fishy{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-rib{display:contents}:is(.as-rib h3,.as-rib span,.as-catch){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap}.as-rib h3{font:600 44px/1 JoinerySerif,serif;color:var(--as-ink)}.as-rib span{font:500 var(--f,36px)/1 JoinerySans,sans-serif;color:var(--as-ink)}
+.as-catch{text-align:center;color:#FFF6EC}.as-catch strong{display:block;font:600 64px/1.15 JoinerySerif,serif}.as-catch p{margin:8px 0 0;font:400 28px/1.3 JoinerySans,sans-serif}
+/* 红蓝木作 2026-12-30：第 28–30 页重做，接着第 25–27 页往下写 */
+/* —— 28 红底大字：--f28 是大字的字号，按最长一行和行数自动算 —— */
+.slide.as-key.as-grow{--as-paper:#DF4125;background:var(--as-paper)}
+.as-grow .as-title{top:100px;z-index:5;font-size:var(--f28,132px);line-height:1.22;color:#FFF6EC;margin-left:-6px}
+.as-grow .as-lead{top:auto;bottom:104px;z-index:5;font-size:34px;line-height:1.55;color:#FFF0E6}
+/* —— 29 一根木料走完四步：.as-act 的 data-t 是工具（pencil 铅笔 / mallet 木槌 / square 角尺 / brush 刷子 / saw 锯子），几步都会自动排 —— */
+.slide.as-key.as-making{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-making .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-making .as-title span{display:inline-block;vertical-align:top}.as-making .as-lead{top:216px;z-index:5}
+.as-act{position:absolute;left:var(--x);top:var(--y);width:var(--w);transform:translateX(-50%);text-align:center}
+.as-act h3{margin:0;font:600 var(--f,46px)/1.25 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}.as-act p{margin:14px 0 0;font:400 var(--g,30px)/1.5 JoinerySans,sans-serif;color:#2F3B47;text-wrap:balance}
+/* —— 30 收尾：和封面同一个位置、同一束光 —— */
+.as-ready .as-title{top:104px;margin-left:-7px;font-size:158px;line-height:1.16;letter-spacing:-.02em}.as-ready .as-lead{top:auto;bottom:104px;font-size:34px;line-height:1.55}
+.as-ready .as-art{position:absolute;z-index:1;inset:0}.as-ready .as-art [data-artwork-slot]{position:absolute;left:900px;top:90px;width:900px;height:900px}.as-ready .as-art [data-artwork-slot] img{width:100%;height:100%;object-fit:contain}
+.as-ready .as-art [data-artwork-slot]:is([data-artwork-id=chair-ready],[data-artwork-id=__original__]){left:0;top:0;width:1920px;height:1080px}
+/* 红蓝木作英文版：英文比中文长，标题统一小一档；一行标题放不下时按页再收 */
+.slide.as-key .as-title{letter-spacing:-.015em}
+:is(.as-steps,.as-trail,.as-split,.as-plan,.as-short) .as-title{font-size:86px}
+:is(.as-sort,.as-saw,.as-cabinet,.as-bent,.as-range,.as-pound,.as-weigh,.as-spindle,.as-pegs,.as-spin,.as-mondrian,.as-signpost,.as-marbles,.as-racing,.as-railway,.as-buildup,.as-beadmaze,.as-chooser,.as-hanging,.as-fishy,.as-making) .as-title{top:90px;font-size:80px}
+.as-key .as-lead{letter-spacing:.002em}
+:is(.as-after,.as-before) small{font-size:28px}
+.as-cover .as-title{font-size:114px;line-height:1.14;letter-spacing:-.025em}.as-ready .as-title{font-size:150px;line-height:1.12;letter-spacing:-.028em}
+.as-short .as-title{font-size:78px}.as-steps .as-title{font-size:72px}.as-steps .as-lead{top:284px;line-height:1.5}.as-split .as-title{font-size:76px}.as-split .as-lead{top:286px;line-height:1.5}
+:is(.as-spin,.as-racing,.as-buildup) .as-title{top:93px;font-size:74px}
+.as-tile{left:calc(var(--x) - 162px);width:336px}.as-tile span{left:42px;width:241px;font-size:29px}
+.as-node{padding-left:20px}.as-node h3{font-size:28px}.as-node.flat h3{font-size:var(--hf,28px)}
+.as-dim.r h3{font-size:var(--hf,32px)}.as-dim.f.row h3{font-size:28px}
+.as-task small{font-size:var(--sf,28px)}.as-gap.side{font-size:28px}
+.as-catch strong{font-size:var(--cf,64px)}
+.as-tag{font-size:32px}
+.as-xname{left:auto;right:172px;top:948px}
+:is(.as-stop,.as-spur) h3{font-size:var(--f,33px)}.as-stop.sign h3{font-size:var(--f,33px)}:is(.as-yes,.as-no){font-size:30px}
+/* 红蓝木作 2026-12-31：第 31–33 页新加（目录、章节页、团队），接着第 28–30 页往下写 */
+/* —— 31 目录：一把折成蛇形的木尺，一节写一章；.as-chap 里 b 是编号、h3 是名称、p 是说明，几章都会自动排 —— */
+.slide.as-key.as-agenda{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-agenda .as-title{top:104px;margin-left:-7px;font-size:112px;line-height:1.2;letter-spacing:-.015em;z-index:5}.as-agenda .as-lead{top:auto;bottom:104px;font-size:32px;line-height:1.6;z-index:5}
+.as-chap{display:contents}:is(.as-chap b,.as-chap h3,.as-chap p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateY(-50%);white-space:nowrap;color:var(--as-ink)}
+.as-chap b{font:600 var(--f,60px)/1 JoinerySerif,serif;color:#C9290D}.as-chap h3{font:600 var(--f,46px)/1 JoinerySerif,serif}.as-chap p{font:400 var(--f,30px)/1 JoinerySans,sans-serif;color:#4A3524;transform:translate(-100%,-50%)}:is(.as-chap h3,.as-chap p).as-fold{white-space:normal;width:var(--w);line-height:1.14;text-wrap:balance}.as-chap p.as-fold{text-align:right}
+/* —— 32 章节页：木头数字跟着“第 2 章”里的数字换，1–12 —— */
+.slide.as-key.as-opener{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-opener .as-title{top:292px;margin-left:-7px;font-size:var(--f32,142px);line-height:1.18;letter-spacing:-.02em;z-index:5}.as-opener .as-lead{top:auto;bottom:104px;font-size:34px;line-height:1.55;z-index:5}
+.as-nth{position:absolute;z-index:5;left:112px;top:112px;margin:0;font:600 48px/1.3 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}
+/* —— 33 团队：一条船，一人一个位子；3–8 个 .as-mate 自动排，船跟着变长 —— */
+.slide.as-key.as-crewed{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-crewed .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-crewed .as-title span{display:inline-block;vertical-align:top}.as-crewed .as-lead{top:216px;z-index:5}
+.as-mate{position:absolute;left:var(--x);top:var(--y);transform:translateX(-50%);text-align:center;white-space:nowrap}.as-mate h3{margin:0;font:600 var(--f,46px)/1.2 JoinerySerif,serif;color:#1F2A35}.as-mate p{margin:8px 0 0;font:500 var(--g,30px)/1.3 JoinerySans,sans-serif;color:#223243}
+/* 红蓝木作 2026-12-31：第 34–36 页新加（一句原话、一个大数字、一问一答），接着第 31–33 页往下写 */
+/* —— 34 原话：一对木直角就是一对引号「」；一行写一个 <span>，字号按最长一行和行数自动算 —— */
+.slide.as-key.as-quoted{--as-paper:#DF4125;background:var(--as-paper)}
+.as-quoted .as-title{left:300px;width:1320px;margin:0;top:var(--y34,300px);font-size:var(--f34,150px);line-height:1.26;letter-spacing:-.01em;text-align:center;color:#FFF6EC;z-index:5}
+.as-voice{position:absolute;z-index:5;left:300px;width:1320px;top:var(--v34,720px);margin:0;text-align:center;font:500 34px/1.5 JoinerySans,sans-serif;color:#FFF0E6}
+/* —— 35 大数字：木头计数器，几位数就有几个滚筒（1–8 位），最后一个是红的；.as-unit 是单位 —— */
+.slide.as-key.as-counted{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-counted .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-counted .as-title span{display:inline-block;vertical-align:top}.as-counted .as-lead{top:216px;z-index:5}
+.as-tally b{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 var(--f,400px)/1 JoinerySerif,serif;color:#2B2623;white-space:nowrap}.as-tally b:last-child:not(:first-child){color:#FFF6EC}
+.as-unit{position:absolute;left:var(--x,1700px);top:var(--y,700px);margin:0;transform:translateY(-50%);font:600 var(--f,104px)/1 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}
+/* —— 36 一问一答：2–4 句 .as-say，红的归左边、蓝的归右边，轮流来；data-s="l" / "r" 可以指定归哪边 —— */
+.slide.as-key.as-asking{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-asking .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-asking .as-title span{display:inline-block;vertical-align:top}.as-asking .as-lead{top:216px;z-index:5}
+.as-say{position:absolute;left:var(--x);top:var(--y);width:var(--w);margin:0;font:500 var(--f,40px)/1.42 JoinerySans,sans-serif;color:#FFF8F0}.as-say.b{color:#14283C}
+.as-who{position:absolute;left:var(--x);top:972px;margin:0;transform:translateX(-50%);font:500 32px/1.4 JoinerySans,sans-serif;color:#4A3524;white-space:nowrap}
+/* 红蓝木作 2026-12-31：第 37–39 页新加（三到五个关键数字、一张大图、几张图），接着第 34–36 页往下写 */
+/* —— 37 关键数字：一排木砝码从大到小，最要紧的写第一个；.as-mass 里 b 是数字、i 是单位、p 是说明，3–5 个自动排；data-m 指定颜色（red / blue / ivory / wood）—— */
+.slide.as-key.as-weighty{--as-paper:#F4EDE6;background:var(--as-paper)}
+:is(.as-weighty,.as-shelved) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-weighty,.as-shelved) .as-title span{display:inline-block;vertical-align:top}:is(.as-weighty,.as-shelved) .as-lead{top:216px;z-index:5}
+.as-mass{display:contents}.as-mass h2,.as-mass p{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);white-space:nowrap;text-align:center}
+.as-mass h2{font:600 var(--f,180px)/1 JoinerySerif,serif;color:#2B2623;letter-spacing:-.01em}.as-mass h2 i{font:600 .30em/1 JoinerySerif,serif;font-style:normal;margin-left:.12em;letter-spacing:0}.as-mass.w h2{color:#FFF6EC}.as-mass p{font:500 var(--f,32px)/1.2 JoinerySans,sans-serif;color:#3D2A1B}
+/* —— 38 一张大图：木画架，板子跟着图的长宽比变；.as-photo 里放 <img>，编辑时点图可以换成自己的 —— */
+.slide.as-key.as-framed{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-framed .as-title{top:104px;margin-left:-7px;font-size:var(--f38,112px);line-height:1.2;letter-spacing:-.015em;z-index:5}.as-framed .as-lead{top:auto;bottom:104px;font-size:34px;line-height:1.55;z-index:5}
+.as-photo{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);overflow:hidden;background:#EFE6D8}.as-photo img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;display:block}
+body.editing .as-photo{outline:2px dashed var(--ui-accent);outline-offset:5px;cursor:pointer}#pdf-export-host .as-photo{outline:none!important}
+/* —— 39 几张图：木格展示架，2–6 张，第一张最大；h3 是写在木板边上的名字 —— */
+.slide.as-key.as-shelved{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-pic39{display:contents}.as-pic39 h3{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);font:500 var(--f,30px)/1.2 JoinerySans,sans-serif;color:#3D2A1B;white-space:nowrap}
+/* 红蓝木作 2026-12-31：第 40–42 页新加（前后两图对比、时间轴、循环），接着第 37–39 页往下写 */
+/* —— 40 前后对比：木推拉门。两个 .as-gate，第一个是挂在滑轨上拉开的门（以前），第二个是露出来的门洞（现在）；.as-photo 里放 <img>，编辑时点图可以换成自己的；h3 是短名字，p 是一句说明 —— */
+.slide.as-key.as-slid{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+:is(.as-slid,.as-hung) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-slid,.as-hung) .as-title span{display:inline-block;vertical-align:top}:is(.as-slid,.as-hung) .as-lead{top:216px;z-index:5}
+.as-gate{display:contents}.as-gate h3,.as-gate p{position:absolute;top:var(--y);margin:0;white-space:nowrap;color:#33251A}.as-gate h3{left:var(--x);transform:translateY(-50%);font:600 var(--f,46px)/1.2 JoinerySerif,serif}.as-gate p{right:calc(1920px - var(--x));transform:translateY(-50%);font:500 var(--f,32px)/1.2 JoinerySans,sans-serif}
+.as-gate.two p{left:var(--x);right:auto}.as-gate+.as-gate :is(h3,p){color:#FFF6EC}.as-gate .as-photo{background:#F3E2C6}.as-gate .as-photo.fit i{display:none!important}.as-gate .as-photo i{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(70,38,14,.34),rgba(70,38,14,0) 20px),linear-gradient(90deg,rgba(70,38,14,.26),rgba(70,38,14,0) 15px)}
+.as-gate+.as-gate .as-photo i{background:linear-gradient(180deg,rgba(70,22,8,.52),rgba(70,22,8,.16) 20px,rgba(70,22,8,0) 48px),linear-gradient(90deg,rgba(70,22,8,.44),rgba(70,22,8,.13) 15px,rgba(70,22,8,0) 36px)}
+/* —— 41 时间轴：一块挂板、一排木挂钩，一个时间挂一块牌子，4–8 块自动排；small 是年份，h2 是数字、i 是单位，p 是这时候发生了什么；data-m 指定颜色（ivory / blue），不写就最后一块是蓝的 —— */
+.slide.as-key.as-hung{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-hung .as-title{color:#FFF6EC}.as-hung .as-lead{color:#FFF0E6}
+.as-day{display:contents}.as-day :is(small,h2,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);text-align:center;color:#2B2623;z-index:4}
+.as-day small{font:500 var(--f,30px)/1.2 JoinerySans,sans-serif;color:#5C4A3C;white-space:nowrap}.as-day h2{font:600 var(--f,150px)/1 JoinerySerif,serif;letter-spacing:-.01em;white-space:nowrap}.as-day h2 i{font:600 .32em/1 JoinerySerif,serif;margin-left:.1em;letter-spacing:0}.as-day p{width:var(--w);transform:translate(-50%,0);font:500 var(--f,30px)/1.4 JoinerySans,sans-serif;text-wrap:balance}.as-day.b small{color:#22384F}.as-day.b :is(h2,p){color:#14283C}
+/* —— 42 循环：几段弯木接成一个圆圈，尖头指着下一步，3–6 步自动分；b 是第几步，h3 是这一步叫什么，p 是一句说明；data-m 指定颜色（pale / red / blue / ivory / mid）；.as-core 写在圆圈中间 —— */
+.slide.as-key.as-looped{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-looped .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5}.as-looped .as-lead{top:auto;bottom:104px;z-index:5}
+.as-turn{display:contents}.as-turn b{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 var(--f,84px)/1 JoinerySerif,serif;color:#2B2623;z-index:4}.as-turn.w b{color:#FFF6EC}
+.as-turn :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;z-index:4}.as-turn h3{font:600 var(--f,42px)/1.25 JoinerySerif,serif;color:var(--as-ink);white-space:nowrap}.as-turn p{width:var(--w);font:500 var(--f,28px)/1.45 JoinerySans,sans-serif;color:var(--as-sub);text-wrap:balance}.as-turn.l :is(h3,p){transform:translateX(-100%);text-align:right}
+.as-core{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);font:600 var(--f,72px)/1.3 JoinerySerif,serif;color:var(--as-ink);text-align:center;z-index:4}.as-core span{display:block;white-space:nowrap}
+/* 红蓝木作 2026-12-31：第 43–45 页新加（几个环节互相带动、从里到外几层、共同点和不同点），接着第 40–42 页往下写 */
+/* —— 43 互相带动：咬在一起的木齿轮，从小到大，3–5 个自动排、自动咬准；.as-gear 里 h3 是名字（短一点，最后一个可以写数字），p 是一句说明；最后一个是红的、最大，写结果 —— */
+.slide.as-key.as-geared{--as-paper:#EADFCE;background:var(--as-paper)}
+:is(.as-geared,.as-nested) .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5}:is(.as-geared,.as-nested) .as-lead{top:368px;z-index:5}
+.as-gear{display:contents}.as-gear :is(h3,p),.as-set :is(h3,p),.as-both :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}
+.as-gear h3{font:600 var(--f,48px)/1.2 JoinerySerif,serif;letter-spacing:-.005em}.as-gear p{width:var(--w);white-space:normal;font:500 var(--f,28px)/1.4 JoinerySans,sans-serif;text-wrap:balance;color:#3D2F24}.as-gear.b :is(h3,p){color:#14283C}.as-gear.w :is(h3,p){color:#FFF6EC}
+:is(.as-gear,.as-set,.as-both) h3.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 44 从里到外：一只套一只的木碗，从正上方往下看，3–5 只；第一个 .as-bowl 是最里面那只（红的），往下写就往外一层；h3 是名字，p 是一句说明 —— */
+.slide.as-key.as-nested{--as-paper:#9DBFE0;--as-sub:#2F3B47;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-bowl{display:contents}.as-bowl :is(h3,p){position:absolute;left:112px;top:var(--y);margin:0;z-index:4;white-space:nowrap}.as-bowl h3{font:600 var(--f,42px)/1.25 JoinerySerif,serif;color:var(--as-ink)}.as-bowl p{font:500 var(--f,28px)/1.4 JoinerySans,sans-serif;color:var(--as-sub)}.as-bowl p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 45 共同点和不同点：两片或三片薄圆木片叠在一起，叠住的地方是红的；.as-set 写各自的（h3 名字，p 用 <br> 分行写几条），.as-both 写共同的 —— */
+.slide.as-key.as-lapped{--as-paper:#F4EDE6;background:var(--as-paper)}.as-lapped .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-lapped .as-title span{display:inline-block;vertical-align:top}.as-lapped .as-lead{top:216px;z-index:5}
+.as-set,.as-both{display:contents}.as-set h3,.as-both h3{font:600 var(--f,60px)/1.2 JoinerySerif,serif}.as-set p,.as-both p{width:var(--w);white-space:normal;font:500 var(--f,34px)/1.5 JoinerySans,sans-serif;color:#3D2F24}.as-set.b :is(h3,p){color:#14283C}.as-both :is(h3,p){color:#FFF6EC}
+/* 红蓝木作 2026-12-31：第 46–48 页新加（由基础到顶层、看得见的和看不见的、两头之间的取舍），接着第 43–45 页往下写 */
+/* —— 46 由基础到顶层：彩虹拱形积木，一层罩一层，3–6 层；第一个 .as-tier 是最里面那层（基础），往下写就往外一层；h3 是名字，p 是一句说明 —— */
+.slide.as-key.as-arched{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}
+:is(.as-arched,.as-afloat) .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5}.as-arched .as-title{color:#FFF6EC}
+:is(.as-arched,.as-afloat) .as-lead{top:auto;bottom:100px;z-index:5;white-space:normal;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}:is(.as-arched,.as-afloat) .as-lead.long{word-break:normal}.as-arched .as-lead{color:#FFF0E6;width:300px}
+.as-tier,.as-above,.as-below{display:contents}:is(.as-tier,.as-above,.as-below) :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}
+:is(.as-tier,.as-above,.as-below) h3{font:600 var(--f,48px)/1.2 JoinerySerif,serif;letter-spacing:-.005em}:is(.as-tier,.as-above,.as-below) p{font:500 var(--f,28px)/1.36 JoinerySans,sans-serif;color:#3D2F24}:is(.as-tier,.as-above,.as-below) p.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-tier.b :is(h3,p){color:#14283C}
+/* —— 47 看得见的和看不见的：漂在水里的木浮球；.as-above 写露在水面上的（1 个），.as-below 写水面下的（2–5 个）—— */
+.slide.as-key.as-afloat{--as-paper:#F4EDE6;--as-sub:#14283C;background:var(--as-paper)}.as-afloat .as-lead{width:500px;font-size:32px;line-height:1.55;color:#14283C}
+.as-above :is(h3,p){color:#FFF6EC}.as-below :is(h3,p){color:#14283C}
+/* —— 48 两头之间的取舍：几根带槽的木条，旋钮推到哪儿就是偏哪头，3–6 条；--v 是位置（0 = 完全偏左，100 = 完全偏右），编辑时可以直接拖旋钮；两个 h3 写两头，p 写偏的那头为什么 —— */
+.slide.as-key.as-tuned{--as-paper:#EADFCE;background:var(--as-paper)}.as-tuned .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-tuned .as-title span{display:inline-block;vertical-align:top}.as-tuned .as-lead{top:216px;z-index:5}
+.as-slider{display:contents}.as-slider :is(h3,p){position:absolute;top:var(--y);margin:0;z-index:4;white-space:nowrap}.as-slider :is(h3.l,p.l){left:112px;text-align:left}.as-slider :is(h3.r,p.r){right:112px;text-align:right}
+.as-slider h3{font:600 var(--f,48px)/1.2 JoinerySerif,serif;color:var(--as-ink)}.as-slider h3.off{color:#8A7A6A}.as-slider p{font:500 var(--f,28px)/1.35 JoinerySans,sans-serif;color:var(--as-sub)}.as-slider p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+.as-knob{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--w);margin:0;transform:translate(-50%,-50%);border-radius:50%;z-index:6;pointer-events:none}body.editing .as-knob{pointer-events:auto;cursor:grab;touch-action:none;outline:2px dashed var(--ui-accent);outline-offset:4px}body.editing .as-knob:active{cursor:grabbing}#pdf-export-host .as-knob{outline:none!important}
+/* 红蓝木作 2026-12-31：第 49–51 页新加（两种做法逐条对照、检查清单、柱状图），接着第 46–48 页往下写 */
+/* —— 49 两种做法逐条对照：两只敞着盖的木条箱；.as-lids 里两个 h3 是两种做法的名字；一个 .as-vs 是一条，h4 写比什么，p.l、p.r 写左右各怎么样，data-win="l" 或 "r" 是哪边更好（那条横板刷成红漆），2–5 条 —— */
+.slide.as-key.as-crated{--as-paper:#F4EDE6;background:var(--as-paper)}.as-crated .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-crated .as-title span{display:inline-block;vertical-align:top}
+.as-lids,.as-vs{display:contents}.as-lids h3,.as-vs :is(h4,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;z-index:4}
+.as-lids h3{font:600 var(--f,64px)/1.2 JoinerySerif,serif;color:#14283C}.as-vs h4{font:600 var(--f,34px)/1.3 JoinerySans,sans-serif;color:var(--as-ink)}.as-vs p{font:600 var(--f,44px)/1.24 JoinerySerif,serif;color:#2B2623}.as-vs p.win{color:#FFF6EC}:is(.as-lids h3,.as-vs h4,.as-vs p).wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 50 检查清单：木头开关板，4–8 个；--on:1 是做好了（拨上去，露出红漆），--on:0 是还没做；编辑时点一下开关就能拨；右上角的几分之几是自动数的 —— */
+.slide.as-key.as-flicked{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}.as-flicked .as-title{top:92px;margin-left:-4px;font-size:92px;line-height:1.22;z-index:5}.as-flicked .as-lead{z-index:5;color:#14283C}
+.as-ratio50{position:absolute;right:112px;top:74px;text-align:right;z-index:5;color:#14283C}.as-ratio50 strong{display:block;font:600 196px/1 JoinerySerif,serif;color:#C9290D;letter-spacing:-.02em;white-space:nowrap}.as-ratio50 p{margin:18px 6px 0 0;font:500 30px/1.3 JoinerySans,sans-serif}.as-ratio50.tight strong{font-size:120px}.as-ratio50.none{display:none}
+.as-flip{display:contents}.as-flip :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4}.as-flip h3{font:600 var(--f,42px)/1.22 JoinerySerif,serif;color:#2B2623}.as-flip p{font:500 var(--f,26px)/1.35 JoinerySans,sans-serif;color:#4A3A2C}.as-flip :is(h3,p).wrap{width:var(--w);white-space:normal;text-wrap:balance}
+.as-tog{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);transform:translate(-50%,-50%);border-radius:200px;z-index:6;pointer-events:none}body.editing .as-tog{pointer-events:auto;cursor:pointer;outline:2px dashed var(--ui-accent);outline-offset:4px}#pdf-export-host .as-tog{outline:none!important}
+/* —— 51 柱状图：一排木铅笔，3–12 支；--v 是数，h3 写数，p 写这一支是什么；最高的那支自动是红的 —— */
+.slide.as-key.as-penciled{--as-paper:#EADFCE;background:var(--as-paper)}.as-penciled .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5}.as-penciled .as-lead{z-index:5}
+.as-pen{display:contents}.as-pen :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4}.as-pen h3{font:600 var(--f,46px)/1.2 JoinerySerif,serif;color:var(--as-ink);letter-spacing:-.01em}.as-pen h3.top{color:#DF4125}.as-pen p{font:500 var(--f,28px)/1.35 JoinerySans,sans-serif;color:var(--as-sub)}.as-pen p.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-chart51{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:0}
+/* 红蓝木作 2026-12-31：第 52–54 页新加（增减怎么凑成总数、横条排名、几条走势线对比），接着第 49–51 页往下写 */
+/* —— 52 增减怎么凑成总数：墙上一级级的木台阶，棉绳一路连过去，3–9 级；--v 是这一笔（多了写正数，少了写负数，蓝的），h3 写数，p 写这一笔是什么；带 sum 的那一级是合计，不用写 --v，自己算 —— */
+.slide.as-key.as-climbed{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-climbed .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5;color:#FFF6EC}.as-climbed .as-title span{display:block;width:fit-content}.as-climbed .as-lead{z-index:5;color:#FFF0E6}
+.as-inc{display:contents}.as-inc :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#FFF6EC}.as-inc h3{font:600 var(--f,76px)/1.2 JoinerySerif,serif;letter-spacing:-.01em}.as-inc h3.on{color:#DF4125}.as-inc p{font:500 var(--f,30px)/1.35 JoinerySans,sans-serif}.as-inc p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 53 横条排名：木琴，3–8 根；--v 是数，h3 写名字，p 写数；自动从大到小往下排，最长的那根是红的 —— */
+.slide.as-key.as-ranked{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}.as-ranked .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-ranked .as-title span{display:inline-block;vertical-align:top}.as-ranked .as-lead{z-index:5;color:#14283C}
+.as-rank{display:contents}.as-rank :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateY(-50%);white-space:nowrap;z-index:4}.as-rank h3{font:600 var(--f,46px)/1.2 JoinerySerif,serif;color:#14283C}.as-rank h3.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-rank p{font:600 var(--f,68px)/1.2 JoinerySerif,serif;color:#14283C;letter-spacing:-.01em}.as-rank p.top{color:#C9290D}
+/* —— 54 几条走势线：木钉板上绕棉绳，1–3 条；--v 里从左到右写每一点的数（用空格隔开），h3 写这条线是什么，.from 写第一个数，p 写最后一个数；data-m 选 red、ivory、wood；.as-xs54 里一个 span 是一个横坐标。编辑时按住木钉上下拖就能改数 —— */
+.slide.as-key.as-strung{--as-paper:#F4EDE6;background:var(--as-paper)}.as-strung .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}.as-strung .as-title span{display:inline-block;vertical-align:top}.as-strung .as-lead{z-index:5}
+.as-strand,.as-xs54{display:contents}.as-strand :is(h3,p,.from),.as-xs54 span{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateY(-50%);white-space:nowrap;z-index:4;color:#14283C}.as-strand h3{font:500 var(--f,38px)/1.2 JoinerySans,sans-serif}.as-strand p{font:600 var(--f,68px)/1.2 JoinerySerif,serif;letter-spacing:-.01em}.as-strand .from{font:600 var(--f,42px)/1.2 JoinerySerif,serif;transform:translate(-100%,-50%)}.as-xs54 span{font:500 var(--f,26px)/1.35 JoinerySans,sans-serif;transform:translateX(-50%)}.as-strand.hot :is(h3,p,.from){color:#C9290D}
+.as-chart52,.as-chart53,.as-chart54{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:0}
+/* 红蓝木作 2027-01-01：第 55–57 页新加（一百个里有几个、一个数离目标多远、几个完成率），接着第 52–54 页往下写 */
+/* —— 55 一百个里有几个：一百个木头小人站在木盘上，2–5 类；--v 是这一类有几个，h3 写数，p 写是什么；从左往右排，第一类最要紧、是红的；加起来不到一百，剩下的是没上漆的。说的不是人，就在 .as-crowd55 上写 data-kind="peg"，换成圆木钉；data-m 选 red、blue、ivory、wood、dark —— */
+.slide.as-key.as-hundred{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}:is(.as-hundred,.as-reeled) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-hundred,.as-reeled) .as-title span{display:inline-block;vertical-align:top}:is(.as-hundred,.as-reeled) .as-lead{z-index:5}.as-hundred .as-lead{color:#14283C}
+.as-part{display:contents}.as-part :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#14283C}.as-part h3{font:600 var(--f,112px)/1.1 JoinerySerif,serif}.as-part.hot h3{color:#C9290D}.as-part p{font:500 var(--f,32px)/1.35 JoinerySans,sans-serif}.as-part p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 56 一个数离目标多远：木头台秤。.as-dial56 上 --v 是现在的数、--g 是目标；.as-read 写现在的数，.as-aim 写目标，.as-lack 的数自己算；表盘刻度自己排，想定死就写 --max。盘里的木板不要，就写 data-load="none"。编辑时按住红针、蓝钉可以直接拨 —— */
+.slide.as-key.as-weighed{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-weighed .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5;color:#FFF6EC}.as-weighed .as-title span{display:block;width:fit-content}.as-weighed .as-lead{z-index:5;color:#FFF0E6}
+.as-read,.as-aim,.as-lack{display:contents}:is(.as-read,.as-aim,.as-lack) :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#FFF6EC}.as-read h3{font:600 var(--f,300px)/1 JoinerySerif,serif}:is(.as-aim,.as-lack) h3{font:600 var(--f,60px)/1.2 JoinerySerif,serif}.as-read p{font:500 var(--f,36px)/1.35 JoinerySans,sans-serif}:is(.as-aim,.as-lack) p{font:500 30px/1.35 JoinerySans,sans-serif;color:#FFF0E6}
+/* —— 57 几个完成率：木线轴，线绕得越高越接近做完，1–5 个；--v 是百分之几（0–100），h3 写数，p 写名字；最高的自动变红，想自己定就写 data-m（red、blue、ivory、wood）。编辑时按住线上下拖就能改数 —— */
+.slide.as-key.as-reeled{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-reel{display:contents}.as-reel :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}.as-reel h3{font:600 var(--f,88px)/1.1 JoinerySerif,serif}.as-reel.hot h3{color:#D2320F}.as-reel p{transform:translate(-50%,-50%);font:500 var(--f,32px)/1.3 JoinerySans,sans-serif;color:#3D2A1B}.as-reel p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+.as-chart55,.as-chart56,.as-chart57{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:0}
+/* 红蓝木作英文第 31–57 页：英文比中文长，标题统一小一档 */
+:is(.as-crewed,.as-counted,.as-asking,.as-weighty,.as-shelved,.as-slid,.as-hung,.as-lapped,.as-tuned,.as-crated,.as-ranked,.as-strung,.as-hundred,.as-reeled) .as-title{top:90px;font-size:80px}:is(.as-crewed,.as-counted,.as-asking,.as-weighty,.as-shelved,.as-slid,.as-hung,.as-lapped,.as-tuned,.as-crated,.as-ranked,.as-strung,.as-hundred,.as-reeled) .as-title span:not(:last-child){margin-right:.25em}
+:is(.as-looped,.as-geared,.as-nested,.as-arched,.as-afloat,.as-penciled,.as-climbed,.as-weighed) .as-title{font-size:80px;margin-left:-4px}.as-flicked .as-title{font-size:80px}
+.as-agenda .as-title{font-size:78px;margin-left:-4px}
+/* 红蓝木作 2027-01-01：第 58–67 页新加（左右对比、各地情况、这个月哪几天、第二种章节页、一周安排、一天怎么过、一步步爬到目标、体验的起伏、按条件分流、几个部门同时做什么），接着第 55–57 页往下写 */
+:is(.as-shuttled,.as-isled,.as-carded,.as-sunny,.as-rolled,.as-forked,.as-racked) .as-title{top:84px;font-size:92px;line-height:1.24;z-index:5}:is(.as-shuttled,.as-isled,.as-carded,.as-sunny,.as-rolled,.as-forked,.as-racked) .as-title span{display:inline-block;vertical-align:top}:is(.as-shuttled,.as-isled,.as-dated,.as-carded,.as-sunny,.as-scaled,.as-rolled,.as-forked,.as-racked) .as-lead{z-index:5}:is(.as-isled,.as-carded,.as-forked) .as-lead{color:#14283C}
+:is(.as-mark,.as-card62,.as-hour,.as-climb,.as-beat,.as-way,.as-job67) .kp{word-break:keep-all}
+:is(.as-duo,.as-sides,.as-spot,.as-mark,.as-month,.as-wk60,.as-days,.as-card62,.as-hour,.as-climb,.as-beat,.as-way,.as-team,.as-job67,.as-cols){display:contents}
+/* —— 58 左右两边对比：木梭子，3–7 行；.as-sides 写左右两边各是谁；每行 h3 写比什么（写在中间的木块上），.a 是左边的数、.b 是右边的数（--a、--b 同一个数）；两边用同一把尺子，长短自动算；大的那个数自动加深 —— */
+.slide.as-key.as-shuttled{--as-paper:#E9DECD;background:var(--as-paper)}
+.as-sides h3,.as-duo :is(h3,b){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4}.as-sides h3{font:600 var(--f,36px)/1.3 JoinerySans,sans-serif;transform:translate(0,-50%)}.as-sides h3:first-child{transform:translate(-100%,-50%);color:#C9290D}.as-sides h3:last-child{color:#1F5585}.as-duo h3{transform:translate(-50%,-50%);text-align:center;font:600 var(--f,46px)/1.14 JoinerySerif,serif;color:#2B2623}.as-duo h3.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-duo b{font:600 var(--f,64px)/1 JoinerySerif,serif;color:#85776A;transform:translate(0,-50%)}.as-duo .a{transform:translate(-100%,-50%)}.as-duo.la .a{color:#C9290D}.as-duo.lb .b{color:#1F5585}
+/* —— 59 各地情况：胶合板小岛上插木旗，3–8 处；--x、--y 是插在岛上哪儿（百分之几，左上角是 0），h3 写地方，p 写那儿的数；data-hot 是最要紧的一处（红旗）；旗子朝哪边、杆子多高自己排，不打架；编辑时按住旗杆能拖。这是一座编出来的小岛，不是地图 —— */
+.slide.as-key.as-isled{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-spot :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}.as-spot h3{font:600 var(--f,40px)/1.2 JoinerySerif,serif}.as-spot p{font:500 var(--f,28px)/1.35 JoinerySans,sans-serif;color:#4A3A2C}.as-spot.hot h3{color:#FFF6EC}.as-spot.hot p{color:#FFF0E6}
+/* —— 60 这个月哪几天要记住：木头日历牌，1–6 天；.as-cal60 上写 --yr、--mo，第一天是星期几、有几天都自己算；每个 .as-mark 写 --d 哪一天、h3 写日期、p 写这天做什么，data-c 选 red 或 blue；一周想从星期日开始就写 data-week="sun"，星期几那一行也跟着改 —— */
+.slide.as-key.as-dated{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-dated .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5;color:#FFF6EC}.as-dated .as-title span{display:block;width:fit-content}
+:is(.as-month,.as-mark) :is(h3,p),.as-wk60 i,.as-days b{position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4}.as-month h3{font:600 92px/1 JoinerySerif,serif;color:#14283C;transform:translate(0,-50%)}.as-month p{font:500 34px/1.2 JoinerySans,sans-serif;color:#14283C;transform:translate(-100%,-50%)}.as-wk60 i{font:600 30px/1.2 JoinerySans,sans-serif;font-style:normal;color:#3D2410;transform:translate(-50%,-50%)}.as-days b{font:600 var(--f,62px)/1 JoinerySerif,serif;color:#2B2623;transform:translate(-50%,-50%)}.as-days b.on{color:#FFF6EC}.as-mark h3{font:600 var(--f,60px)/1.1 JoinerySerif,serif;color:#FFF6EC;transform:translate(0,-50%)}.as-mark p{font:500 var(--f,34px)/1.34 JoinerySans,sans-serif;color:#FFF0E6;transform:translate(0,-50%)}.as-mark p.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 61 章节页（第二种）：整页树的年轮，标题写在年轮正中；.as-nth61 写第几章，第几章就把第几圈刷红（--n 是 1–12，改字也会跟着变） —— */
+.slide.as-key.as-ringed{--as-paper:#EBD0A8;background:var(--as-paper)}.as-ringed .as-title{left:960px;top:var(--y,480px);margin:0;transform:translateX(-50%);text-align:center;font-size:var(--f,140px);line-height:1.2;white-space:nowrap;z-index:5;color:#2B2623}.as-ringed .as-title span{display:block;width:auto}
+.as-nth61,.as-sub61{position:absolute;left:960px;top:var(--y);margin:0;transform:translateX(-50%);white-space:nowrap;text-align:center;z-index:5}.as-nth61{font:600 44px/1.2 JoinerySerif,serif;color:#C9290D}.as-sub61{font:500 var(--f,34px)/1.4 JoinerySans,sans-serif;color:#4A3322}.as-sub61.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 62 一周安排：插卡架，5–7 天，一天一张卡；h4 写星期几（写在挡板上），strong 写这天最要紧的数（可以不写），h3 写做什么，p 写一句说明；data-hot 是最要紧的一天（红卡，拔高一点） —— */
+.slide.as-key.as-carded{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-card62 :is(h3,h4,p,strong){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}.as-card62 strong{font:600 var(--f,110px)/1.06 JoinerySerif,serif;color:#1F5585;letter-spacing:-.01em}.as-card62 strong small{position:static;display:inline;transform:none;font:inherit;font-size:.34em;letter-spacing:0;margin-left:.14em;color:inherit}.as-card62 h3{font:600 var(--f,50px)/1.2 JoinerySerif,serif}.as-card62 p{font:500 var(--f,30px)/1.42 JoinerySans,sans-serif;color:#4A3A2C}.as-card62 h4{transform:translate(-50%,-50%);text-align:center;font:600 var(--f,54px)/1.2 JoinerySerif,serif}.as-card62 :is(h3,h4,p).wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-card62.hot :is(h3,strong){color:#FFF6EC}.as-card62.hot p{color:#FFF0E6}
+/* —— 63 一天怎么过：木日晷，4–8 个时刻；h3 写几点（--t 是几点，十点半写 10.5），p 写这时候做什么；位置按真的时刻排；data-hot 是影子指着的那个 —— */
+.slide.as-key.as-sunny{--as-paper:#E9DECD;background:var(--as-paper)}
+.as-hour :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}.as-hour h3{font:600 var(--f,58px)/1.1 JoinerySerif,serif}.as-hour p{font:500 var(--f,30px)/1.3 JoinerySans,sans-serif;color:#4A3A2C}.as-hour p.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-hour.hot h3{color:#D2320F}
+/* —— 64 一步步爬到目标：攀岩墙，4–7 步，从左下往右上；h3 写这一步，p 写一句说明；最后一步自动是红的、插着小旗 —— */
+.slide.as-key.as-scaled{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-scaled .as-title{top:104px;margin-left:-6px;font-size:96px;line-height:1.24;z-index:5;color:#FFF6EC}.as-scaled .as-title span{display:block;width:fit-content}.as-scaled .as-lead{top:372px;color:#FFF0E6}
+.as-climb :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}.as-climb h3{font:600 var(--f,46px)/1.18 JoinerySerif,serif}.as-climb p{font:500 var(--f,28px)/1.38 JoinerySans,sans-serif;color:#4A3322}.as-climb.hot h3{color:#C9290D}.as-climb :is(h3,p).wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 65 体验的起伏：滚珠轨道，4–8 个时刻；--v 是这一刻几分，h3 写分数，p 写这是什么时候；满分不是 10 分就在 .as-track65 上写 --max；体温这种只在一小段里变的，再写 --min（最底下是几）；最低的那一刻自动是红的，想让最高的红就写 data-red="high" —— */
+.slide.as-key.as-rolled{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-beat :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}.as-beat h3{font:600 var(--f,64px)/1 JoinerySerif,serif}.as-beat.hot h3{color:#D2320F}.as-beat p{transform:translate(-50%,-50%);font:500 var(--f,32px)/1.3 JoinerySans,sans-serif;color:#3D2A1B}.as-beat p.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-chart58,.as-chart65{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:0}
+/* —— 66 按条件分流：木弹珠分岔板，2–5 种；h3 写是哪种情况，p 写怎么做；data-hot 是最常见的一种（红）；想自己定颜色就写 data-m（ivory、blue、pale、red） —— */
+.slide.as-key.as-forked{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-way :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:4;color:#2B2623}.as-way h3{font:600 var(--f,54px)/1.18 JoinerySerif,serif}.as-way p{font:500 var(--f,32px)/1.42 JoinerySans,sans-serif;color:#3D2A1B}.as-way.hot h3{color:#FFF6EC}.as-way.hot p{color:#FFF0E6}.as-way :is(h3,p).wrap{width:var(--w);white-space:normal;text-wrap:balance}
+/* —— 67 几个部门同时做什么：多层木架，2–5 层；.as-cols 里一个 span 一个月（几列都行）；每层 h3 写部门，.as-job67 一件事一块木头，--s、--e 是从第几列到第几列（从 0 数，能写小数）；data-hot 是最要紧的一件（红），data-m 选 blue、ivory、mid —— */
+.slide.as-key.as-racked{--as-paper:#E9DECD;background:var(--as-paper)}
+.as-cols span,.as-team h3,.as-job67 p{position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}.as-cols span{transform:translate(-50%,-50%);font:600 var(--f,32px)/1.3 JoinerySans,sans-serif;color:#6A5D54}.as-team h3{transform:translate(0,-50%);font:600 var(--f,46px)/1.2 JoinerySerif,serif}.as-job67 p{transform:translate(-50%,-50%);text-align:center;font:600 var(--f,36px)/1.25 JoinerySans,sans-serif}.as-job67.red p{color:#FFF6EC}:is(.as-team h3,.as-job67 p).wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-job67 p.wrap{text-wrap:balance}
+
+/* 红蓝木作英文第 58–67 页：标题统一小一档 */
+:is(.as-shuttled,.as-isled,.as-carded,.as-sunny,.as-rolled,.as-forked,.as-racked) .as-title{top:90px;font-size:80px}:is(.as-shuttled,.as-isled,.as-carded,.as-sunny,.as-rolled,.as-forked,.as-racked) .as-title span:not(:last-child){margin-right:.25em}:is(.as-dated,.as-scaled) .as-title{font-size:80px;margin-left:-4px}
+/* 红蓝木作 2027-01-01：第 68–70 页新加（木漏斗、SWOT 四格、几股力量往中间挤），接着第 58–67 页往下写 */
+:is(.as-sift,.as-quad69,.as-force){display:contents}:is(.as-quad69,.as-force,.as-sift) .kp{word-break:keep-all}
+/* —— 68 漏斗：3–6 层，从上到下越来越少；h3 写这一层是什么，b 写还剩多少（--v 同一个数）；每层剩百分之几自动算，漏斗收得多快跟着数字走；data-hot 是最想讲的那一步（不写就是最后一步）；标题在左下角，别超过 7 个字一行 —— */
+.slide.as-key.as-funneled{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-funneled .as-title{top:640px;margin-left:-5px;font-size:var(--f,84px);line-height:1.24;z-index:5;color:#2B2623}.as-funneled .as-title span{display:block;width:fit-content;white-space:nowrap}.as-funneled .as-lead{width:var(--w,520px);white-space:normal;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;z-index:5;color:#14283C}
+.as-sift :is(h3,b,i){position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateY(-50%);white-space:nowrap;z-index:4;color:#14283C}.as-sift b{font:600 var(--f,72px)/1 JoinerySerif,serif;letter-spacing:-.01em}.as-sift h3{font:600 var(--f,34px)/1.24 JoinerySans,sans-serif}.as-sift h3.wrap{width:var(--w);white-space:normal;text-wrap:balance}
+.as-rate68{font:600 var(--f,30px)/1.2 JoinerySans,sans-serif;font-style:normal}.as-sift .as-rate68{color:#23405C}.as-sift .as-rate68.hot{color:#FFF6EC;margin-left:14px}
+/* —— 69 SWOT 四格：四块木板铺满整页，顺序是 长处、短处、机会、风险；h3 写哪一格，下面 1–4 个 p 一条一句；data-hot 是最要紧的一格（红）；标题写在正中的蝴蝶榫上，左右各一半 —— */
+.slide.as-key.as-swotted{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-swotted .as-title{left:calc(960px + var(--dx,0px));top:542px;width:1040px;margin:0;transform:translate(-50%,-50%);display:flex;justify-content:center;gap:var(--gap,110px);font-size:var(--f,84px);line-height:1.2;text-align:center;white-space:nowrap;z-index:5;color:#2B2623}.as-swotted .as-title span{display:block;width:auto;min-width:0}.as-swotted .as-title.two span{flex:0 0 465px;box-sizing:border-box}
+.as-quad69 :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}.as-quad69 h3{font:600 var(--f,96px)/1.15 JoinerySerif,serif}.as-quad69 p{font:500 var(--f,38px)/1.3 JoinerySans,sans-serif}.as-quad69 p.wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-quad69[data-c=blue] :is(h3,p){color:#14283C}.as-quad69[data-c=red] h3{color:#FFF6EC}.as-quad69[data-c=red] p{color:#FFF0E6}
+/* —— 70 几股力量往中间挤（五力）：3–6 股；--v 是力气多大（1–5 或别的数，只比大小），木料的粗细跟着走；h3 写是谁，p 写怎么挤；最大的那股自动从正下方顶上来、刷成蓝的，想换一股就写 data-hot；标题写在中间的木板上，.as-lead 是标题下面一句 —— */
+.slide.as-key.as-pressed{--as-paper:#DF4125;--as-sub:#4A3322;background:var(--as-paper)}
+.as-pressed .as-title{left:960px;top:var(--y,260px);margin:0;transform:translateX(-50%);font-size:88px;line-height:1.22;text-align:center;white-space:nowrap;z-index:5;color:#2B2623}.as-pressed .as-title span{display:block;width:auto}.as-pressed .as-lead{left:960px;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:5;color:#4A3322}
+.as-force :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}.as-force h3{font:600 var(--f,46px)/1.16 JoinerySerif,serif}.as-force p{font:500 var(--f,30px)/1.34 JoinerySans,sans-serif;color:#4A3322}.as-force :is(h3,p).wrap{width:var(--w);white-space:normal;text-wrap:balance}.as-force.mid :is(h3,p){transform:translateX(-50%);text-align:center}.as-force.hot :is(h3,p){color:#14283C}
+
+/* 红蓝木作英文第 68–70 页 */
+.as-funneled .as-title{top:660px;margin-left:-3px}.as-pressed .as-title{font-size:68px}
+/* 红蓝木作 2027-01-01：第 71–73 页新加（玩具屋画布、缺板的木桥、金字塔），接着第 68–70 页往下写 */
+:is(.as-cell71,.as-bank72,.as-gap72,.as-tier73){display:contents}:is(.as-cell71,.as-bank72,.as-gap72,.as-tier73) :is(h3,b,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-cell71,.as-bank72,.as-gap72,.as-tier73) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-cell71,.as-bank72,.as-gap72,.as-tier73) .kp{word-break:keep-all}
+/* —— 71 商业模式画布：一座敞开的玩具屋。一格一间，用 data-at 说是哪一格：partners 谁来帮忙、work 每天做什么、assets 靠什么做、value 客人图什么、care 怎么留住人、shops 在哪儿卖、buyers 卖给谁、cost 钱花在哪、income 钱从哪来；少写几格也行，剩下的自己铺满。h3 写格名，p 写一句（16 个字以内）；data-hot 是最要紧的一间（刷红）；data-fig 是屋里摆的东西：chair 一把椅子，或小人 red blue ivory pale wood dark，最多 3 个，只有通高的屋子摆得下；标题写在屋顶上 —— */
+.slide.as-key.as-canvased{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-canvased .as-title{left:960px;top:var(--y,262px);margin:0;transform:translateX(-50%);font-size:var(--f,78px);line-height:1.16;text-align:center;white-space:nowrap;z-index:5;color:#FFF6EC}.as-canvased .as-title span{display:block;width:auto}.as-canvased .as-title.one{display:flex;justify-content:center;gap:var(--sp,0)}.as-canvased .as-title.one span{flex:none;white-space:pre}
+.as-cell71 h3{font:600 var(--f,40px)/1.2 JoinerySerif,serif}.as-cell71 p{font:500 var(--f,30px)/1.36 JoinerySans,sans-serif;color:#4A3322}.as-cell71[data-c=red] :is(h3,p){color:#FFF6EC}.as-cell71[data-c=wood] p{color:#2B2623}
+/* —— 72 现在到目标还差什么：一座缺了几块板的木桥。.as-bank72 两个，第一个是现在、第二个是目标（h3 写叫什么，b 写数，p 写一句）；.as-gap72 是缺的板，1–5 块（h3 写缺什么，p 写怎么补），缺口自己排；标题写在桥洞里，第一行别太长，.as-lead 可以不写 —— */
+.slide.as-key.as-bridged{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-bridged .as-title{left:960px;top:var(--y,690px);margin:0;transform:translateX(-50%);font-size:var(--f,88px);line-height:1.22;text-align:center;white-space:nowrap;z-index:5;color:#2B2623}.as-bridged .as-title span{display:block;width:auto}.as-bridged .as-lead{left:960px;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:5;color:#4A3322}
+:is(.as-bank72,.as-gap72) :is(h3,b,p){transform:translateX(-50%);text-align:center}.as-bank72 h3{font:600 var(--f,34px)/1.25 JoinerySans,sans-serif;color:#14283C}.as-bank72 b{font:600 var(--f,88px)/1.15 JoinerySerif,serif;letter-spacing:-.01em;color:#14283C}.as-bank72 p{font:500 var(--f,30px)/1.34 JoinerySans,sans-serif;color:#14283C}
+.as-gap72 h3{font:600 var(--f,52px)/1.16 JoinerySerif,serif;color:#FFF6EC}.as-gap72 p{font:500 var(--f,30px)/1.32 JoinerySans,sans-serif;color:#FFF0E6}
+/* —— 73 金字塔：3–6 层，从塔尖往下写；h3 写这一层是什么（或多少），p 写一句；塔尖那一层地方小，h3 别超过 4 个字、p 别超过 6 个字；标题在右上角，.as-lead 可以不写 —— */
+.slide.as-key.as-tiered{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}
+.as-tiered .as-title{left:var(--x,1100px);top:var(--y,92px);margin:0;font-size:var(--f,84px);line-height:1.22;white-space:nowrap;z-index:5;color:#FFF6EC}.as-tiered .as-title span{display:block;width:fit-content}.as-tiered .as-lead{left:var(--x,1100px);width:var(--w,600px);white-space:normal;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere;z-index:5;color:#FFF0E6}
+.as-tier73 :is(h3,p){transform:translateX(-50%);text-align:center}.as-tier73 h3{font:600 var(--f,56px)/1.16 JoinerySerif,serif}.as-tier73 p{font:500 var(--f,32px)/1.3 JoinerySans,sans-serif;color:#4A3322}.as-tier73[data-c=blue] :is(h3,p){color:#14283C}.as-tier73[data-c=mid] p{color:#2B2623}.as-tier73[data-c=wal] :is(h3,p){color:#FFF6EC}
+
+/* 红蓝木作英文第 71–73 页 */
+/* 红蓝木作 2027-01-01：第 74–76 页新加（双钻、天平、思维导图），接着第 71–73 页往下写 */
+:is(.as-fold74,.as-pan75,.as-leaf76){display:contents}:is(.as-fold74,.as-pan75,.as-leaf76) :is(h3,b,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-fold74,.as-pan75,.as-leaf76) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-fold74,.as-pan75,.as-leaf76) .kp{word-break:keep-all}
+:is(.as-unfolded,.as-balanced,.as-branched) .as-title{left:960px;top:var(--y,74px);margin:0;transform:translateX(-50%);font-size:var(--f,84px);line-height:1.2;text-align:center;white-space:nowrap;z-index:5;color:#2B2623}:is(.as-unfolded,.as-balanced,.as-branched) .as-title span{display:block;width:auto}:is(.as-unfolded,.as-balanced,.as-branched) .as-title.one{display:flex;justify-content:center;gap:var(--sp,0)}:is(.as-unfolded,.as-balanced,.as-branched) .as-title.one span{flex:none;white-space:pre}
+:is(.as-unfolded,.as-balanced,.as-branched) .as-lead{left:960px;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:5}
+/* —— 74 双钻（先放开、再收拢，来两遍）：一副拉开的木衣架。.as-fold74 一段一个，写 4 段（两只菱形）或 6 段（三只）；单数段是放开，双数段是收拢；h3 写这一段做什么（4 个字以内），b 写一个数，p 写一句（8 个字以内）；标题两行，坐在两只菱形中间；.as-lead 在最下面，可以不写 —— */
+.slide.as-key.as-unfolded .as-lead{color:#6A5342}
+.as-fold74[data-d=l] :is(h3,b,p){transform:translateX(-100%);text-align:right}.as-fold74 h3{font:600 var(--f,44px)/1.25 JoinerySans,sans-serif}.as-fold74 b{font:600 var(--f,120px)/1.08 JoinerySerif,serif;letter-spacing:-.01em}.as-fold74 p{font:500 var(--f,32px)/1.3 JoinerySans,sans-serif;color:#4A3322}.as-fold74[data-c=blue] :is(h3,b,p){color:#14283C}.as-fold74[data-c=red] :is(h3,b){color:#FFF6EC}.as-fold74[data-c=red] p{color:#FFF0E6}
+/* —— 75 两边称一称：一架木天平。.as-pan75 两个，左边一个、右边一个：h3 写这边叫什么（刻在盘子上），下面每条理由写一个 p，1–5 条，data-w 是这条有多重：1 轻、2 中、3 重；哪边加起来重，就自己往哪边沉、自己刷成红色；标题写在天平上面，最好一行 —— */
+.slide.as-key.as-balanced{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-pan75 :is(h3,p){transform:translateX(-50%);text-align:center}.as-pan75 h3{font:600 var(--f,50px)/1.16 JoinerySerif,serif}.as-pan75 p{font:600 var(--f,38px)/1.22 JoinerySans,sans-serif}.as-pan75[data-c=red] p{color:#FFF6EC}
+/* —— 76 从一个词想开去（思维导图）：树桩上长出来的树枝。标题写在树桩上，两行、每行 7 个字以内；.as-leaf76 一片叶子一个想法，4–8 片，左边先写、从上到下，再写右边；h3 写想法（4 个字以内），p 写一句（8 个字以内）；data-hot 是要强调的那一片（刷红） —— */
+.slide.as-key.as-branched{--as-paper:#EADFCE;background:var(--as-paper)}.as-branched .as-lead{font-size:27px;line-height:1.4;color:#5A3C22}
+.as-leaf76 :is(h3,p){transform:translateX(-50%);text-align:center}.as-leaf76 h3{font:600 var(--f,52px)/1.14 JoinerySerif,serif}.as-leaf76 p{font:500 var(--f,30px)/1.28 JoinerySans,sans-serif;color:#4A3322}.as-leaf76[data-c=blue] :is(h3,p){color:#14283C}.as-leaf76[data-c=red] :is(h3,p){color:#FFF6EC}
+
+/* 红蓝木作英文第 74–76 页 */
+/* 红蓝木作 2027-01-01：第 77–80 页新加（大木箭、弯木条、靶子、写字板），接着第 74–76 页往下写 */
+:is(.as-link77,.as-goal77,.as-dip78,.as-kr79,.as-note80){display:contents}:is(.as-link77,.as-goal77,.as-dip78,.as-kr79) :is(h3,b,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-link77,.as-goal77,.as-dip78,.as-kr79) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-link77,.as-dip78,.as-kr79) .kp{word-break:keep-all}
+:is(.as-linked,.as-aimed) .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;z-index:5}:is(.as-linked,.as-aimed) .as-title span{width:fit-content}:is(.as-linked,.as-aimed) .as-lead{z-index:5}
+/* —— 77 一环接一环，哪一环最赚（价值链）：一支大木箭，锯成 4–7 段，从左下往右上。.as-link77 一段一个：h3 写环节（4 个字以内），b 写这一环的数，p 写一句（12 个字以内，写在这一段下面）；数越大，那段木头越厚，最大的自动刷红（想换一段就写 data-hot）；.as-goal77 写在箭头上：h3 一句、b 是总数（各段加起来，改了会自己跟着变）；整页写在 .as-stage79 的 data-sum 里的是现在的总数 —— */
+.slide.as-key.as-linked{--as-paper:#F4EDE6;background:var(--as-paper)}
+:is(.as-link77,.as-goal77) :is(h3,b,p){transform:translateX(-50%);text-align:center}:is(.as-link77,.as-goal77) h3{font:600 var(--f,36px)/1.2 JoinerySans,sans-serif}:is(.as-link77,.as-goal77) b{font:600 var(--f,76px)/1.04 JoinerySerif,serif;letter-spacing:-.01em}.as-link77 p{font:400 var(--f,30px)/1.36 JoinerySans,sans-serif;color:#4A3A30}.as-link77[data-c=red] :is(h3,b){color:#FFF6EC}.as-link77[data-c=blue] :is(h3,b){color:#14283C}.as-goal77 :is(h3,b){color:#FFF6EC}
+/* —— 78 两头高、中间低（微笑曲线）：一根弯木条，3–7 处。.as-dip78 一处一个，从左到右：b 写数（数越大，那里翘得越高），h3 写那是什么（7 个字以内）；data-hot 是要强调的（红木钉，可以写两处；不写就是最大的那个）；标题坐在木条弯出来的怀里，两行，.as-lead 可以不写 —— */
+.slide.as-key.as-smiled{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-smiled .as-title{left:960px;top:var(--y,260px);margin:0;transform:translateX(-50%);font-size:var(--f,104px);line-height:1.22;text-align:center;white-space:nowrap;z-index:5;color:#2B2623}.as-smiled .as-title span{display:block;width:auto}.as-smiled .as-lead{left:960px;transform:translateX(-50%);text-align:center;white-space:nowrap;z-index:5;color:#14283C}
+.as-dip78 :is(h3,b){transform:translateX(-50%);text-align:center}.as-dip78 b{font:600 var(--f,84px)/1.06 JoinerySerif,serif;letter-spacing:-.01em;color:#14283C}.as-dip78 h3{font:500 var(--f,36px)/1.24 JoinerySans,sans-serif;color:#14283C}.as-dip78.hot b{color:#C22A10}
+/* —— 79 一个目标、几个关键结果（OKR）：标题写目标；.as-kr79 一条一个，1–5 条：b 写做到了百分之几（箭就扎在离红心多近的地方，100% 正中红心），h3 写那一条（一句话），p 可以再补一句；两个 <i></i> 是号码，空着就行，程序自己填 —— */
+.slide.as-key.as-aimed{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-aimed .as-title{color:#FFF6EC}.as-aimed .as-lead{color:#FFF0E6}
+.as-kr79 h3{font:600 var(--f,42px)/1.26 JoinerySans,sans-serif;color:#FFF6EC}.as-kr79 b{font:600 var(--f,88px)/1.12 JoinerySerif,serif;letter-spacing:-.01em;color:#FFF6EC}.as-kr79 p{font:400 var(--f,30px)/1.34 JoinerySans,sans-serif;color:#FFF0E6}.as-kr79 i{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translate(-50%,-50%);font:600 32px/1 JoinerySans,sans-serif;font-style:normal;color:#2B2623;z-index:5;white-space:nowrap}.as-kr79 i.on{font-size:29px}
+/* —— 80 一段长文：写字板夹着一张信纸。标题在纸的最上面，一行；.as-note80 里一段一个 p，一共 260 个字以内（字多自己缩小）；.as-sign80 是落款，可以不写 —— */
+.slide.as-key.as-noted{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-noted .as-title{left:var(--x,526px);top:var(--y,246px);margin:0;font-size:var(--f,68px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-noted .as-title span{display:block;width:fit-content}.as-noted .as-title.one{display:flex;gap:var(--sp,0)}.as-noted .as-title.one span{flex:none;white-space:pre}
+.as-note80 p{position:absolute;left:var(--x);top:var(--y);width:var(--w);margin:0;text-align:left;font:400 var(--f,38px)/1.78 JoinerySans,sans-serif;color:#2B2623;z-index:4}.as-sign80{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-100%);font:600 var(--f,34px)/1.4 JoinerySerif,serif;color:#2B2623;white-space:nowrap;z-index:4}
+/* 红蓝木作 2027-01-01：第 81–84 页新加（木屏风、红铅笔圈字、大木头人、墙上的小木窗），接着第 77–80 页往下写 */
+:is(.as-leaf81,.as-fact83,.as-pane84){display:contents}:is(.as-leaf81,.as-fact83,.as-pane84) :is(h3,b,p,small){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-leaf81,.as-fact83,.as-pane84) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-leaf81,.as-fact83,.as-pane84) .kp{word-break:keep-all}
+/* —— 81 几位客户的话：一扇木屏风站满整页。最左边红的那扇写标题（两行，一行 5 个字以内）；.as-leaf81 一扇一段，2–4 段：p 写原话（一句，40 个字以内），h3 写名字，small 写是什么人 —— */
+.slide.as-key.as-folded{--as-paper:#9DBFE0;--as-sub:#FFF0E6;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-folded .as-title{left:var(--x);top:var(--y);margin:0;font-size:var(--f,76px);line-height:1.3;white-space:nowrap;z-index:5;color:#FFF6EC}.as-folded .as-title span{display:block;width:fit-content}.as-folded .as-lead{left:var(--x);top:var(--y);width:var(--w);margin:0;font-size:30px;line-height:1.5;z-index:5;color:#FFF0E6}
+.as-leaf81 p{font:600 var(--f,54px)/1.46 JoinerySerif,serif}.as-leaf81 h3{font:600 var(--f,36px)/1.3 JoinerySans,sans-serif}.as-leaf81 small{font:400 var(--f,28px)/1.4 JoinerySans,sans-serif;color:#4A3A30}
+/* —— 82 把原话里的重点圈出来：那句话就是标题，一行一个 span，2–4 行，一行 10 个字以内；要圈的几个字包在 <mark> 里，1–3 处，红圈自己跟着字走；.as-by82 写谁说的，可以不写 —— */
+.slide.as-key.as-circled{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-circled .as-title{left:var(--x,112px);top:var(--y,110px);margin:0;font-size:var(--f,188px);line-height:1.4;letter-spacing:0!important;/* 红圈的位置是按字宽算的，别加字距 */white-space:nowrap;z-index:5;color:#2B2623}.as-circled .as-title span{display:block;width:fit-content}.as-circled .as-title mark{background:none;color:inherit;padding:0}
+.as-by82{position:absolute;left:var(--x);top:var(--y);margin:0;font:400 var(--f,38px)/1.4 JoinerySans,sans-serif;color:#4A3A30;white-space:nowrap;z-index:4}
+/* 画圈的时候铅笔在字的上面，画完放回原来的次序 */.as-pen82:has(canvas){z-index:6;pointer-events:none}
+/* —— 83 介绍一个人：一个大木头人从上到下占满右半页。标题写名字和做什么；.as-lead 一句话；.as-fact83 一个数一个，0–4 个：b 写数，h3 写那是什么（16 个字以内）。data-who="0–7" 换一个人：0 短发 1 丸子头 2 毛线帽围裙 3 齐耳短发 4 草帽 5 卷发 6 白发红围巾 7 贝雷帽 —— */
+.slide.as-key.as-known{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}
+.as-known .as-title{top:84px;margin-left:-6px;font-size:var(--f,128px);line-height:1.22;white-space:nowrap;z-index:5;color:#FFF6EC}.as-known .as-title span{display:block;width:fit-content}.as-known .as-lead.kp{word-break:keep-all}.as-known .as-lead{z-index:5;width:820px;color:#FFF0E6;text-wrap:balance}
+.as-fact83 b{font:600 var(--f,104px)/1.04 JoinerySerif,serif;letter-spacing:-.01em;color:#FFF6EC}.as-fact83 h3{font:500 var(--f,32px)/1.4 JoinerySans,sans-serif;color:#FFF0E6}
+/* —— 84 常见问题：整页一面木墙，墙上 3–6 扇大小不一的小木窗。.as-pane84 一扇一个：h3 写问题（12 个字以内），p 写回答（30 个字以内）；标题两行，一行正好写在一块墙板上 —— */
+.slide.as-key.as-housed{--as-paper:#9DBFE0;background:#9DBFE0}
+.as-housed .as-title{left:112px;top:120px;margin:0;font-size:var(--f,84px);line-height:120px;white-space:nowrap;z-index:5;color:#14283C}.as-housed .as-title span{display:block;width:fit-content}
+.as-pane84 h3{font:600 var(--f,36px)/1.28 JoinerySans,sans-serif}.as-pane84 p{font:400 var(--f,30px)/1.46 JoinerySans,sans-serif;color:#4A3A30}
+/* 红蓝木作 2027-01-01：第 85–88 页新加（燕尾大字、木篱笆、小摊、木格窗），接着第 81–84 页往下写 */
+:is(.as-half85,.as-slat86,.as-plan87){display:contents}:is(.as-half85,.as-slat86,.as-plan87) :is(h3,b,p,small),.as-row88 p{position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-slat86,.as-plan87) .wrap,.as-row88 .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-slat86,.as-plan87) .kp,.as-row88 .kp{word-break:keep-all}
+/* —— 85 讲清一个词：一蓝一红两大块木头，燕尾扣在一起，各写半个词。.as-half85 两个，先左后右：b 写大字（1–3 个汉字，或一个英文词），small 写读音或一个小注，可以不写；标题在左下角写一句结论，.as-lead 在右下角把这个词讲明白（60 个字以内） —— */
+.slide.as-key.as-defined{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-defined .as-title{left:112px;top:var(--y,770px);margin:0;font-size:var(--f,78px);line-height:1.3;white-space:nowrap;z-index:5;color:#2B2623}.as-defined .as-title span{display:block;width:fit-content}.as-defined .as-lead{left:1010px;top:var(--y,786px);width:798px;margin:0;font-size:var(--f,34px);line-height:1.6;color:#4A3A30;z-index:5;text-wrap:pretty}
+.as-half85 :is(b,small){transform:translateX(-50%);text-align:center}.as-half85 b{font:600 var(--f,330px)/1.1 JoinerySerif,serif;color:#14283C}.as-half85 b:lang(zh){line-height:1.4}.as-half85 small{font:500 var(--f,38px)/1.3 JoinerySans,sans-serif;color:#14283C}.as-half85.red :is(b,small){color:#FFF6EC}
+/* —— 86 几条约定：木篱笆从页面底下长上来，越往右越高。.as-slat86 一根一条，3–6 条：h3 写约定（10 个字以内），p 补一句（16 个字以内，可以不写）；号码程序自己填在 <i></i> 里 —— */
+.slide.as-key.as-fenced{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-fenced .as-lead{color:#FFF0E6;z-index:5}
+.as-fenced .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#FFF6EC}.as-fenced .as-title span{display:block;width:fit-content}
+.as-slat86 i{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font:600 34px/1 JoinerySans,sans-serif;font-style:normal;color:#FFF6EC;z-index:5}.as-slat86.blue i{color:#2B2623}.as-slat86 h3{font:600 var(--f,46px)/1.3 JoinerySans,sans-serif}.as-slat86 p{font:400 var(--f,30px)/1.5 JoinerySans,sans-serif;color:#4A3A30}.as-slat86.blue :is(h3,p){color:#14283C}
+/* —— 87 价格方案：2–4 个木头小摊，一个摊一个方案。.as-plan87：h3 写方案名，b 写价格，p 写里面有什么（一行一个 p，1–3 行，一行 12 个字以内）；data-hot 是推荐的那个，更大、站得更靠前、红棚子；标题在最上面正中，一行 —— */
+.slide.as-key.as-priced{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-priced .as-title{left:960px;top:var(--y,58px);margin:0;transform:translateX(-50%);font-size:var(--f,92px);line-height:1.24;white-space:nowrap;text-align:center;z-index:5;color:#2B2623}.as-priced .as-title.one{display:flex;gap:var(--sp,0)}.as-priced .as-title span{display:block;flex:none;white-space:pre}
+.as-plan87 :is(h3,b,p){transform:translateX(-50%);text-align:center}.as-plan87 h3{font:600 var(--f,38px)/1.3 JoinerySans,sans-serif}.as-plan87 b{font:600 var(--f,92px)/1.1 JoinerySerif,serif;letter-spacing:-.01em}.as-plan87 p{font:400 var(--f,28px)/1.5 JoinerySans,sans-serif;color:#4A3A30}.as-plan87[data-hot] b{color:#C22A10}
+/* —— 88 一张普通表格：一扇大木格窗就是整页。标题写在最上面那格；.as-row88 一行一个，里面一格一个 p，2–6 格；第一行是表头，下面 3–7 行；data-hot 是要强调的那一行 —— */
+.slide.as-key.as-tabled{--as-paper:#EADFCE;background:var(--as-paper)}
+.as-tabled .as-title{left:var(--x,150px);top:var(--y,110px);margin:0;font-size:var(--f,78px);line-height:1.24;white-space:nowrap;z-index:5;color:#FFF6EC}.as-tabled .as-title.one{display:flex;gap:var(--sp,0)}.as-tabled .as-title span{display:block;flex:none;white-space:pre}.as-tabled .as-lead{left:var(--x);top:var(--y);margin:0;transform:translate(-100%,-50%);font-size:30px;white-space:nowrap;color:#FFF0E6;z-index:5}
+.as-row88{display:contents}.as-row88 p{transform:translateY(-50%);font:500 var(--f,38px)/1.3 JoinerySans,sans-serif}.as-row88.head p{font-weight:600;color:#14283C}.as-row88[data-hot] p{color:#C22A10;font-weight:600}
+/* 红蓝木作 2027-01-01：第 89–92 页新加（工具墙、拆散的台灯、三面图、几把椅子站一排），接着第 85–88 页往下写 */
+:is(.as-tool89,.as-bit90,.as-dim91,.as-note91,.as-model92){display:contents}:is(.as-tool89,.as-bit90,.as-dim91,.as-note91,.as-model92) :is(h3,b,p,small){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-tool89,.as-bit90,.as-note91,.as-model92) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-tool89,.as-bit90,.as-note91,.as-model92) .kp{word-break:keep-all}
+/* —— 89 物料、工具清单：一面工具墙，每样挂在自己的白影子里。.as-tool89 一个一样，5–12 样：data-tool 选工具（mallet 木槌 saw 锯子 square 角尺 brush 刷子 pencil 铅笔 plane 刨子 chisel 凿子 clamp 木夹 sand 砂纸块 tape 卷尺 ruler 木尺 drill 手摇钻），h3 写名字（6 个字以内），p 写一句用处或数量（8 个字以内，可以不写）；data-out 表示这一样被拿走了，墙上只剩白影子 —— */
+.slide.as-key.as-tooled{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-tooled .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-tooled .as-title span{display:block;width:fit-content}.as-tooled .as-lead{color:#14283C;z-index:5}
+.as-tool89 :is(h3,p){transform:translateX(-50%);text-align:center}.as-tool89 h3{font:600 var(--f,34px)/1.3 JoinerySans,sans-serif}.as-tool89 p{font:500 var(--f,27px)/1.4 JoinerySans,sans-serif;color:#14283C}.as-tool89[data-out] p{color:#A81F08;font-weight:600}
+/* —— 90 拆开讲一件产品：一盏木台灯沿着斜线拆散，从左下到右上。.as-bit90 一块一个，3–7 块：data-part 选零件（base 底座 stem 灯杆 ball 圆球 ring 木环 cup 托碗 bulb 灯泡 shade 灯罩），h3 写名字，p 写一句（12 个字以内，可以不写） —— */
+.slide.as-key.as-apart{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}.as-apart .as-lead{color:#FFF0E6;z-index:5}
+.as-apart .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#FFF6EC}.as-apart .as-title span{display:block;width:fit-content}
+.as-bit90 h3{font:600 var(--f,34px)/1.3 JoinerySans,sans-serif;color:#FFF6EC}.as-bit90 p{font:400 var(--f,26px)/1.4 JoinerySans,sans-serif;color:#FFF0E6}
+/* —— 91 尺寸规格：一张图纸，椅子的正面、侧面、从上往下看各一幅。.as-dim91 一个尺寸一个，3–8 个：data-at 选量哪里（h 总高 w 总宽 sh 坐高 bh 靠背高 d 总深 ah 扶手高 sw 坐板宽 sd 坐板深），b 写数字，small 写名字；.as-note91 是右下角图签里的小格，2–4 格：small 写名目，b 写内容 —— */
+.slide.as-key.as-drafted{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-drafted .as-title{left:var(--x,960px);top:var(--y,660px);margin:0;font-size:var(--f,72px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-drafted .as-title span{display:block;width:fit-content}.as-drafted .as-lead{left:var(--x,960px);top:var(--y,850px);margin:0;font-size:28px;white-space:nowrap;color:#4A3A30;z-index:5}
+.as-dim91 b{font:600 var(--f,44px)/1.1 JoinerySerif,serif;color:#C22A10}.as-dim91 small{font:500 var(--f,26px)/1.2 JoinerySans,sans-serif;color:#14283C}.as-dim91 :is(b,small){transform:translate(-50%,-50%)}
+.as-note91 small{font:500 var(--f,24px)/1.2 JoinerySans,sans-serif;color:#4A3A30}.as-note91 b{font:600 var(--f,34px)/1.3 JoinerySans,sans-serif;color:#14283C}
+/* —— 92 新旧款对比：几把椅子站成一排，规格写在脚下。.as-model92 一把一个，2–4 把：data-chair 选颜色（a 原木 b 奶白 c 红靠背蓝坐板 d 蓝靠背红坐板），h3 写是哪一款，p 一行一个特点（1–3 行，一行 12 个字以内）；data-hot 是现在这一款，更大、字是红的 —— */
+.slide.as-key.as-lined{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-lined .as-title{top:72px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-lined .as-title.one{display:flex;gap:var(--sp,0)}.as-lined .as-title span{display:block;flex:none;white-space:pre}.as-lined .as-title:not(.one) span{width:fit-content}
+.as-model92 h3{font:600 var(--f,46px)/1.25 JoinerySerif,serif}.as-model92[data-hot] h3{color:#C22A10}.as-model92 p{font:400 var(--f,31px)/1.45 JoinerySans,sans-serif;color:#4A3A30}
+/* 红蓝木作 2027-01-01：第 93–96 页新加（高低展台、刨花、木珠沙漏、叠叠木），接着第 89–92 页往下写 */
+:is(.as-toy93,.as-pull96){display:contents}:is(.as-toy93,.as-pull96) :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-toy93,.as-pull96) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-toy93,.as-pull96) .kp{word-break:keep-all}
+/* —— 93 作品墙：木头小玩意站在高高低低的展台上。.as-toy93 一件一个，3–6 件：data-toy 选哪样（top 陀螺 pot 笔筒 whale 鲸鱼 bird 小鸟 mush 蘑菇 duck 小鸭），h3 写名字，p 写一句（8 个字以内，可以不写）；data-hot 是主角，台子最高、东西最大 —— */
+.slide.as-key.as-shown{--as-paper:#F4EDE6;background:var(--as-paper)}.as-shown .as-lead{z-index:5}
+.as-shown .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-shown .as-title span{display:block;width:fit-content}
+.as-toy93 :is(h3,p){transform:translateX(-50%);text-align:center}.as-toy93 h3{font:600 var(--f,40px)/1.3 JoinerySans,sans-serif}.as-toy93 p{font:400 var(--f,29px)/1.45 JoinerySans,sans-serif;color:#4A3A30}.as-toy93.blue :is(h3,p){color:#14283C}.as-toy93[data-hot] :is(h3,p){color:#FFF6EC}
+/* —— 94 整页大字（第二种）：木刨子推出一条长长的刨花，绕过整页。标题就是那句大字，1–3 行，写在刨花中间；.as-lead 写一句小字，可以不写 —— */
+.slide.as-key.as-shaved{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}
+.as-shaved .as-title{left:912px;top:var(--y,260px);margin:0;transform:translateX(-50%);font-size:var(--f,118px);line-height:1.28;white-space:nowrap;text-align:center;z-index:5;color:#FFF6EC}.as-shaved .as-title span{display:block;width:fit-content;margin:0 auto}.as-shaved .as-lead{left:912px;top:var(--y,620px);margin:0;transform:translateX(-50%);font-size:var(--f,36px);white-space:nowrap;text-align:center;color:#FFF0E6;z-index:5}
+/* —— 95 倒计时：一只木沙漏站在正中，里面装的是木珠，一颗就是一天。.as-left95：b 写还剩几（1–3 位整数），small 写单位；data-all 写一共多少（不超过 120），上面剩下的木珠、下面漏完的木珠自己算；右边是标题和说明 —— */
+.slide.as-key.as-dwindled{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-dwindled .as-title{left:1268px;top:var(--y,400px);margin:0;font-size:var(--f,88px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-dwindled .as-title span{display:block;width:fit-content}.as-dwindled .as-lead{left:1272px;top:var(--y,640px);width:536px;margin:0;font-size:var(--f,34px);line-height:1.5;color:#14283C;z-index:5;text-wrap:balance}
+.as-left95{display:contents}.as-left95 :is(b,small){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4}.as-left95 b{font:600 var(--f,360px)/1.4 JoinerySerif,serif;letter-spacing:-.02em;color:#C22A10}.as-left95 small{font:600 var(--f,72px)/1.2 JoinerySerif,serif;color:#2B2623}
+/* —— 96 风险：一座叠叠木塔，往右抽出来的红木块就是风险。.as-pull96 一块一条，2–5 条：h3 写风险（12 个字以内），p 写怎么办（20 个字以内，可以不写）；标题在右上角 —— */
+.slide.as-key.as-risky{--as-paper:#F4EDE6;background:var(--as-paper)}
+.as-risky .as-title{left:var(--x,800px);top:84px;margin:0;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-risky .as-title span{display:block;width:fit-content}.as-risky .as-lead{left:var(--x,800px);margin:0;z-index:5}
+.as-pull96 h3{font:600 var(--f,42px)/1.25 JoinerySans,sans-serif;color:#FFF6EC}.as-pull96 p{font:400 var(--f,28px)/1.35 JoinerySans,sans-serif;color:#FFF0E6}
+/* 红蓝木作 2027-01-01：第 97–100 页新加（木望远镜、弯木问号、木印章二维码、装箱寄出），接着第 93–96 页往下写 */
+:is(.as-tube97,.as-q98,.as-info99,.as-label100){display:contents}:is(.as-tube97,.as-q98,.as-info99,.as-label100) :is(h3,p){position:absolute;left:var(--x);top:var(--y);margin:0;white-space:nowrap;z-index:4;color:#2B2623}:is(.as-tube97,.as-q98,.as-info99,.as-label100) .wrap{width:var(--w);white-space:normal;text-wrap:balance}:is(.as-tube97,.as-q98,.as-info99,.as-label100) .kp{word-break:keep-all}
+/* —— 97 近期、中期、远期：一支木望远镜，一节比一节粗。.as-tube97 一节一段，2–4 段，由近到远：h3 写时间（6 个字以内），p 写要做成什么（10 个字以内）；data-hot 是红色那节，不写就是最后一节 —— */
+.slide.as-key.as-scoped{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}.as-scoped .as-lead{z-index:5}
+.as-scoped .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-scoped .as-title span{display:block;width:fit-content}
+.as-tube97 :is(h3,p){transform:translateX(-50%);text-align:center}.as-tube97 h3{font:600 var(--f,48px)/1.3 JoinerySerif,serif}.as-tube97 p{font:400 var(--f,32px)/1.4 JoinerySans,sans-serif}.as-tube97.red :is(h3,p){color:#FFF6EC}
+/* —— 98 向全场提问：一根弯木做成的大问号占左半页。.as-q98 一个问题一个，1–3 个：只写 h3，一句话问完（24 个字以内） —— */
+.slide.as-key.as-asked{--as-paper:#DF4125;--as-sub:#FFF0E6;background:var(--as-paper)}
+.as-asked .as-title{left:900px;top:84px;margin:0;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#FFF6EC}.as-asked .as-title span{display:block;width:fit-content}.as-asked .as-lead{left:904px;margin:0;color:#FFF0E6;z-index:5}
+.as-q98 h3{font:600 var(--f,48px)/1.4 JoinerySans,sans-serif;color:#FFF6EC}
+/* —— 99 联系方式和二维码：木印章在纸上盖出一个码。.as-code99 是码的图（换成自己的，正方形，白底黑码），.as-under99 写码底下那句；.as-info99 一条一个，0–4 条：h3 写名目（4 个字以内），p 写内容 —— */
+.slide.as-key.as-stamped{--as-paper:#F4EDE6;background:var(--as-paper)}.as-stamped .as-lead{z-index:5}.as-stage79 img.as-code99{display:none!important}
+.as-stamped .as-title{top:84px;margin-left:-5px;font-size:var(--f,92px);line-height:1.24;white-space:nowrap;z-index:5;color:#2B2623}.as-stamped .as-title span{display:block;width:fit-content}
+.as-info99 h3{font:600 var(--f,30px)/1.4 JoinerySans,sans-serif;color:#B3260F}.as-info99 p{font:400 var(--f,36px)/1.4 JoinerySans,sans-serif}.as-under99{position:absolute;left:var(--x);top:var(--y);margin:0;transform:translateX(-50%);white-space:nowrap;text-align:center;z-index:4;font:600 var(--f,34px)/1.4 JoinerySans,sans-serif;color:#2B2623}
+/* —— 100 寄出去：木箱装好了零件，正面一块标签。标题在上面居中，1 行最好；.as-label100：h3 写收件人（12 个字以内），p 写一句交代（20 个字以内，可以不写） —— */
+.slide.as-key.as-sent{--as-paper:#9DBFE0;--as-sub:#14283C;background:linear-gradient(168deg,#A9C8E6 0%,#9BBDDE 52%,#8FB3D6 100%)}
+.as-sent .as-title{left:960px;top:var(--y,76px);margin:0;transform:translateX(-50%);font-size:var(--f,96px);line-height:1.24;white-space:nowrap;text-align:center;z-index:5;color:#2B2623}.as-sent .as-title span{display:block;width:fit-content;margin:0 auto}.as-sent .as-lead{left:960px;top:var(--y,210px);margin:0;transform:translateX(-50%);white-space:nowrap;text-align:center;z-index:5}
+.as-label100 :is(h3,p){transform:translateX(-50%);text-align:center}.as-label100 h3{font:600 var(--f,56px)/1.35 JoinerySerif,serif;color:#B3260F}.as-label100 p{font:400 var(--f,32px)/1.4 JoinerySans,sans-serif}
+[data-artwork-id=own]::before{content:"";position:absolute;left:50%;bottom:calc(var(--ob,0px) + var(--ow,0px)*.05);width:calc(var(--ow,0px)*1.02);height:calc(var(--ow,0px)*.13);transform:translate(-47%,50%);background:radial-gradient(50% 50%,rgba(92,58,34,.36),rgba(92,58,34,.17) 52%,rgba(92,58,34,0))}[data-artwork-id=own] img{position:relative}
+.as-gap{font-size:max(28px,calc(30px*var(--k,1)))}.as-gap.side.over{transform:translate(-50%,-50%);text-align:center}
+.as-name{font-size:max(30px,calc(28px/var(--z)))}.as-key-label{font-size:max(28px,calc(28px/var(--z)))}
+.as-table{--top-wal:url(data:image/webp;base64,@@zx:b64:source/media/top_wal.webp@@)}.as-tops .wal{background-image:var(--top-wal)}.as-share[data-m=wal]{color:#FFF6EC}.as-share.bare em{display:none}.as-list .wal>i{background-image:url(data:image/webp;base64,@@zx:b64:source/media/chip_wal.webp@@)}
+.as-stage79 img.as-own{display:none!important}
+.as-framed .as-lead{white-space:normal;max-width:var(--lw38,582px);text-wrap:balance}

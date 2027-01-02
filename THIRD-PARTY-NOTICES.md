@@ -12,10 +12,10 @@ No font has been subset, so new text can use any character the original font con
 |---|---|---|---|
 | Instrument Sans | SIL OFL 1.1 | Warm, Indigo (player buttons) | Copyright 2022 The Instrument Sans Project Authors; a static subset renamed "Warm Sans" for the PPTX of Warm |
 | DM Mono | SIL OFL 1.1 | Warm, Pinboard | Copyright 2020 The DM Mono Project Authors |
-| Noto Sans SC | SIL OFL 1.1 | Steel (symbols only), Pinboard, Assembly | Copyright 2014-2021 Adobe; converted to WOFF2 |
+| Noto Sans SC | SIL OFL 1.1 | Steel (symbols only), Pinboard, Joinery | Copyright 2014-2021 Adobe; converted to WOFF2 |
 | Glow Sans SC Extended (未来荧黑) | SIL OFL 1.1 | Steel | Copyright 2020 Celestial Phineas; a subset converted to WOFF2 |
 | D-DIN | SIL OFL 1.1 | Steel (Latin letters and figures) | Copyright 2017 Datto Inc.; a subset renamed "SteelDin" |
-| Noto Serif SC | SIL OFL 1.1 | Assembly | Copyright 2012 Google Inc.; converted to WOFF2 |
+| Noto Serif SC | SIL OFL 1.1 | Joinery | Copyright 2012 Google Inc.; converted to WOFF2. Joinery also has subsets of Noto Serif SC and Noto Sans SC renamed "Joinery Serif", "Joinery Serif Strong", "Joinery Serif Num", "Joinery Sans" and "Joinery Sans Semi", with " SC" added in Chinese decks (WOFF) for the PPTX — see `joinery/licenses/PPTX-fonts.txt` |
 | Caveat | SIL OFL 1.1 | Warm | Copyright 2014 The Caveat Project Authors; three static subsets renamed "Warm Hand", "Warm Hand Medium" and "Warm Hand Semi" for the PPTX |
 | Special Elite | Apache License 2.0 | Warm | Original TTF from Google Fonts; a subset renamed "Warm Type" for the PPTX |
 | LXGW WenKai GB | SIL OFL 1.1 | Warm (Chinese template) | Copyright 2022-2026 LXGW; converted to WOFF2 with a changed internal family name so it carries no Reserved Font Name; a subset renamed "Warm Kai" for the PPTX — see `warm/licenses/FONTS-NOTICE.txt` |
@@ -31,7 +31,7 @@ No font has been subset, so new text can use any character the original font con
 | Library | Licence | Used by | Purpose |
 |---|---|---|---|
 | [pdf-lib](https://github.com/Hopding/pdf-lib) | MIT, Copyright (c) 2019 Andrew Dillon | all themes | assembling the downloaded PDF |
-| [html-to-image](https://github.com/bubkoo/html-to-image) | MIT, Copyright (c) 2017-2025 W.Y. | Steel, Warm, Pinboard, Assembly, Indigo | rendering each slide for the PDF |
+| [html-to-image](https://github.com/bubkoo/html-to-image) | MIT, Copyright (c) 2017-2025 W.Y. | Steel, Warm, Pinboard, Joinery, Indigo | rendering each slide for the PDF |
 
 ## Photos
 

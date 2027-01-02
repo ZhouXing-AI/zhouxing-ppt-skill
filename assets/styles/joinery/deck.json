@@ -1,0 +1,21 @@
+{
+  "title": "Evolution begins with reassembly",
+  "subtitle": "",
+  "download_name": "Evolution begins with reassembly.html",
+  "style": "joinery",
+  "lang": "en",
+  "fonts": [
+    {
+      "family": "JoinerySerif",
+      "weight": "200 900",
+      "style": "normal",
+      "file": "fonts/JoinerySerif.woff2"
+    },
+    {
+      "family": "JoinerySans",
+      "weight": "100 900",
+      "style": "normal",
+      "file": "fonts/JoinerySans.woff2"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Fonts embedded in the PPTX
+(JoinerySerif.woff, JoinerySerifStrong.woff, JoinerySans.woff, JoinerySansSemi.woff; English decks also JoinerySerifNum.woff)
+--------------------------------------------------------------------------------------
+These are modified versions made for "Download PPTX": converted to static TrueType outlines, reduced to
+fewer characters, given one set of line-height values, and renamed. They keep the original copyright and
+licence texts in their name tables and stay under the SIL Open Font License 1.1.
+
+Joinery Serif, Joinery Serif Num       from Noto Serif SC, semibold (see NotoSerifSC-OFL.txt)
+Joinery Serif Strong                   from Noto Serif SC, bold (see NotoSerifSC-OFL.txt)
+Joinery Sans                           from Noto Sans SC, regular (see NotoSansSC-OFL.txt)
+Joinery Sans Semi                      from Noto Sans SC, semibold (see NotoSansSC-OFL.txt)
+
+English decks carry 282 characters (Latin letters, figures, signs); Chinese decks carry 9,949 and their
+fonts end in "SC" (Joinery Serif SC, Joinery Serif Strong SC, Joinery Sans SC, Joinery Sans Semi SC). The two sets must not share
+names: WPS remembers embedded fonts by name, so an English deck opened first would take the characters
+away from a Chinese one. "Joinery Serif Num" has the narrow figures that a browser shows after a minus sign.
+None of the new names contains a Reserved Font Name.

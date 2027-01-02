@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.4.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
+**v1.5.0** · Six carefully crafted presentation themes that let an AI agent build editable, offline HTML presentations in English or Chinese, with PDF download.
 
 <picture>
   <source type="image/heic" srcset="assets/readme/en/motion.webp">
@@ -19,11 +19,11 @@
 - **Works with common agents**: a standard skill (`SKILL.md`) that any agent able to read skills and run Python can use, for example:
   - Global: Claude Code, Codex, Antigravity, Cursor (now Grok Build), GitHub Copilot, OpenClaw, Manus
   - China: 豆包工作 (Doubao), WorkBuddy, DeepSeek Harness, Trae, Kimi, Zhipu AutoClaw, MiniMax Code, Qoder, CodeBuddy
-- **Six themes**: Indigo, Steel, Warm, Overprint, Assembly and Pinboard
-- **100 sample pages in one theme**: Indigo, Steel and Warm already have all 100; Overprint, Assembly and Pinboard have 30 each for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
-- **30 original illustrations in each of four themes** (SVG), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Indigo and Steel need none: cloth and steel are the picture, drawn from your numbers
-- **Indigo, Steel and Warm download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts and Warm has 6, and they follow when you change a number; all three keep their entrance animations; fonts are embedded; all checked in WPS for Mac
-- **Takes pictures your agent draws** (Indigo, Steel and Warm): the guides have prompts ready to copy; write the file name and the white background is removed for you
+- **Six themes**: Indigo, Steel, Warm, Overprint, Joinery and Pinboard
+- **100 sample pages in one theme**: Indigo, Steel, Warm and Joinery already have all 100; Overprint and Pinboard have 30 each for now and will grow to 100. Covers, statements, processes, comparisons and many chart types (bar, line, donut, Sankey, funnel, waterfall, radar, box plot, heat map …). The agent picks a layout for each page's content.
+- **30 original illustrations in each of three themes** (SVG), swappable while presenting (in Warm the agent picks them to fit your content, so there is no swap button); Indigo, Steel and Joinery need none: cloth, steel and wood are the picture, drawn from your numbers
+- **Indigo, Steel, Warm and Joinery download PPTX**: Indigo has 30 native charts and 6 native tables, Steel has 30 native charts, Warm has 6 and Joinery has 10, and they follow when you change a number; all four keep their entrance animations; fonts are embedded; all checked in WPS for Mac
+- **Takes pictures your agent draws** (Indigo, Steel, Warm and Joinery): the guides have prompts ready to copy; write the file name and the white background is removed for you
 - **English and Chinese templates**, each tuned separately for type size and spacing; every font is embedded, so decks open offline
 - The result is **a single HTML file**: edit text in the browser, replace artwork, toggle motion, download HTML or PDF
 - Each theme has its own **cursor** and **entrance motion**
@@ -76,11 +76,11 @@ The agent follows [SKILL.md](SKILL.md) (written in Chinese): create a working co
 
 ```sh
 python3 scripts/create_deck.py --style steel --lang en --title "Project review" --out ~/Desktop/project-review
-# edit ~/Desktop/project-review/source/pages.json (Indigo, Steel and Warm; source/slides.html in the other themes)
+# edit ~/Desktop/project-review/source/pages.json (Indigo, Steel, Warm and Joinery; source/slides.html in the other themes)
 python3 scripts/build_deck.py --project ~/Desktop/project-review
 ```
 
-While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Indigo, Steel and Warm), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo, Steel and Warm, the output is not a PPTX file.
+While presenting: ← → to move, O for contents, E to edit text, F for full screen; the bottom toolbar edits text, replaces artwork (except in Indigo, Steel, Warm and Joinery), toggles motion and downloads HTML or PDF. Each PDF page is a high-resolution image; apart from Indigo, Steel, Warm and Joinery, the output is not a PPTX file.
 
 ## Themes
 
@@ -140,13 +140,21 @@ While presenting: ← → to move, O for contents, E to edit text, F for full sc
 <img src="assets/styles/overprint/previews/slide-01.webp" alt="Overprint page 1" width="32%" /> <img src="assets/styles/overprint/previews/slide-02.webp" alt="Overprint page 2" width="32%" /> <img src="assets/styles/overprint/previews/slide-07.webp" alt="Overprint page 7" width="32%" />
 <img src="assets/styles/overprint/previews/slide-14.webp" alt="Overprint page 14" width="32%" /> <img src="assets/styles/overprint/previews/slide-19.webp" alt="Overprint page 19" width="32%" /> <img src="assets/styles/overprint/previews/slide-30.webp" alt="Overprint page 30" width="32%" />
 
-### [5. Assembly · 30 pages](references/assembly.md)
+### [5. Joinery · 100 pages](references/joinery.md)
 
-**Highlights**: Warm paper and vermilion, technical structure drawings, serif headlines and multi-dimensional charts\
-**Best for**: `methods` `system design` `process improvement` `research analysis`
+**Highlights**: 100 templates; HTML, PDF and animated PPTX; charts follow your numbers\
+**Best for**: `frameworks` `process improvement` `business reviews` `comparing options` `product stories`
 
-<img src="assets/styles/assembly/previews/slide-01.webp" alt="Assembly page 1" width="32%" /> <img src="assets/styles/assembly/previews/slide-03.webp" alt="Assembly page 3" width="32%" /> <img src="assets/styles/assembly/previews/slide-07.webp" alt="Assembly page 7" width="32%" />
-<img src="assets/styles/assembly/previews/slide-05.webp" alt="Assembly page 5" width="32%" /> <img src="assets/styles/assembly/previews/slide-28.webp" alt="Assembly page 28" width="32%" /> <img src="assets/styles/assembly/previews/slide-29.webp" alt="Assembly page 29" width="32%" />
+<img src="assets/styles/joinery/previews/slide-01.webp" alt="Joinery page 1" width="32%" /> <img src="assets/styles/joinery/previews/slide-05.webp" alt="Joinery page 5" width="32%" /> <img src="assets/styles/joinery/previews/slide-12.webp" alt="Joinery page 12" width="32%" />
+<img src="assets/styles/joinery/previews/slide-42.webp" alt="Joinery page 42" width="32%" /> <img src="assets/styles/joinery/previews/slide-40.webp" alt="Joinery page 40" width="32%" /> <img src="assets/styles/joinery/previews/slide-09.webp" alt="Joinery page 9" width="32%" />
+
+<details>
+<summary><b>See all 100 pages</b></summary>
+<br>
+
+<img src="assets/readme/en/joinery-100.webp" alt="All 100 pages of Joinery" width="97%" />
+
+</details>
 
 ### [6. Pinboard · 30 pages](references/pinboard.md)
 

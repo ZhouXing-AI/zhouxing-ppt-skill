@@ -8,12 +8,12 @@
 assets/styles/<id>/
   deck.json                 英文样稿的元数据（title、subtitle、download_name、style、lang、fonts）
   source/shell.html         页面外壳（带 @@zx:…@@ 记号）
-  source/slides.html        英文样稿的全部页面（Indigo、Steel、Warm 没有，见下面“Steel 的版式”“Warm 的版式”“Indigo 的版式”）
+  source/slides.html        英文样稿的全部页面（Indigo、Steel、Warm、Joinery 没有，见下面“Steel 的版式”“Warm 的版式”“Indigo 的版式”）
   source/parts/*.css|*.js   样式、播放器、配图面板、鼠标、动效、PDF 导出、两个第三方库
   source/ui.json            界面文字
   source/media/             页面内嵌的少量图片
   fonts/                    字体文件 + 中文字体的覆盖记录 *-coverage.json
-  graphics/                 catalog.json + 配图（SVG；Indigo、Steel 没有，登记表里 `artwork` 写 0）
+  graphics/                 catalog.json + 配图（SVG；Indigo、Steel、Joinery 没有，登记表里 `artwork` 写 0）
   licenses/                 字体与第三方库的许可（打包进成品）
   locales/zh-CN/            中文模板：和上面同样的相对路径，只放与英文不同的文件；
                             deck.json 只写与英文不同的键
@@ -24,10 +24,10 @@ assets/styles/<id>/
 
 ## 给一套主题加版式（30 → 50 → 80 → 100 页）
 
-1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard／Assembly 是下一个 `sNN`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
+1. **英文页面**：在 `source/slides.html` 里加新的 `<section>`。沿用这套主题的页面写法（见 `references/<id>.md`）：新版式用新的编号或类名（Pinboard 是下一个 `sNN`，Overprint 是新的 `data-slide` 和 `enNN-`／`zhNN-` 前缀）。SVG 的 `id` 都要带本页前缀。
 2. **中文页面**：在 `locales/zh-CN/source/slides.html` 的同一位置加对应的中文页。两份的页数和顺序要一致。
 3. **样式**：新版式的规则写进 `source/parts/theme.css`，**中文模板有自己的一份 `locales/zh-CN/source/parts/theme.css`（Overprint 除外），要同样加进去**，再按中文调字号和字距。英文专用的微调放在英文那份里。
-4. **动效**：Pinboard、Assembly 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
+4. **动效**：Pinboard 的图表动效在 `source/parts/chart-motion.js` 里按版式编号写；新版式要动效就在那里加一段（不加则没有图表动效，但页面照常显示）。其他主题沿用已有的类名和属性即可。
 5. **配图位**：新版式需要配图时照样稿写配图位；配图库本身不用动。
 6. **检查和截图**：
    ```sh
@@ -47,6 +47,17 @@ assets/styles/<id>/
 - `source/parts/pptx-export.js` 是“下载 PPTX”：文字是文本框，大钢件是图片或短片，30 种版式是原生图表。每种版式怎么拆写在 `JOBS`（哪些由图表代替、哪些单独成图），图表的位置都由表格公式算，改数才会跟着动；`Chart` 是写图表的小工具。加版式先看它能不能照默认办法导（不写 `JOBS` 就是底图加文本框），再在 WPS 里放映一遍、改一个数看图跟不跟；数字往下掉、为 0、上百万都要试。
 - `fonts/*.woff` 只给 PPTX 内嵌用，放在 `#pptx-fonts` 里，不参与网页显示。
 - 加版式：在 `steel_*.py` 里用 `@layout` 登记字段和写法，在 `steel.css` 加一段样式，要动就在 `motion.js` 加一段，再补 `steel_fields.md`、`steel_english.json` 和 `references/steel.md` 的表。每种条数、长字、大小数都要在浏览器里看过，动效要开着看一遍、关掉再看一遍。
+
+### Joinery 的版式
+
+页面由 `source/layouts/` 里的程序排，画面由成品里的 `source/parts/wood.js` 在浏览器里按页面上的数画，两边用同一套几何：
+
+- `joinery_core.py`（量字、折行、报错）、`joinery_pages_a.py` 到 `_f.py`（100 种版式，`_d` 以后是第 30–99 页那 70 种）、`joinery_fit.py` 和 `joinery_limits.json`（这 70 种每处最多写多少字）、`joinery_qr.py`（画二维码）、`joinery_make.py`（检查、打包入口、`--show`）、`joinery_cutout.py`（去掉自己那张图的白底）、`joinery_metrics.json`（字宽表，换字体要重新量）、`joinery_examples.json`（`--show` 的例子）、`joinery_pictures.json`（每种版式要带哪些木头零件和影片：成品里只放用到的）。
+- `source/media/` 是渲染好的木头零件；`wood.css`、`wood.js` 中英文各一份，英文用的在根目录，中文用的在 `locales/zh-CN/`。
+- 加版式：在 `joinery_pages_*.py` 里登记字段和写法，在 `wood.js` 里给它的画面类名加 `plan`（按数算位置）、`place`（放字）、`draw`（画木头）、`enter`（进场），再把用到的零件写进 `joinery_pictures.json`。每种条数、长字、大小数都要在浏览器里看过。前 30 页的字号和折行由 Python 算；后 70 种由 `wood.js` 的 `place` 在浏览器里排，Python 只查字数：上限是在浏览器里一点点加长、直到字太小、叠字、出界或写出木头为止量出来的，改了 `place` 或字体要重新量。
+- 画图是打开以后一张张画的：没画完的 `img` 带着 `data-key=""`，截图脚本等它填上；导出 PDF 前会 `await joineryReady()`。
+- `source/parts/pptx-export.js` 是“下载 PPTX”。木件怎么分块：`wood.js` 的 `draw` 里写着 `c.$?.('名字', 编号)`，平时不起作用，导出时从上一个到这一个之间画的东西存成一张透明图；所以它不能写在 `clip()` 还没 `restore()` 的地方。进场照着 `enter` 每一刻的画面量出来，量不准的按名字定（`HOW` 那张表）。加版式要补上这些记号，再导一次，把各块叠回去和网页比。
+- `fonts/*.woff` 只给 PPTX 内嵌用，放在 `#pptx-fonts` 里，不参与网页显示；根目录是英文用的小字库，中文的在 `locales/zh-CN/fonts/`。中英文两套的字体名不能一样（中文的带 SC）：WPS 按名字记住打开过的内嵌字体，先开英文稿再开中文稿，汉字会全退成宋体。字体的上沿加下沿是 1.2 倍字号，超过了 WPS 会换一套算法，字会往下掉；文字框的高低按它算（`MID`、`FOOT`），换字体要在 WPS 里重新量。
 
 ### Warm 的版式
 

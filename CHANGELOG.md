@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.0 — 2027-01-01
+
+- **Assembly · 构合** is now **Joinery · 红蓝木作** (ID `joinery`), rebuilt from the first page to the last: 100 sample pages in English and Chinese, 100 layouts, and every page is a small wooden object (a bent red batten, a round table, a railway, a folding ruler, a toy house, a marble run, an hourglass …) that is built from the numbers on the page. Asking for Assembly or 构合 still finds it. Decks already made with the old theme are not affected.
+- Joinery is written in `source/pages.json`. The program measures the text, picks sizes and line breaks, works out totals, averages and drops, and paints the most important entry red; a wrong field, a wrong count, shares that do not add up or text that cannot fit stops the build and lists every page that needs a change. `joinery_make.py --show <layout>` prints the fields, how many characters fit and an example.
+- In a finished Joinery deck the figures can be edited in the browser and the wood follows: totals and percentages change with it. The pictures are drawn after opening, the current page first; the PDF waits for them.
+- The Joinery pointer is one still picture, half vermilion and half dusty blue with a bare wood edge. There is no trail and no script, so the system arrow can no longer show next to it.
+- Joinery has no artwork library and no replace-artwork panel. `cover`, `steps-up`, `closing`, `line-up` and `plinths` take pictures of your own in `art`: the plain background is removed and a soft shadow is put under each one. `easel`, `photo-shelf` and `sliding-door` show photos and screenshots as they are, and `stamp` draws a QR code from a link. `joinery.md` has the prompts.
+- Joinery can download **PPTX**: text stays text, every piece of wood (a table top, a drawer, a bead, a length of track) is its own picture, ten layouts (`beams`, `pencils`, `staircase`, `xylophone`, `yarn-board`, `hundred`, `kitchen-scale`, `spools`, `shuttles`, `marble-run`) become native charts (change a number in the data sheet and the wood moves with it), and the fonts are embedded. Entrance motion comes along as native PowerPoint animation that plays by itself when a page opens.
+- `capture_previews.py` waits until the picture of the page has been drawn.
+
 ## 1.4.0 — 2027-01-01
 
 - Every page of Indigo now has its own entrance, in both languages and for all 120 layouts: thread is woven into cloth, a red rope runs along its route, columns are dyed up to their height, and figures count up with them. Each one plays once and comes to rest on the still page within about five seconds. They follow the number of entries and the values you write, and need WebGL 2; without it a page simply fades in.

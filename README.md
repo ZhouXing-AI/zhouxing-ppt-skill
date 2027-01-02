@@ -6,7 +6,7 @@
 
 # zhouxing-ppt-skill
 
-**v1.4.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
+**v1.5.0** · 六套精心打磨的演示主题，让 AI Agent 做出可编辑、可离线播放、可下载 PDF 的中英文 HTML 演示。
 
 <picture>
   <source type="image/heic" srcset="assets/readme/zh-CN/motion.webp">
@@ -19,11 +19,11 @@
 - **适用于各种常见 Agent**：标准 Skill 格式（`SKILL.md`），能读取 Skill、能运行 Python 的 Agent 都能用，例如：
   - 国外：Claude Code、Codex、Antigravity、Cursor（现名 Grok Build）、GitHub Copilot、OpenClaw、Manus
   - 国内：豆包工作、WorkBuddy、DeepSeek Harness、Trae、Kimi、智谱 AutoClaw、MiniMax Code、Qoder、CodeBuddy
-- **六套主题**：深蓝布纹、银钢红漆、暖调水彩、叠印、构合、共创
-- **一套就有 100 页样稿**：深蓝布纹、银钢红漆、暖调水彩已经做满 100 页；叠印、构合、共创现在各 30 页，会继续加到 100 页。封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式
-- **四套各带 30 幅原创配图**（SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；深蓝布纹、银钢红漆不用配图，布和钢件就是画面，按你的数字画好
-- **深蓝布纹、银钢红漆、暖调水彩能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，改了数字图会跟着变；三套放映时都带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
-- **能放 Agent 自己画的图**（深蓝布纹、银钢红漆、暖调水彩）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
+- **六套主题**：深蓝布纹、银钢红漆、暖调水彩、叠印、红蓝木作、共创
+- **一套就有 100 页样稿**：深蓝布纹、银钢红漆、暖调水彩、红蓝木作已经做满 100 页；叠印、共创现在各 30 页，会继续加到 100 页。封面、观点页、流程、对比、各种数据图（柱、线、环、桑基、漏斗、瀑布、雷达、箱线、热力……），Agent 按每页内容挑版式
+- **三套各带 30 幅原创配图**（SVG），播放时可一键替换（暖调水彩由 Agent 按内容配好，没有这个按钮）；深蓝布纹、银钢红漆、红蓝木作不用配图，布、钢件和木件就是画面，按你的数字画好
+- **深蓝布纹、银钢红漆、暖调水彩、红蓝木作能下载 PPTX**：深蓝布纹有 30 种原生图表和 6 种原生表格，银钢红漆有 30 种原生图表，暖调水彩有 6 种，红蓝木作有 10 种，改了数字图会跟着变；四套放映时都带进场动画；字体内嵌；都在 Mac 版 WPS 里核对过
+- **能放 Agent 自己画的图**（深蓝布纹、银钢红漆、暖调水彩、红蓝木作）：说明里有现成的画图提示词，画好写上文件名就行，白底会自动去掉
 - **中英文两份模板**，字号、字距分别调过；字体全部内嵌，断网也能打开
 - 成品是**一个 HTML 文件**：浏览器里可编辑文字、替换配图、开关动效、下载 HTML 和 PDF
 - 每套都有自己的**鼠标指针**和**进场动效**
@@ -73,11 +73,11 @@ Agent 会按 [SKILL.md](SKILL.md) 的步骤：建工作副本 → 按内容改�
 
 ```sh
 python3 scripts/create_deck.py --style warm --lang zh-CN --title "年度总结" --out ~/Desktop/annual-review
-# 编辑 ~/Desktop/annual-review/source/pages.json（深蓝布纹、银钢红漆、暖调水彩；其他主题编辑 source/slides.html）
+# 编辑 ~/Desktop/annual-review/source/pages.json（深蓝布纹、银钢红漆、暖调水彩、红蓝木作；其他主题编辑 source/slides.html）
 python3 scripts/build_deck.py --project ~/Desktop/annual-review
 ```
 
-播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（深蓝布纹、银钢红漆、暖调水彩除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、银钢红漆、暖调水彩外，成品不是 PPTX 文件。
+播放时：← → 翻页，O 目录，E 编辑文字，F 全屏；底部工具栏可以编辑文字、替换配图（深蓝布纹、银钢红漆、暖调水彩、红蓝木作除外）、开关动效、下载 HTML 和 PDF。PDF 每页是高清图片；除深蓝布纹、银钢红漆、暖调水彩、红蓝木作外，成品不是 PPTX 文件。
 
 ## 主题
 
@@ -137,13 +137,21 @@ python3 scripts/build_deck.py --project ~/Desktop/annual-review
 <img src="assets/readme/zh-CN/overprint-01.webp" alt="叠印 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-02.webp" alt="叠印 第 2 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-07.webp" alt="叠印 第 7 页" width="32%" />
 <img src="assets/readme/zh-CN/overprint-14.webp" alt="叠印 第 14 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-19.webp" alt="叠印 第 19 页" width="32%" /> <img src="assets/readme/zh-CN/overprint-30.webp" alt="叠印 第 30 页" width="32%" />
 
-### [5、构合 · 30 页](references/assembly.md)
+### [5、红蓝木作 · 100 页](references/joinery.md)
 
-**特点**：暖纸与朱红，技术结构插画、衬线标题、多维图表\
-**适合**：`方法论` `系统设计` `流程改进` `研究分析`
+**特点**：100 页模板；可导出 HTML、PDF、PPTX；放映带动画，改数字，图表跟着变\
+**适合**：`方法论` `流程改进` `经营复盘` `方案比较` `产品介绍`
 
-<img src="assets/readme/zh-CN/assembly-01.webp" alt="构合 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-03.webp" alt="构合 第 3 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-07.webp" alt="构合 第 7 页" width="32%" />
-<img src="assets/readme/zh-CN/assembly-05.webp" alt="构合 第 5 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-28.webp" alt="构合 第 28 页" width="32%" /> <img src="assets/readme/zh-CN/assembly-29.webp" alt="构合 第 29 页" width="32%" />
+<img src="assets/readme/zh-CN/joinery-01.webp" alt="红蓝木作 第 1 页" width="32%" /> <img src="assets/readme/zh-CN/joinery-05.webp" alt="红蓝木作 第 5 页" width="32%" /> <img src="assets/readme/zh-CN/joinery-12.webp" alt="红蓝木作 第 12 页" width="32%" />
+<img src="assets/readme/zh-CN/joinery-42.webp" alt="红蓝木作 第 42 页" width="32%" /> <img src="assets/readme/zh-CN/joinery-40.webp" alt="红蓝木作 第 40 页" width="32%" /> <img src="assets/readme/zh-CN/joinery-09.webp" alt="红蓝木作 第 9 页" width="32%" />
+
+<details>
+<summary><b>展开看全部 100 页</b></summary>
+<br>
+
+<img src="assets/readme/zh-CN/joinery-100.webp" alt="红蓝木作全部 100 页" width="97%" />
+
+</details>
 
 ### [6、共创 · 30 页](references/pinboard.md)
 

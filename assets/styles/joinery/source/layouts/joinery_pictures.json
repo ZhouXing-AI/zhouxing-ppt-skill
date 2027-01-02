@@ -1,0 +1,1209 @@
+{
+ "cover": {
+  "art": [],
+  "film": [
+   "cover-in",
+   "cover-lp"
+  ]
+ },
+ "closing": {
+  "art": [],
+  "film": [
+   "close-in"
+  ]
+ },
+ "steps-up": {
+  "art": [
+   "full_fall",
+   "full_under",
+   "seat_fall",
+   "seat_under"
+  ],
+  "film": []
+ },
+ "beams": {
+  "art": [],
+  "film": []
+ },
+ "trend": {
+  "art": [
+   "board",
+   "peg"
+  ],
+  "film": []
+ },
+ "round-table": {
+  "art": [],
+  "film": []
+ },
+ "tray": {
+  "art": [],
+  "film": []
+ },
+ "schedule": {
+  "art": [
+   "bred",
+   "flag7",
+   "leg7",
+   "plank25",
+   "plank7",
+   "raw0",
+   "raw1",
+   "raw2"
+  ],
+  "film": []
+ },
+ "saw": {
+  "art": [
+   "horse8",
+   "tim_blue",
+   "tim_raw",
+   "tim_red"
+  ],
+  "film": []
+ },
+ "barrel": {
+  "art": [
+   "tub_hoop",
+   "tub_in",
+   "tub_out",
+   "tub_red",
+   "tub_water"
+  ],
+  "film": []
+ },
+ "drawers": {
+  "art": [
+   "cab10",
+   "dw3a",
+   "dw3b",
+   "dw3c",
+   "dw3r",
+   "dw4a",
+   "dw4b",
+   "dw4c",
+   "dw4r",
+   "dw5a",
+   "dw5b",
+   "dw5c",
+   "dw5r",
+   "dw6a",
+   "dw6b",
+   "dw6c",
+   "dw6r",
+   "dw7a",
+   "dw7b",
+   "dw7c",
+   "dw7r"
+  ],
+  "film": []
+ },
+ "bentwood": {
+  "art": [
+   "post_blue",
+   "post_ivory",
+   "post_mid",
+   "post_pale",
+   "post_red",
+   "post_wal",
+   "tx_mid",
+   "tx_pale",
+   "tx_wal"
+  ],
+  "film": []
+ },
+ "hills": {
+  "art": [
+   "stand12",
+   "tx_hill",
+   "tx_wal"
+  ],
+  "film": []
+ },
+ "pounding-bench": {
+  "art": [
+   "bench13",
+   "mallet1",
+   "mallet2",
+   "peg_blue",
+   "peg_red"
+  ],
+  "film": []
+ },
+ "seesaw": {
+  "art": [
+   "pivot14",
+   "plank25",
+   "plank7",
+   "post_ivory",
+   "post_red"
+  ],
+  "film": []
+ },
+ "stacks": {
+  "art": [
+   "dowel15",
+   "drum_blue",
+   "drum_ivory",
+   "drum_mid",
+   "drum_red",
+   "stand12"
+  ],
+  "film": []
+ },
+ "pegboard": {
+  "art": [
+   "board",
+   "board16",
+   "disc_blue",
+   "disc_red"
+  ],
+  "film": []
+ },
+ "spinning-top": {
+  "art": [
+   "cap17",
+   "drum_blue",
+   "drum_ivory",
+   "drum_mid",
+   "drum_red"
+  ],
+  "film": []
+ },
+ "cabinet": {
+  "art": [
+   "cup18",
+   "knob18",
+   "post_blue",
+   "post_ivory",
+   "post_mid",
+   "post_red",
+   "post_wal",
+   "tx_hill",
+   "tx_wal"
+  ],
+  "film": []
+ },
+ "signpost": {
+  "art": [
+   "arm_ivoryR",
+   "arm_mid0",
+   "arm_mid1",
+   "arm_mid2",
+   "arm_redL",
+   "arm_redR",
+   "post19"
+  ],
+  "film": []
+ },
+ "bead-tray": {
+  "art": [
+   "bead_ivory",
+   "bead_red",
+   "post_pale",
+   "tray20"
+  ],
+  "film": []
+ },
+ "racetrack": {
+  "art": [
+   "car_blue",
+   "car_red",
+   "track21"
+  ],
+  "film": []
+ },
+ "railway": {
+  "art": [
+   "house0",
+   "house1",
+   "house2",
+   "house3",
+   "house_red",
+   "loco22",
+   "sign22",
+   "trkC_pale",
+   "trkC_red",
+   "trkH_pale",
+   "trkH_red",
+   "trkV_pale",
+   "trkV_red",
+   "wagon22"
+  ],
+  "film": []
+ },
+ "layers": {
+  "art": [
+   "ground23",
+   "tx_hill",
+   "tx_pale"
+  ],
+  "film": []
+ },
+ "bead-maze": {
+  "art": [
+   "cap_blue",
+   "cap_ivory",
+   "cap_mid",
+   "cap_pale",
+   "cap_red",
+   "cap_wal",
+   "maze24"
+  ],
+  "film": []
+ },
+ "score-slats": {
+  "art": [
+   "disc_ivory",
+   "plank25",
+   "plank7",
+   "slat0",
+   "slat1",
+   "slat2"
+  ],
+  "film": []
+ },
+ "hangtags": {
+  "art": [
+   "bar26",
+   "rail26",
+   "tag0",
+   "tag1",
+   "tag2"
+  ],
+  "film": []
+ },
+ "fishbone": {
+  "art": [
+   "cat27",
+   "fishhead",
+   "fishtail",
+   "rib0",
+   "rib1",
+   "rib2",
+   "rib3",
+   "rib4",
+   "rib5",
+   "spine27",
+   "twig27"
+  ],
+  "film": []
+ },
+ "statement": {
+  "art": [
+   "lat1",
+   "lat2",
+   "lat3",
+   "lat4",
+   "s2a",
+   "s2b",
+   "s3a",
+   "s3b",
+   "s4a"
+  ],
+  "film": []
+ },
+ "workbench": {
+  "art": [
+   "timL",
+   "timP",
+   "timR",
+   "tl_brush",
+   "tl_mallet",
+   "tl_pencil",
+   "tl_saw",
+   "tl_square"
+  ],
+  "film": []
+ },
+ "folding-ruler": {
+  "art": [
+   "rivet",
+   "ruA",
+   "ruB",
+   "rvB",
+   "rvR"
+  ],
+  "film": []
+ },
+ "chapter-number": {
+  "art": [
+   "nk1",
+   "nk10",
+   "nk11",
+   "nk12",
+   "nk2",
+   "nk3",
+   "nk4",
+   "nk5",
+   "nk6",
+   "nk7",
+   "nk8",
+   "nk9",
+   "nl1",
+   "nl10",
+   "nl11",
+   "nl12",
+   "nl2",
+   "nl3",
+   "nl4",
+   "nl5",
+   "nl6",
+   "nl7",
+   "nl8",
+   "nl9",
+   "nt1",
+   "nt10",
+   "nt11",
+   "nt12",
+   "nt2",
+   "nt3",
+   "nt4",
+   "nt5",
+   "nt6",
+   "nt7",
+   "nt8",
+   "nt9",
+   "nu1",
+   "nu10",
+   "nu11",
+   "nu12",
+   "nu2",
+   "nu3",
+   "nu4",
+   "nu5",
+   "nu6",
+   "nu7",
+   "nu8",
+   "nu9"
+  ],
+  "film": []
+ },
+ "rowboat": {
+  "art": [
+   "hullB",
+   "hullF",
+   "pal0",
+   "pal1",
+   "pal2",
+   "pal3",
+   "pal4",
+   "pal5",
+   "pal6",
+   "pal7",
+   "wav0",
+   "wav1",
+   "wav2"
+  ],
+  "film": []
+ },
+ "quote-marks": {
+  "art": [
+   "qa1",
+   "qa2",
+   "qh1",
+   "qh2",
+   "qm1",
+   "qm2"
+  ],
+  "film": []
+ },
+ "counter": {
+  "art": [
+   "drI",
+   "drR",
+   "tbox"
+  ],
+  "film": []
+ },
+ "two-chairs": {
+  "art": [
+   "buB",
+   "buR",
+   "chB",
+   "chR"
+  ],
+  "film": []
+ },
+ "weights": {
+  "art": [
+   "mbase",
+   "ms_blue",
+   "ms_ivory",
+   "ms_red",
+   "ms_wood"
+  ],
+  "film": []
+ },
+ "easel": {
+  "art": [
+   "board38",
+   "clamp",
+   "ledge",
+   "ledge51",
+   "legs"
+  ],
+  "film": []
+ },
+ "photo-shelf": {
+  "art": [
+   "hor0",
+   "hor1",
+   "ver"
+  ],
+  "film": []
+ },
+ "sliding-door": {
+  "art": [
+   "door40",
+   "open40",
+   "pin40",
+   "rail40",
+   "strap40",
+   "wheel40"
+  ],
+  "film": []
+ },
+ "hooks": {
+  "art": [
+   "peg41",
+   "rail41",
+   "sg_blue",
+   "sg_ivory",
+   "sg_red"
+  ],
+  "film": []
+ },
+ "ring": {
+  "art": [
+   "ring_blue",
+   "ring_ivory",
+   "ring_mid",
+   "ring_mid2",
+   "ring_pale",
+   "ring_pale2",
+   "ring_red"
+  ],
+  "film": []
+ },
+ "gears": {
+  "art": [
+   "gear14",
+   "gear17",
+   "gear21",
+   "gear23",
+   "gear26"
+  ],
+  "film": []
+ },
+ "bowls": {
+  "art": [
+   "bowl0",
+   "bowl1",
+   "bowl2",
+   "bowl3",
+   "bowl4"
+  ],
+  "film": []
+ },
+ "overlap": {
+  "art": [
+   "coin_blue",
+   "coin_ivory",
+   "coin_mid",
+   "coin_pale",
+   "coin_red"
+  ],
+  "film": []
+ },
+ "rainbow": {
+  "art": [
+   "arch_in",
+   "arch_out",
+   "coin_blue",
+   "coin_ivory",
+   "coin_mid",
+   "coin_pale",
+   "coin_red"
+  ],
+  "film": []
+ },
+ "float": {
+  "art": [
+   "float47"
+  ],
+  "film": []
+ },
+ "sliders": {
+  "art": [
+   "knob_blue",
+   "knob_ivory",
+   "knob_red",
+   "rail48"
+  ],
+  "film": []
+ },
+ "two-crates": {
+  "art": [
+   "crate100",
+   "crate2",
+   "crate2r",
+   "crate3",
+   "crate3r",
+   "crate4",
+   "crate4r",
+   "crate5",
+   "crate5r",
+   "lid_blue",
+   "lid_ivory"
+  ],
+  "film": []
+ },
+ "switches": {
+  "art": [
+   "board50",
+   "knob_blue",
+   "knob_ivory",
+   "knob_red",
+   "pit_mid",
+   "pit_red"
+  ],
+  "film": []
+ },
+ "pencils": {
+  "art": [
+   "ledge",
+   "ledge51",
+   "pen_blue",
+   "pen_ivory",
+   "pen_red"
+  ],
+  "film": []
+ },
+ "staircase": {
+  "art": [
+   "ledge",
+   "ledge51",
+   "pin53",
+   "rope52",
+   "rope52v",
+   "step_blue",
+   "step_ivory",
+   "step_red",
+   "step_w0",
+   "step_w1"
+  ],
+  "film": []
+ },
+ "xylophone": {
+  "art": [
+   "key_red",
+   "key_w0",
+   "key_w1",
+   "key_w2",
+   "mallet1",
+   "mallet2",
+   "mallet53",
+   "pin53",
+   "rail53"
+  ],
+  "film": []
+ },
+ "yarn-board": {
+  "art": [
+   "board54",
+   "tack_ivory",
+   "tack_red",
+   "tack_wood",
+   "yarn_ivory",
+   "yarn_red",
+   "yarn_wood"
+  ],
+  "film": []
+ },
+ "hundred": {
+  "art": [
+   "doll_blue",
+   "doll_dark",
+   "doll_ivory",
+   "doll_pale",
+   "doll_red",
+   "doll_wood",
+   "pin5_blue",
+   "pin5_dark",
+   "pin5_ivory",
+   "pin5_pale",
+   "pin5_red",
+   "pin5_wood",
+   "tray55",
+   "tray55d",
+   "tray55p"
+  ],
+  "film": []
+ },
+ "kitchen-scale": {
+  "art": [
+   "goal56",
+   "knob56",
+   "scale56",
+   "scale56n"
+  ],
+  "film": []
+ },
+ "spools": {
+  "art": [
+   "shelf57",
+   "spool57",
+   "sptop57",
+   "yarn57_blue",
+   "yarn57_ivory",
+   "yarn57_red",
+   "yarn57_wood"
+  ],
+  "film": []
+ },
+ "shuttles": {
+  "art": [
+   "mid58",
+   "shu58_blue",
+   "shu58_red"
+  ],
+  "film": []
+ },
+ "island": {
+  "art": [
+   "flag59_ivory",
+   "flag59_red",
+   "land59",
+   "pole59",
+   "pole59b"
+  ],
+  "film": []
+ },
+ "calendar": {
+  "art": [
+   "cal60",
+   "tile60_a",
+   "tile60_b",
+   "tile60_blue",
+   "tile60_c",
+   "tile60_red"
+  ],
+  "film": []
+ },
+ "tree-rings": {
+  "art": [
+   "end61"
+  ],
+  "film": []
+ },
+ "card-rack": {
+  "art": [
+   "card62_blue",
+   "card62_ivory",
+   "card62_pale",
+   "card62_red",
+   "rack62",
+   "slat0",
+   "slat1",
+   "slat2",
+   "slat62"
+  ],
+  "film": []
+ },
+ "sundial": {
+  "art": [
+   "beam63",
+   "beam75",
+   "dial63",
+   "pin63"
+  ],
+  "film": []
+ },
+ "climbing-wall": {
+  "art": [
+   "flag64",
+   "hold64_0",
+   "hold64_1",
+   "hold64_2",
+   "hold64_3",
+   "hold64_4",
+   "hold64_5",
+   "hold64_6",
+   "wall64",
+   "wall84"
+  ],
+  "film": []
+ },
+ "marble-run": {
+  "art": [
+   "ball65_blue",
+   "ball65_ivory",
+   "ball65_red",
+   "post65",
+   "shelf57"
+  ],
+  "film": []
+ },
+ "fork": {
+  "art": [
+   "ball65_blue",
+   "ball65_ivory",
+   "ball65_red",
+   "brd66",
+   "card62_blue",
+   "card62_ivory",
+   "card62_pale",
+   "card62_red"
+  ],
+  "film": []
+ },
+ "shelf-plan": {
+  "art": [
+   "blk67_blue",
+   "blk67_ivory",
+   "blk67_mid",
+   "blk67_red",
+   "plank67",
+   "plank67b",
+   "side67"
+  ],
+  "film": []
+ },
+ "funnel": {
+  "art": [
+   "ball65_blue",
+   "ball65_ivory",
+   "ball65_red",
+   "drum_blue",
+   "drum_ivory",
+   "drum_mid",
+   "drum_red",
+   "mouth68"
+  ],
+  "film": []
+ },
+ "swot": {
+  "art": [
+   "key69",
+   "quad69_blue",
+   "quad69_mid",
+   "quad69_pale",
+   "quad69_red"
+  ],
+  "film": []
+ },
+ "pressure": {
+  "art": [
+   "push70_blue_d",
+   "push70_blue_l",
+   "push70_blue_r",
+   "push70_blue_u",
+   "push70_ivory_d",
+   "push70_ivory_l",
+   "push70_ivory_r",
+   "push70_ivory_u",
+   "quad69_blue",
+   "quad69_mid",
+   "quad69_pale",
+   "quad69_red"
+  ],
+  "film": []
+ },
+ "toy-house": {
+  "art": [
+   "chB",
+   "doll_blue",
+   "doll_dark",
+   "doll_ivory",
+   "doll_pale",
+   "doll_red",
+   "doll_wood",
+   "quad69_blue",
+   "quad69_mid",
+   "quad69_pale",
+   "quad69_red",
+   "roof71",
+   "room71_ivory",
+   "room71_red"
+  ],
+  "film": []
+ },
+ "bridge": {
+  "art": [
+   "bridge72",
+   "deck72_0",
+   "deck72_1",
+   "deck72_10",
+   "deck72_11",
+   "deck72_12",
+   "deck72_2",
+   "deck72_3",
+   "deck72_4",
+   "deck72_5",
+   "deck72_6",
+   "deck72_7",
+   "deck72_8",
+   "deck72_9",
+   "doll_blue",
+   "doll_dark",
+   "doll_ivory",
+   "doll_pale",
+   "doll_red",
+   "doll_wood",
+   "quad69_blue",
+   "quad69_mid",
+   "quad69_pale",
+   "quad69_red"
+  ],
+  "film": []
+ },
+ "pyramid": {
+  "art": [
+   "tier73_3_0",
+   "tier73_3_1",
+   "tier73_3_2",
+   "tier73_4_0",
+   "tier73_4_1",
+   "tier73_4_2",
+   "tier73_4_3",
+   "tier73_5_0",
+   "tier73_5_1",
+   "tier73_5_2",
+   "tier73_5_3",
+   "tier73_5_4",
+   "tier73_6_0",
+   "tier73_6_1",
+   "tier73_6_2",
+   "tier73_6_3",
+   "tier73_6_4",
+   "tier73_6_5"
+  ],
+  "film": []
+ },
+ "expanding-rack": {
+  "art": [
+   "bar74_2d0",
+   "bar74_2d1",
+   "bar74_2d2",
+   "bar74_2u0",
+   "bar74_2u1",
+   "bar74_2u2",
+   "bar74_3d0",
+   "bar74_3d1",
+   "bar74_3d2",
+   "bar74_3d3",
+   "bar74_3u0",
+   "bar74_3u1",
+   "bar74_3u2",
+   "bar74_3u3",
+   "fill74_2_blue",
+   "fill74_2_red",
+   "fill74_3_blue",
+   "fill74_3_pale",
+   "fill74_3_red",
+   "peg74_ivory",
+   "peg74_red"
+  ],
+  "film": []
+ },
+ "balance": {
+  "art": [
+   "beam63",
+   "beam75",
+   "dish75",
+   "hub75",
+   "hub76",
+   "load75_ivory",
+   "load75_pale",
+   "load75_red",
+   "post75"
+  ],
+  "film": []
+ },
+ "mind-tree": {
+  "art": [
+   "branch76_4_0",
+   "branch76_4_1",
+   "branch76_4_2",
+   "branch76_4_3",
+   "branch76_6_0",
+   "branch76_6_1",
+   "branch76_6_2",
+   "branch76_6_3",
+   "branch76_6_4",
+   "branch76_6_5",
+   "branch76_8_0",
+   "branch76_8_1",
+   "branch76_8_2",
+   "branch76_8_3",
+   "branch76_8_4",
+   "branch76_8_5",
+   "branch76_8_6",
+   "branch76_8_7",
+   "hub75",
+   "hub76",
+   "leaf76_blue_0",
+   "leaf76_blue_1",
+   "leaf76_pale_0",
+   "leaf76_pale_1",
+   "leaf76_red_0",
+   "leaf76_red_1"
+  ],
+  "film": []
+ },
+ "arrow": {
+  "art": [
+   "head77",
+   "seg77_blue",
+   "seg77_ivory",
+   "seg77_mid",
+   "seg77_pale",
+   "seg77_red"
+  ],
+  "film": []
+ },
+ "smile": {
+  "art": [
+   "peg74_ivory",
+   "peg74_red",
+   "strip78"
+  ],
+  "film": []
+ },
+ "target": {
+  "art": [
+   "arrow79_blue",
+   "arrow79_ivory",
+   "arrow79_red",
+   "peg74_ivory",
+   "peg74_red",
+   "target79"
+  ],
+  "film": []
+ },
+ "letter": {
+  "art": [
+   "clip80",
+   "clipb80",
+   "pencil80",
+   "pencil82"
+  ],
+  "film": []
+ },
+ "folding-screen": {
+  "art": [
+   "fold81_ivory",
+   "fold81_red"
+  ],
+  "film": []
+ },
+ "circled": {
+  "art": [
+   "pencil80",
+   "pencil82"
+  ],
+  "film": []
+ },
+ "portrait": {
+  "art": [
+   "who83_0",
+   "who83_1",
+   "who83_2",
+   "who83_3",
+   "who83_4",
+   "who83_5",
+   "who83_6",
+   "who83_7"
+  ],
+  "film": []
+ },
+ "windows": {
+  "art": [
+   "shut84_red",
+   "wall64",
+   "wall84",
+   "win84_ivory"
+  ],
+  "film": []
+ },
+ "two-words": {
+  "art": [
+   "dove85_blue",
+   "dove85_red"
+  ],
+  "film": []
+ },
+ "fence": {
+  "art": [
+   "peg74_ivory",
+   "peg74_red",
+   "post86_blue",
+   "post86_ivory",
+   "rail86"
+  ],
+  "film": []
+ },
+ "stalls": {
+  "art": [
+   "stall87_blue",
+   "stall87_red",
+   "stallb87",
+   "who83_0",
+   "who83_1",
+   "who83_2",
+   "who83_3",
+   "who83_4",
+   "who83_5",
+   "who83_6",
+   "who83_7"
+  ],
+  "film": []
+ },
+ "lattice-table": {
+  "art": [
+   "barh88",
+   "barv88",
+   "frame",
+   "frame88"
+  ],
+  "film": []
+ },
+ "tool-wall": {
+  "art": [
+   "hook89",
+   "tl89_brush",
+   "tl89_chisel",
+   "tl89_clamp",
+   "tl89_drill",
+   "tl89_mallet",
+   "tl89_pencil",
+   "tl89_plane",
+   "tl89_ruler",
+   "tl89_sand",
+   "tl89_saw",
+   "tl89_square",
+   "tl89_tape"
+  ],
+  "film": []
+ },
+ "lamp-parts": {
+  "art": [
+   "lamp90_ball",
+   "lamp90_base",
+   "lamp90_bulb",
+   "lamp90_cup",
+   "lamp90_ring",
+   "lamp90_shade",
+   "lamp90_stem"
+  ],
+  "film": []
+ },
+ "blueprint": {
+  "art": [
+   "ch91_front",
+   "ch91_side",
+   "ch91_top"
+  ],
+  "film": []
+ },
+ "line-up": {
+  "art": [
+   "ch92_a",
+   "ch92_b",
+   "ch92_c",
+   "ch92_d",
+   "stage92"
+  ],
+  "film": []
+ },
+ "plinths": {
+  "art": [
+   "plinth93_blue",
+   "plinth93_ivory",
+   "plinth93_red",
+   "toy93_bird",
+   "toy93_duck",
+   "toy93_mush",
+   "toy93_pot",
+   "toy93_top",
+   "toy93_whale"
+  ],
+  "film": []
+ },
+ "shavings": {
+  "art": [
+   "board94",
+   "curl94",
+   "plane94"
+  ],
+  "film": []
+ },
+ "hourglass": {
+  "art": [
+   "bead_blue",
+   "bead_ivory",
+   "bead_mid",
+   "bead_red",
+   "cap95",
+   "capt95",
+   "post95"
+  ],
+  "film": []
+ },
+ "block-tower": {
+  "art": [
+   "jend96_a",
+   "jend96_b",
+   "jend96_c",
+   "jl96_a",
+   "jl96_b",
+   "jl96_c",
+   "jl96_red"
+  ],
+  "film": []
+ },
+ "telescope": {
+  "art": [
+   "eye97",
+   "obj97",
+   "tri97",
+   "tube97_ivory",
+   "tube97_red"
+  ],
+  "film": []
+ },
+ "question-mark": {
+  "art": [
+   "dot98",
+   "q98"
+  ],
+  "film": []
+ },
+ "stamp": {
+  "art": [
+   "stamp99"
+  ],
+  "film": []
+ },
+ "packing-crate": {
+  "art": [
+   "crate100",
+   "crate2",
+   "crate2r",
+   "crate3",
+   "crate3r",
+   "crate4",
+   "crate4r",
+   "crate5",
+   "crate5r",
+   "plate100",
+   "pt100_arm",
+   "pt100_back",
+   "pt100_front",
+   "pt100_rear",
+   "pt100_seat"
+  ],
+  "film": []
+ }
+}

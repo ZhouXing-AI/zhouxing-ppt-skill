@@ -1,6 +1,6 @@
 {
   "name": "zhouxing-ppt-skill",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "styles": [
     {
       "id": "indigo-fabric",
@@ -67,19 +67,19 @@
       "languages": ["en", "zh-CN"]
     },
     {
-      "id": "assembly",
+      "id": "joinery",
       "order": 5,
-      "name": "Assembly · 构合",
-      "name_en": "Assembly",
-      "name_zh": "构合",
-      "aliases": ["第五套", "Assembly", "构合", "技术结构主题", "朱红结构主题"],
-      "summary_en": "Warm paper and vermilion: technical structure illustrations, serif headlines and multi-dimensional charts.",
-      "summary_zh": "暖纸与朱红：技术结构插画、衬线标题与多维图表。",
-      "palette": ["#F4EDE6", "#3A3A3A", "#DF4125", "#B9C4CD"],
-      "guide": "references/assembly.md",
-      "previews": "assets/styles/assembly/previews/",
-      "pages": 30,
-      "artwork": 30,
+      "name": "Joinery · 红蓝木作",
+      "name_en": "Joinery",
+      "name_zh": "红蓝木作",
+      "aliases": ["第五套", "Joinery", "红蓝木作", "木作主题", "木头主题", "Assembly", "构合"],
+      "summary_en": "Vermilion lacquer, dusty blue and pale beech: every chart is a small piece of real joinery built from your numbers, with large serif headlines.",
+      "summary_zh": "朱红漆、雾蓝和原木：每张图表都是按你的数字搭出来的木头小物，宋体大标题。",
+      "palette": ["#F4EDE6", "#2B2623", "#DF4125", "#8FB2D3"],
+      "guide": "references/joinery.md",
+      "previews": "assets/styles/joinery/previews/",
+      "pages": 100,
+      "artwork": 0,
       "languages": ["en", "zh-CN"]
     },
     {

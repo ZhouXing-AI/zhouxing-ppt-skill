@@ -1,0 +1,6033 @@
+{
+"zh": {
+"cover": {
+"layout": "cover",
+"title": "进化，\n始于\n重新组合",
+"sub": "让独立的部分，\n成为协同的整体"
+},
+"steps-up": {
+"layout": "steps-up",
+"title": "让零散的线索，\n逐步形成结构",
+"sub": "先看见各自的价值，再找到彼此的关系",
+"items": [
+{
+"name": "保留素材",
+"text": "从真实记录中，\n找到值得留下的部分"
+},
+{
+"name": "建立连接",
+"text": "理清先后与依赖，\n让各部分相互支撑"
+},
+{
+"name": "形成表达",
+"text": "收敛成清晰整体，\n让人一眼看懂"
+}
+]
+},
+"beams": {
+"layout": "beams",
+"title": "少一点周折，\n多一点效率",
+"sub": "同一组测试任务，比较重新组织前后的完成用时。",
+"before": "重组前",
+"after": "重组后",
+"unit": "分钟",
+"total": "平均用时",
+"items": [
+{
+"name": "查找信息",
+"before": 12,
+"after": 8
+},
+{
+"name": "理解结构",
+"before": 18,
+"after": 12
+},
+{
+"name": "完成操作",
+"before": 24,
+"after": 16
+},
+{
+"name": "确认结果",
+"before": 30,
+"after": 20
+}
+]
+},
+"trend": {
+"layout": "trend",
+"title": "让改进，留下\n可见的轨迹",
+"sub": "同一组任务，每轮 100 次测试，\n比较六轮验证结果。",
+"unit": "%",
+"goal": 80,
+"goal_text": "阶段目标 80%",
+"items": [
+{
+"name": "初始",
+"value": 42
+},
+{
+"name": "第 1 轮",
+"value": 51
+},
+{
+"name": "第 2 轮",
+"value": 63,
+"note": "调整结构"
+},
+{
+"name": "第 3 轮",
+"value": 70
+},
+{
+"name": "第 4 轮",
+"value": 81
+},
+{
+"name": "第 5 轮",
+"value": 88,
+"note": "任务完成率"
+}
+]
+},
+"round-table": {
+"layout": "round-table",
+"title": "投入的比例，\n也应回应重点",
+"sub": "将同一份时间预算，分配给三类工作",
+"items": [
+{
+"name": "制作",
+"value": 50,
+"text": "把主要时间留给成形\n让想法成为可用的成果"
+},
+{
+"name": "研究",
+"value": 30,
+"text": "先弄清真正的问题\n让每个选择都有依据"
+},
+{
+"name": "反馈",
+"value": 20,
+"text": "留出检查与调整的空间\n让结果继续变好"
+}
+]
+},
+"tray": {
+"layout": "tray",
+"title": "先做值得做，\n也做得动的事",
+"sub": "综合比较实现成本与预期收益，先选择更容易启动的机会。",
+"x": "投入",
+"y": "收益",
+"cells": [
+"优先验证",
+"分阶段推进",
+"顺手改善",
+"暂缓投入"
+],
+"items": [
+{
+"name": "简化说明",
+"x": 2,
+"y": 8.1
+},
+{
+"name": "优化入口",
+"x": 3.65,
+"y": 6.55
+},
+{
+"name": "重构流程",
+"x": 7,
+"y": 8
+},
+{
+"name": "扩展功能",
+"x": 8.4,
+"y": 6.2
+},
+{
+"name": "调整细节",
+"x": 2.7,
+"y": 2.6
+},
+{
+"name": "全面替换",
+"x": 7.3,
+"y": 2.2
+}
+]
+},
+"schedule": {
+"layout": "schedule",
+"title": "把计划，排成\n可执行的节奏",
+"sub": "用六周完成一轮研究、制作与验证，让协作有序衔接。",
+"periods": [
+"第 1 周",
+"第 2 周",
+"第 3 周",
+"第 4 周",
+"第 5 周",
+"第 6 周"
+],
+"unit": "周",
+"items": [
+{
+"name": "研究定义",
+"start": 1,
+"end": 2
+},
+{
+"name": "结构梳理",
+"start": 2,
+"end": 3
+},
+{
+"name": "制作开发",
+"start": 3,
+"end": 5
+},
+{
+"name": "测试修订",
+"start": 5,
+"end": 6
+},
+{
+"name": "交付复盘",
+"start": 6,
+"end": 6
+}
+],
+"milestone": "方向确认",
+"after": 2
+},
+"saw": {
+"layout": "saw",
+"title": "每一次优化，\n都在缩短路径",
+"sub": "从准备到交付，总用时由 120 分钟降至 78 分钟",
+"start": 120,
+"unit": "分钟",
+"before": "原总用时",
+"after": "优化后用时",
+"saved": "总用时下降",
+"items": [
+{
+"name": "减少等待",
+"value": -18
+},
+{
+"name": "简化交接",
+"value": -14
+},
+{
+"name": "自动整理",
+"value": -16
+},
+{
+"name": "增加复核",
+"value": 6
+}
+]
+},
+"barrel": {
+"layout": "barrel",
+"title": "长处要鲜明，\n短板也要看清",
+"sub": "各维度满分 100",
+"before": "初版",
+"items": [
+{
+"name": "清晰度",
+"before": 58,
+"value": 86
+},
+{
+"name": "效率",
+"before": 48,
+"value": 78
+},
+{
+"name": "一致性",
+"before": 64,
+"value": 82
+},
+{
+"name": "适应性",
+"before": 42,
+"value": 70
+},
+{
+"name": "可维护性",
+"before": 50,
+"value": 76
+},
+{
+"name": "完成度",
+"before": 60,
+"value": 88
+}
+]
+},
+"drawers": {
+"layout": "drawers",
+"title": "把反复出现的问题，\n放到一起看",
+"sub": "每个项目复查 20 次协作记录，比较六个环节的问题发生率",
+"unit": "%",
+"columns": [
+"需求确认",
+"素材准备",
+"协作交接",
+"制作执行",
+"测试修订",
+"最终交付"
+],
+"items": [
+{
+"name": "项目 A",
+"values": [
+10,
+15,
+30,
+10,
+20,
+5
+]
+},
+{
+"name": "项目 B",
+"values": [
+5,
+10,
+25,
+15,
+10,
+5
+]
+},
+{
+"name": "项目 C",
+"values": [
+15,
+20,
+40,
+25,
+15,
+10
+]
+},
+{
+"name": "项目 D",
+"values": [
+10,
+10,
+35,
+20,
+15,
+5
+]
+},
+{
+"name": "项目 E",
+"values": [
+5,
+15,
+30,
+10,
+20,
+10
+]
+}
+],
+"callout": "交接环节的平均发生率"
+},
+"bentwood": {
+"layout": "bentwood",
+"title": "让每一条线索，\n都能追溯去向",
+"sub": "100 条原始线索，经整理与验证，形成清楚的去向",
+"columns": [
+{
+"name": "来源",
+"items": [
+"用户访谈",
+"现场观察",
+"历史资料"
+]
+},
+{
+"name": "整理",
+"items": [
+"待验证问题",
+"备选机会"
+]
+},
+{
+"name": "验证后",
+"items": [
+"进入方案",
+"继续观察"
+]
+}
+],
+"flows": [
+{
+"source": "用户访谈",
+"target": "待验证问题",
+"value": 30
+},
+{
+"source": "用户访谈",
+"target": "备选机会",
+"value": 15
+},
+{
+"source": "现场观察",
+"target": "待验证问题",
+"value": 20
+},
+{
+"source": "现场观察",
+"target": "备选机会",
+"value": 15
+},
+{
+"source": "历史资料",
+"target": "待验证问题",
+"value": 10
+},
+{
+"source": "历史资料",
+"target": "备选机会",
+"value": 10
+},
+{
+"source": "待验证问题",
+"target": "进入方案",
+"value": 40
+},
+{
+"source": "待验证问题",
+"target": "继续观察",
+"value": 20
+},
+{
+"source": "备选机会",
+"target": "进入方案",
+"value": 15
+},
+{
+"source": "备选机会",
+"target": "继续观察",
+"value": 25
+}
+]
+},
+"hills": {
+"layout": "hills",
+"title": "平均之外，\n还要看稳定性",
+"sub": "三种流程各重复测试 20 次，比较完成时长的分布",
+"unit": "分钟",
+"low": "最短",
+"high": "最长",
+"items": [
+{
+"name": "原流程",
+"min": 10,
+"q1": 18,
+"median": 24,
+"q3": 30,
+"max": 38
+},
+{
+"name": "调整后",
+"min": 9,
+"q1": 13,
+"median": 17,
+"q3": 21,
+"max": 29
+},
+{
+"name": "标准化后",
+"min": 8,
+"q1": 11,
+"median": 14,
+"q3": 16,
+"max": 22
+}
+],
+"callout": "中位用时减少 {diff} 分钟"
+},
+"pounding-bench": {
+"layout": "pounding-bench",
+"title": "把完成进度，\n放到目标旁边",
+"sub": "四项任务采用同一完成率刻度，比较当前进度与本轮目标",
+"items": [
+{
+"name": "内容准备",
+"value": 92,
+"goal": 90
+},
+{
+"name": "结构梳理",
+"value": 86,
+"goal": 90
+},
+{
+"name": "制作执行",
+"value": 73,
+"goal": 85
+},
+{
+"name": "交付检查",
+"value": 65,
+"goal": 80
+}
+]
+},
+"seesaw": {
+"layout": "seesaw",
+"title": "先解决，\n最常发生的问题",
+"sub": "复查 100 次问题记录，{n}类原因占全部问题的 {pct}",
+"heavy": "前{n}类原因",
+"light": "其余{n}类",
+"items": [
+{
+"name": "交接不清",
+"value": 35
+},
+{
+"name": "需求变更",
+"value": 27
+},
+{
+"name": "资料缺失",
+"value": 18
+},
+{
+"name": "重复确认",
+"value": 10
+},
+{
+"name": "工具障碍",
+"value": 6
+},
+{
+"name": "其他",
+"value": 4
+}
+]
+},
+"stacks": {
+"layout": "stacks",
+"title": "把时间，\n从协调转向创造",
+"sub": "每轮总工时相同，比较三类工作的时间占比",
+"series": [
+"制作",
+"研究",
+"协调"
+],
+"items": [
+{
+"name": "初始",
+"values": [
+40,
+25,
+35
+]
+},
+{
+"name": "第一轮",
+"values": [
+50,
+25,
+25
+]
+},
+{
+"name": "第二轮",
+"values": [
+60,
+22,
+18
+]
+},
+{
+"name": "第三轮",
+"values": [
+70,
+20,
+10
+]
+}
+],
+"callout": "制作占比提升"
+},
+"pegboard": {
+"layout": "pegboard",
+"title": "从投入到结果，\n比较不同方案",
+"sub": "比较六种方案的投入、任务完成率与试用规模",
+"x": "人天",
+"y": "完成率",
+"size": "人",
+"hot": "D",
+"items": [
+{
+"name": "A",
+"x": 2,
+"y": 48,
+"size": 20
+},
+{
+"name": "B",
+"x": 4,
+"y": 72,
+"size": 40
+},
+{
+"name": "C",
+"x": 6,
+"y": 63,
+"size": 30
+},
+{
+"name": "D",
+"x": 7.5,
+"y": 86,
+"size": 80
+},
+{
+"name": "E",
+"x": 9.5,
+"y": 77,
+"size": 50
+},
+{
+"name": "F",
+"x": 11,
+"y": 89,
+"size": 60
+}
+],
+"callout": "方案 {name} 的完成率，投入 {x} 人天"
+},
+"spinning-top": {
+"layout": "spinning-top",
+"title": "看清每一步，\n留住真正的机会",
+"sub": "同一批 {first} 人，从了解、尝试到持续使用的路径",
+"items": [
+{
+"name": "了解",
+"value": 800
+},
+{
+"name": "开始尝试",
+"value": 520
+},
+{
+"name": "完成体验",
+"value": 260
+},
+{
+"name": "持续使用",
+"value": 156
+}
+],
+"lost": "流失 {} 人",
+"total": "总留存率"
+},
+"cabinet": {
+"layout": "cabinet",
+"title": "资源的去向，\n决定事情的重心",
+"sub": "将 100 个工时分配到六类工作，柜门的大小就是工时占比",
+"items": [
+{
+"name": "结构设计",
+"value": 40
+},
+{
+"name": "内容制作",
+"value": 25
+},
+{
+"name": "研究验证",
+"value": 15
+},
+{
+"name": "协作沟通",
+"value": 10
+},
+{
+"name": "质量检查",
+"value": 6
+},
+{
+"name": "交付整理",
+"value": 4
+}
+]
+},
+"signpost": {
+"layout": "signpost",
+"title": "改进有得有失，\n下一步才有方向",
+"sub": "六项评分均为百分制，比较本轮相对上一版的变化",
+"unit": "分",
+"items": [
+{
+"name": "清晰度",
+"value": 18
+},
+{
+"name": "易用性",
+"value": 12
+},
+{
+"name": "完成度",
+"value": 9
+},
+{
+"name": "响应速度",
+"value": -4
+},
+{
+"name": "一致性",
+"value": -6
+},
+{
+"name": "稳定性",
+"value": -10
+}
+],
+"callout": "{name}下降最多，优先回查"
+},
+"bead-tray": {
+"layout": "bead-tray",
+"title": "平均之外，\n看见真实分布",
+"sub": "{total} 次测试的任务完成用时",
+"bead": "一颗木珠代表 {k} 次",
+"items": [
+{
+"name": "0–2 分钟",
+"value": 6
+},
+{
+"name": "2–4 分钟",
+"value": 18
+},
+{
+"name": "4–6 分钟",
+"value": 36
+},
+{
+"name": "6–8 分钟",
+"value": 30
+},
+{
+"name": "8–10 分钟",
+"value": 20
+},
+{
+"name": "10–12 分钟",
+"value": 10
+}
+],
+"callout": "{count} 次在 4–8 分钟内完成"
+},
+"racetrack": {
+"layout": "racetrack",
+"title": "把变化，\n放在同一把尺上",
+"sub": "五项操作的完成用时：方格是上一版，小车是本轮，越靠左越快",
+"unit": "分钟",
+"items": [
+{
+"name": "资料查找",
+"before": 24,
+"after": 15
+},
+{
+"name": "内容整理",
+"before": 28,
+"after": 18
+},
+{
+"name": "结构搭建",
+"before": 20,
+"after": 14
+},
+{
+"name": "反馈归纳",
+"before": 16,
+"after": 10
+},
+{
+"name": "交付检查",
+"before": 12,
+"after": 9
+}
+],
+"callout": "{name}省得最多"
+},
+"railway": {
+"layout": "railway",
+"title": "每一次判断，\n都有下一步",
+"sub": "证据不够就补充，试用未达标就调整，让反馈回到行动",
+"items": [
+{
+"name": "收集线索",
+"text": "明确要解决的问题"
+},
+{
+"ask": "证据\n充分吗",
+"fix": "补充证据",
+"fix_text": "继续访谈与观察"
+},
+{
+"name": "制作小样",
+"text": "用最少要素验证"
+},
+{
+"name": "试用验证",
+"text": "记录真实反馈"
+},
+{
+"ask": "达到\n目标吗",
+"fix": "调整后再测",
+"back": "制作小样"
+},
+{
+"name": "定稿交付",
+"text": "记录可复用的方法"
+}
+]
+},
+"layers": {
+"layout": "layers",
+"title": "累积的成果，\n来自不同的贡献",
+"sub": "每周末累计完成的成果条目，按研究、制作与验证分类",
+"unit": "条",
+"periods": [
+"第 1 周",
+"第 2 周",
+"第 3 周",
+"第 4 周",
+"第 5 周",
+"第 6 周"
+],
+"items": [
+{
+"name": "研究",
+"values": [
+18,
+20,
+22,
+24,
+26,
+28
+]
+},
+{
+"name": "制作",
+"values": [
+8,
+16,
+27,
+40,
+50,
+62
+]
+},
+{
+"name": "验证",
+"values": [
+4,
+8,
+15,
+22,
+32,
+40
+]
+}
+],
+"callout": "{last_period}总成果"
+},
+"bead-maze": {
+"layout": "bead-maze",
+"title": "关注的重点，\n也在持续变化",
+"sub": "四类反馈在三轮评审中的优先级，排名越靠上越优先",
+"rounds": [
+"第一轮",
+"第二轮",
+"第三轮"
+],
+"items": [
+{
+"name": "稳定性",
+"ranks": [
+1,
+1,
+2
+]
+},
+{
+"name": "清晰度",
+"ranks": [
+2,
+3,
+3
+]
+},
+{
+"name": "易用性",
+"ranks": [
+3,
+2,
+1
+]
+},
+{
+"name": "完整性",
+"ranks": [
+4,
+4,
+4
+]
+}
+]
+},
+"score-slats": {
+"layout": "score-slats",
+"title": "让选择，\n有一套共同的标准",
+"sub": "各维度满分 100，木板越宽权重越高，圆木片是这一项的最高分",
+"options": [
+"方案 A",
+"方案 B",
+"方案 C"
+],
+"items": [
+{
+"name": "完成质量",
+"weight": 35,
+"scores": [
+92,
+86,
+78
+]
+},
+{
+"name": "成本控制",
+"weight": 25,
+"scores": [
+64,
+84,
+92
+]
+},
+{
+"name": "交付速度",
+"weight": 25,
+"scores": [
+80,
+88,
+82
+]
+},
+{
+"name": "维护便利",
+"weight": 15,
+"scores": [
+72,
+86,
+94
+]
+}
+]
+},
+"hangtags": {
+"layout": "hangtags",
+"title": "把目标拆开，\n找到可执行的起点",
+"sub": "从最终成果到工作模块，再落到具体交付",
+"root": "完整方案",
+"items": [
+{
+"name": "内容系统",
+"items": [
+{
+"name": "核心叙事",
+"text": "把主张说清楚"
+},
+{
+"name": "素材档案",
+"text": "为依据保留出处"
+}
+]
+},
+{
+"name": "体验结构",
+"items": [
+{
+"name": "操作路径",
+"text": "把步骤连接起来"
+},
+{
+"name": "交互样稿",
+"text": "让关键动作可验证"
+}
+]
+},
+{
+"name": "交付保障",
+"items": [
+{
+"name": "质量清单",
+"text": "统一验收标准"
+},
+{
+"name": "复用规范",
+"text": "让方法可以延续"
+}
+]
+}
+]
+},
+"fishbone": {
+"layout": "fishbone",
+"title": "沿着结果，\n追问背后的原因",
+"sub": "从目标、流程、信息与协作四个方向，梳理值得验证的线索",
+"head": "交付反复",
+"head_text": "需要解释的现象",
+"items": [
+{
+"name": "目标",
+"causes": [
+"标准不清",
+"范围变动"
+]
+},
+{
+"name": "流程",
+"causes": [
+"反馈过晚",
+"缺少检查"
+]
+},
+{
+"name": "信息",
+"causes": [
+"资料分散",
+"版本混乱"
+]
+},
+{
+"name": "协作",
+"causes": [
+"职责重叠",
+"决策滞后"
+]
+}
+]
+},
+"statement": {
+"layout": "statement",
+"title": "先让一件事成立\n再让整个系统生长",
+"sub": "从一个可靠的部分，\n走向一个能够持续运转的整体"
+},
+"workbench": {
+"layout": "workbench",
+"title": "让想法落地，\n靠这四个动作",
+"sub": "把每一步做实，让成果自然连接",
+"items": [
+{
+"name": "收集",
+"text": "把真实记录整理好\n留下可回看的材料"
+},
+{
+"name": "组合",
+"text": "找到关键关系\n搭建最小可用的结构"
+},
+{
+"name": "验证",
+"text": "用一次小范围试用\n检验最重要的假设"
+},
+{
+"name": "交付",
+"text": "留下成果与方法\n为下一次迭代铺路"
+}
+]
+},
+"folding-ruler": {
+"layout": "folding-ruler",
+"title": "这把椅子，\n分五章讲",
+"sub": "它能拆开寄，\n收到的人自己就能装好",
+"items": [
+{
+"name": "为什么重做",
+"text": "十把里有三把在路上磕坏"
+},
+{
+"name": "拆成七块",
+"text": "一只纸箱就能寄走"
+},
+{
+"name": "不用螺丝",
+"text": "榫头敲紧，也能再拆开"
+},
+{
+"name": "自己动手装",
+"text": "第一次装，平均 18 分钟"
+},
+{
+"name": "明年做什么",
+"text": "先做一张配套的桌子"
+}
+]
+},
+"chapter-number": {
+"layout": "chapter-number",
+"title": "一把椅子，\n拆成七块",
+"sub": "每一块都能单独寄，\n坏了也能单独换",
+"number": 2
+},
+"rowboat": {
+"layout": "rowboat",
+"title": "同一条船上\n的五个人",
+"sub": "从画图到寄出，每一段都有人管",
+"items": [
+{
+"name": "林舟",
+"text": "画图"
+},
+{
+"name": "沈禾",
+"text": "选木料"
+},
+{
+"name": "乔木",
+"text": "开榫头"
+},
+{
+"name": "何苗",
+"text": "试着装"
+},
+{
+"name": "罗一帆",
+"text": "打包寄出"
+}
+]
+},
+"quote-marks": {
+"layout": "quote-marks",
+"title": "装完我才发现\n一颗螺丝都没用上",
+"by": "何苗，第一次试装，用了 18 分钟"
+},
+"counter": {
+"layout": "counter",
+"title": "改成拆开寄，\n今年寄出去了",
+"sub": "路上磕坏的只有 2 把，换一块木头就修好了",
+"value": 1284,
+"unit": "把"
+},
+"two-chairs": {
+"layout": "two-chairs",
+"title": "第一次买的人，\n都会先问两件事",
+"sub": "怕自己装不好，也怕装错了没法改",
+"items": [
+"我没装过家具，能装好吗？",
+"能。一共七块，对准了往里推，大概 18 分钟。",
+"装错了，还能拆开吗？",
+"能。把榫头敲松，抽出来重装就行。"
+],
+"left": "买椅子的人",
+"right": "做椅子的人"
+},
+"weights": {
+"layout": "weights",
+"title": "记住这把椅子，\n四个数字就够",
+"sub": "第一次来买的人，问得最多的也是这四样",
+"items": [
+{
+"value": "7",
+"unit": "块",
+"text": "拆开装一只纸箱"
+},
+{
+"value": "18",
+"unit": "分钟",
+"text": "第一次自己装"
+},
+{
+"value": "6",
+"unit": "公斤",
+"text": "一个人搬得动"
+},
+{
+"value": "0",
+"unit": "颗螺丝",
+"text": "全靠榫头"
+}
+]
+},
+"easel": {
+"layout": "easel",
+"title": "说明书只有\n一张图",
+"sub": "一共七块，\n按编号往里推就行",
+"photo": "media/chair-plan.webp",
+"alt": "椅子的装配图：七块木头拆开画在一起，标着 1 到 7"
+},
+"photo-shelf": {
+"layout": "photo-shelf",
+"title": "坐板和靠背的颜色，\n有六种配法",
+"sub": "下单时挑一种，以后想换，单买一块板就行",
+"items": [
+{
+"name": "红靠背配蓝坐板",
+"photo": "media/chair-color-1.webp"
+},
+{
+"name": "全红",
+"photo": "media/chair-color-2.webp"
+},
+{
+"name": "全蓝",
+"photo": "media/chair-color-3.webp"
+},
+{
+"name": "奶白",
+"photo": "media/chair-color-4.webp"
+},
+{
+"name": "墨黑",
+"photo": "media/chair-color-5.webp"
+},
+{
+"name": "原木",
+"photo": "media/chair-color-6.webp"
+}
+]
+},
+"sliding-door": {
+"layout": "sliding-door",
+"title": "同样大的地方，\n能放六把椅子",
+"sub": "以前整把装，箱子里一大半是空的",
+"items": [
+{
+"name": "以前",
+"text": "整把装，只放得下一把",
+"photo": "media/box-before.webp"
+},
+{
+"name": "现在",
+"text": "拆开装，放得下六把",
+"photo": "media/box-after.webp"
+}
+]
+},
+"hooks": {
+"layout": "hooks",
+"title": "从第一张图，\n到寄出 1284 把",
+"sub": "从动笔到现在，一年零九个月",
+"items": [
+{
+"when": "去年",
+"value": "3",
+"unit": "月",
+"text": "在饭桌上\n画出第一张图"
+},
+{
+"when": "去年",
+"value": "6",
+"unit": "月",
+"text": "整把寄出十把\n路上坏了三把"
+},
+{
+"when": "去年",
+"value": "10",
+"unit": "月",
+"text": "改成拆开寄\n一共七块"
+},
+{
+"when": "今年",
+"value": "2",
+"unit": "月",
+"text": "去掉最后\n一颗螺丝"
+},
+{
+"when": "今年",
+"value": "5",
+"unit": "月",
+"text": "新手自己装\n18 分钟装好"
+},
+{
+"when": "今年",
+"value": "12",
+"unit": "月",
+"text": "寄出 1284 把\n路上只坏两把"
+}
+]
+},
+"ring": {
+"layout": "ring",
+"title": "坏了一块，\n换一块接着用",
+"sub": "从拍照到收到新板，\n平均四天",
+"core": "旧木头\n一块不扔",
+"items": [
+{
+"name": "拍张照片",
+"text": "坏的那块，正反面都拍"
+},
+{
+"name": "寄出新板",
+"text": "只寄坏的那一块"
+},
+{
+"name": "自己换上",
+"text": "榫头敲松，换好再敲紧"
+},
+{
+"name": "寄回旧板",
+"text": "用装新板的那只纸箱"
+},
+{
+"name": "磨平重刷",
+"text": "修好的板，留给下一个人"
+}
+]
+},
+"gears": {
+"layout": "gears",
+"title": "只改了一处，\n价格降了 60 元",
+"sub": "椅子改成能拆开，后面的事都跟着动",
+"items": [
+{
+"name": "能拆开",
+"text": "一把拆成七块"
+},
+{
+"name": "箱子小了",
+"text": "同样的地方放六把"
+},
+{
+"name": "运费省了",
+"text": "每把少付 42 元"
+},
+{
+"name": "399 元",
+"text": "以前一把卖 459 元"
+}
+]
+},
+"bowls": {
+"layout": "bowls",
+"title": "先照顾好\n买过椅子的人",
+"sub": "他们说一句好，比我们说十句管用",
+"items": [
+{
+"name": "买过的人",
+"text": "1284 位，坏了一块四天换好"
+},
+{
+"name": "他们的朋友",
+"text": "来家里坐过，就会问哪里买"
+},
+{
+"name": "常搬家的人",
+"text": "拆开装进纸箱就能带走"
+},
+{
+"name": "没听说过的人",
+"text": "先请他们到店里坐一坐"
+}
+]
+},
+"overlap": {
+"layout": "overlap",
+"title": "租房的、买房的，\n都想要好修的椅子",
+"sub": "我们问了 126 位客人，买椅子最看重什么",
+"items": [
+{
+"name": "租房的人",
+"texts": [
+"一个人搬得动",
+"拆开能带走",
+"价格别太高"
+]
+},
+{
+"name": "买房的人",
+"texts": [
+"能用十年以上",
+"颜色配得上家里",
+"坐一下午不累"
+]
+}
+],
+"both": [
+{
+"name": "都想要",
+"texts": [
+"坏了好修",
+"不用请人装"
+]
+}
+]
+},
+"rainbow": {
+"layout": "rainbow",
+"title": "先做结实，\n再做好看",
+"sub": "里面一层没做好，外面的先不做",
+"items": [
+{
+"name": "选对木头",
+"text": "白蜡木，放干两年"
+},
+{
+"name": "榫头咬紧",
+"text": "不晃，也不用螺丝"
+},
+{
+"name": "坐着舒服",
+"text": "36 个人试坐，改了九次"
+},
+{
+"name": "颜色好看",
+"text": "六种配法，随时能换"
+}
+]
+},
+"float": {
+"layout": "float",
+"title": "看得见的是价格，\n看不见的是工夫",
+"sub": "大半的力气，都花在客人看不见的地方",
+"above": [
+{
+"name": "399 元",
+"text": "客人第一眼看到的"
+}
+],
+"items": [
+{
+"name": "214 张图",
+"text": "最后只用了一张"
+},
+{
+"name": "36 个人试坐",
+"text": "高矮胖瘦都有"
+},
+{
+"name": "九次改榫头",
+"text": "差半毫米就会晃"
+},
+{
+"name": "两年放木料",
+"text": "干透了才不会裂"
+}
+]
+},
+"sliders": {
+"layout": "sliders",
+"title": "两头都想要，\n每次只能偏一头",
+"sub": "做这把椅子的时候，有四件事是这样定的",
+"items": [
+{
+"left": "好看",
+"right": "好坐",
+"value": 78,
+"text": "坐三小时，腰也不酸"
+},
+{
+"left": "便宜",
+"right": "耐用",
+"value": 86,
+"text": "至少能用十年"
+},
+{
+"left": "花样多",
+"right": "好修",
+"value": 66,
+"text": "哪块坏了就换哪块"
+},
+{
+"left": "做得好",
+"right": "做得快",
+"value": 22,
+"text": "一周只做三十把"
+}
+]
+},
+"two-crates": {
+"layout": "two-crates",
+"title": "拆开寄样样都省，\n只多花 18 分钟",
+"left": "整把寄",
+"right": "拆开寄",
+"items": [
+{
+"name": "同样大的地方",
+"left": "只放得下一把",
+"right": "放得下六把",
+"better": "right"
+},
+{
+"name": "路上磕坏",
+"left": "十把坏了三把",
+"right": "1284 把坏了两把",
+"better": "right"
+},
+{
+"name": "运费",
+"left": "一把 78 元",
+"right": "一把 36 元",
+"better": "right"
+},
+{
+"name": "收到以后",
+"left": "拿出来就能坐",
+"right": "自己装 18 分钟",
+"better": "left"
+}
+]
+},
+"switches": {
+"layout": "switches",
+"title": "封箱之前，\n还差两样没放进去",
+"sub": "每寄一把椅子，打包的人都要把这八个开关拨一遍",
+"items": [
+{
+"name": "七块木头",
+"done": "yes"
+},
+{
+"name": "颜色对上",
+"done": "yes"
+},
+{
+"name": "榫头擦净",
+"done": "yes"
+},
+{
+"name": "说明书",
+"done": "no"
+},
+{
+"name": "纸格卡紧",
+"done": "yes"
+},
+{
+"name": "四角垫好",
+"done": "yes"
+},
+{
+"name": "地址核对",
+"done": "yes"
+},
+{
+"name": "小木槌",
+"done": "no"
+}
+]
+},
+"pencils": {
+"layout": "pencils",
+"title": "越到年底，\n寄出去的椅子越多",
+"sub": "今年每个月寄出多少把，全年一共 1284 把",
+"items": [
+{
+"name": "1 月",
+"value": 48
+},
+{
+"name": "2 月",
+"value": 62
+},
+{
+"name": "3 月",
+"value": 70
+},
+{
+"name": "4 月",
+"value": 74
+},
+{
+"name": "5 月",
+"value": 92
+},
+{
+"name": "6 月",
+"value": 110
+},
+{
+"name": "7 月",
+"value": 104
+},
+{
+"name": "8 月",
+"value": 118
+},
+{
+"name": "9 月",
+"value": 132
+},
+{
+"name": "10 月",
+"value": 146
+},
+{
+"name": "11 月",
+"value": 186
+},
+{
+"name": "12 月",
+"value": 142
+}
+]
+},
+"staircase": {
+"layout": "staircase",
+"title": "1284 把椅子，\n是谁买走的",
+"sub": "四类客人订了 1402 把，中途取消 118 把",
+"items": [
+{
+"name": "老客人再买",
+"value": 236
+},
+{
+"name": "朋友介绍",
+"value": 438
+},
+{
+"name": "到店试坐",
+"value": 372
+},
+{
+"name": "网上下单",
+"value": 356
+},
+{
+"name": "寄出前取消",
+"value": -118
+}
+],
+"total": "一共寄出"
+},
+"xylophone": {
+"layout": "xylophone",
+"title": "椅子上换得最多的，\n是坐板",
+"sub": "今年有 314 位客人只单买了一块木头，按换在哪儿排一排",
+"items": [
+{
+"name": "坐板",
+"value": 92
+},
+{
+"name": "靠背",
+"value": 76
+},
+{
+"name": "扶手",
+"value": 57
+},
+{
+"name": "后腿",
+"value": 41
+},
+{
+"name": "前腿",
+"value": 30
+},
+{
+"name": "横撑",
+"value": 18
+}
+]
+},
+"yarn-board": {
+"layout": "yarn-board",
+"title": "改了九次，\n最难装变成了最好装",
+"sub": "每改一次，都请 36 个人来试，按 10 分打分",
+"points": [
+"第 1 次",
+"第 2 次",
+"第 3 次",
+"第 4 次",
+"第 5 次",
+"第 6 次",
+"第 7 次",
+"第 8 次",
+"第 9 次"
+],
+"items": [
+{
+"name": "好装",
+"values": [
+3.1,
+3.6,
+4.2,
+5.3,
+5.8,
+6.9,
+7.7,
+8.9,
+9.6
+]
+},
+{
+"name": "好坐",
+"values": [
+5.6,
+5.9,
+5.7,
+6.4,
+6.8,
+7.4,
+7.9,
+8.2,
+8.6
+]
+},
+{
+"name": "好看",
+"values": [
+7.1,
+6.9,
+7.2,
+7,
+7.3,
+7.2,
+7.5,
+7.4,
+7.6
+]
+}
+]
+},
+"hundred": {
+"layout": "hundred",
+"title": "一百个人自己装，\n七十一个一次装对",
+"sub": "问了 100 位第一次自己装椅子的客人，一个小人就是一位",
+"items": [
+{
+"name": "一次就装对",
+"value": 71
+},
+{
+"name": "装反一块，拆开重来",
+"value": 22
+},
+{
+"name": "打电话来问",
+"value": 7
+}
+]
+},
+"kitchen-scale": {
+"layout": "kitchen-scale",
+"title": "收回来的旧木板，\n离目标还差一截",
+"sub": "换下来的板寄回来，磨平重刷，还能再用",
+"value": 186,
+"goal": 240,
+"unit": "公斤",
+"name": "公斤，已经收回来",
+"goal_text": "今年的目标"
+},
+"spools": {
+"layout": "spools",
+"title": "配套的桌子，\n桌面快做好了",
+"sub": "明年和椅子一起卖，五样东西各做到了百分之几",
+"items": [
+{
+"name": "桌面",
+"value": 96
+},
+{
+"name": "桌腿",
+"value": 82
+},
+{
+"name": "榫头",
+"value": 64
+},
+{
+"name": "说明书",
+"value": 35
+},
+{
+"name": "纸箱",
+"value": 18
+}
+]
+},
+"shuttles": {
+"layout": "shuttles",
+"title": "新客人看价格，\n老客人看好修",
+"sub": "买椅子最看重哪一样，两边各问了 100 个人",
+"left": "第一次买的人",
+"right": "买过的人",
+"items": [
+{
+"name": "价格",
+"left": 38,
+"right": 12
+},
+{
+"name": "好看",
+"left": 26,
+"right": 14
+},
+{
+"name": "好装",
+"left": 18,
+"right": 10
+},
+{
+"name": "坐着舒服",
+"left": 12,
+"right": 28
+},
+{
+"name": "坏了好修",
+"left": 6,
+"right": 36
+}
+]
+},
+"island": {
+"layout": "island",
+"title": "想先坐一坐，\n有五个地方",
+"sub": "每处都摆着两把椅子，不用预约",
+"items": [
+{
+"name": "老街书店",
+"text": "128 人坐过",
+"x": 14,
+"y": 44
+},
+{
+"name": "江边茶馆",
+"text": "96 人坐过",
+"x": 41,
+"y": 91
+},
+{
+"name": "大学图书馆",
+"text": "214 人坐过",
+"x": 62,
+"y": 25
+},
+{
+"name": "山脚民宿",
+"text": "57 人坐过",
+"x": 43,
+"y": 30
+},
+{
+"name": "新区商场",
+"text": "163 人坐过",
+"x": 82,
+"y": 74
+}
+],
+"hot": "大学图书馆"
+},
+"calendar": {
+"layout": "calendar",
+"title": "三月里，\n有四天要记住",
+"year": 2027,
+"month": 3,
+"items": [
+{
+"day": 5,
+"text": "木料送到工坊"
+},
+{
+"day": 12,
+"text": "第一张桌子装好"
+},
+{
+"day": 20,
+"text": "请十位客人来试装"
+},
+{
+"day": 31,
+"text": "定下卖多少钱"
+}
+],
+"hot": 20
+},
+"tree-rings": {
+"layout": "tree-rings",
+"title": "明年做什么",
+"sub": "先做一张配套的桌子",
+"number": 5
+},
+"card-rack": {
+"layout": "card-rack",
+"title": "一周做三十把，\n每天只做一件事",
+"sub": "工坊一共五个人，周一到周五这样排",
+"items": [
+{
+"day": "周一",
+"value": "210 块",
+"name": "选木料",
+"text": "有节疤的挑出来，放到一边"
+},
+{
+"day": "周二",
+"value": "7 种",
+"name": "锯成形",
+"text": "照着七块样板，一种一种锯"
+},
+{
+"day": "周三",
+"value": "0.5 毫米",
+"name": "开榫头",
+"text": "差过这个数，装上去就会晃"
+},
+{
+"day": "周四",
+"value": "6 种颜色",
+"name": "磨平上漆",
+"text": "六个架子，分开晾干"
+},
+{
+"day": "周五",
+"value": "30 把",
+"name": "装箱寄出",
+"text": "封箱以前，每把先试装一遍"
+}
+],
+"hot": "周五"
+},
+"sundial": {
+"layout": "sundial",
+"title": "三月二十日，\n来工坊待一天",
+"sub": "只请十位客人，从早上十点到下午五点",
+"items": [
+{
+"time": "10:00",
+"text": "先坐一坐"
+},
+{
+"time": "11:30",
+"text": "自己装一把"
+},
+{
+"time": "13:00",
+"text": "一起吃午饭"
+},
+{
+"time": "14:00",
+"text": "去看木料"
+},
+{
+"time": "15:30",
+"text": "试装新桌子"
+},
+{
+"time": "17:00",
+"text": "带一把回家"
+}
+],
+"hot": "11:30"
+},
+"climbing-wall": {
+"layout": "climbing-wall",
+"title": "从十张桌子，\n做到一千张",
+"items": [
+{
+"name": "先做十张",
+"text": "给自己和朋友用"
+},
+{
+"name": "请人试装",
+"text": "看他们卡在哪一步"
+},
+{
+"name": "改到顺手",
+"text": "十个人里，九个一次装对"
+},
+{
+"name": "定下价格",
+"text": "比椅子贵一点，还能拆开寄"
+},
+{
+"name": "开始接单",
+"text": "第一个月，先接一百张"
+},
+{
+"name": "寄出一千张",
+"text": "到明年年底"
+}
+]
+},
+"marble-run": {
+"layout": "marble-run",
+"title": "装到一半，\n客人的心情最低",
+"sub": "请 36 位客人给每一步打分，满分 10 分，这是平均分",
+"items": [
+{
+"name": "下单",
+"value": 7
+},
+{
+"name": "等快递",
+"value": 5
+},
+{
+"name": "开箱",
+"value": 8
+},
+{
+"name": "看说明书",
+"value": 6
+},
+{
+"name": "装到一半",
+"value": 3
+},
+{
+"name": "全部装好",
+"value": 9
+},
+{
+"name": "坐上去",
+"value": 10
+}
+],
+"max": 10
+},
+"fork": {
+"layout": "fork",
+"title": "椅子出了问题，\n照这四种修",
+"sub": "先看是哪一种，红的那种最常见",
+"items": [
+{
+"name": "坐着会晃",
+"text": "把榫头再敲紧一点"
+},
+{
+"name": "断了一块",
+"text": "单买那一块，四天寄到"
+},
+{
+"name": "掉了漆",
+"text": "寄回来重刷，不收钱"
+},
+{
+"name": "装反了",
+"text": "敲松抽出来，重新装"
+}
+],
+"hot": "断了一块"
+},
+"shelf-plan": {
+"layout": "shelf-plan",
+"title": "四个组同时动手，\n五月交出一百张",
+"sub": "明年一月到五月，做配套的桌子",
+"periods": [
+"1 月",
+"2 月",
+"3 月",
+"4 月",
+"5 月"
+],
+"items": [
+{
+"name": "设计组",
+"jobs": [
+{
+"name": "画图纸",
+"start": 0,
+"end": 1.5
+},
+{
+"name": "按试装意见改",
+"start": 2.7,
+"end": 4
+}
+]
+},
+{
+"name": "木工组",
+"jobs": [
+{
+"name": "选木料",
+"start": 0.8,
+"end": 2.1
+},
+{
+"name": "做十张样品",
+"start": 2.1,
+"end": 3
+},
+{
+"name": "做第一批，一百张",
+"start": 3,
+"end": 5
+}
+]
+},
+{
+"name": "包装组",
+"jobs": [
+{
+"name": "设计纸箱",
+"start": 1,
+"end": 2.5
+},
+{
+"name": "从一米高往下摔",
+"start": 2.7,
+"end": 4.2
+}
+]
+},
+{
+"name": "客服组",
+"jobs": [
+{
+"name": "约十位客人",
+"start": 1.5,
+"end": 2.64
+},
+{
+"name": "定价格、接订单",
+"start": 3,
+"end": 5
+}
+]
+}
+],
+"hot": "做第一批，一百张"
+},
+"funnel": {
+"layout": "funnel",
+"title": "肯坐下试的人，\n一半多都买了",
+"sub": "五个地方都摆着椅子，今年路过的人是这样一步步留下来的",
+"items": [
+{
+"name": "看见椅子",
+"value": 4600
+},
+{
+"name": "停下来摸",
+"value": 1840
+},
+{
+"name": "坐下试试",
+"value": 658
+},
+{
+"name": "当场买走",
+"value": 372
+}
+]
+},
+"swot": {
+"layout": "swot",
+"title": "手艺够好，\n缺的是产能",
+"items": [
+{
+"name": "长处",
+"texts": [
+"不用一颗螺丝，18 分钟装好",
+"坏了一块，只换那一块"
+]
+},
+{
+"name": "短处",
+"texts": [
+"五个人，一周只做得出三十把",
+"木料要先放两年才能用"
+]
+},
+{
+"name": "机会",
+"texts": [
+"租房的人，想要搬得走的椅子",
+"旧木板收回来还能再用"
+]
+},
+{
+"name": "风险",
+"texts": [
+"木料一年涨了 12%",
+"大厂也开始做拆装椅"
+]
+}
+]
+},
+"pressure": {
+"layout": "pressure",
+"title": "五股力量一起挤，\n最狠的是木料涨价",
+"sub": "木料越粗，挤得越狠",
+"items": [
+{
+"name": "同行",
+"text": "一年里多了六家",
+"value": 3
+},
+{
+"name": "新对手",
+"text": "照着图纸就能开工",
+"value": 2
+},
+{
+"name": "客人",
+"text": "比过三家才下单",
+"value": 3
+},
+{
+"name": "折叠椅",
+"text": "一把只卖 99 元",
+"value": 4
+},
+{
+"name": "木料商",
+"text": "木料一年涨了 12%",
+"value": 5
+}
+]
+},
+"toy-house": {
+"layout": "toy-house",
+"title": "卖一把椅子，\n管修一辈子",
+"items": [
+{
+"at": "partners",
+"name": "谁来帮忙",
+"text": "两家木料行，一家物流",
+"figures": [
+"wood",
+"dark"
+]
+},
+{
+"at": "work",
+"name": "每天做什么",
+"text": "选料、开榫、装箱寄出"
+},
+{
+"at": "assets",
+"name": "靠什么做",
+"text": "五个木匠，一间工坊"
+},
+{
+"at": "value",
+"name": "客人图什么",
+"text": "坏了一块，只换那一块",
+"figures": [
+"chair"
+]
+},
+{
+"at": "care",
+"name": "怎么留住人",
+"text": "要换哪块，四天寄到"
+},
+{
+"at": "shops",
+"name": "在哪儿卖",
+"text": "网店下单，五处试坐"
+},
+{
+"at": "buyers",
+"name": "卖给谁",
+"text": "租房住，常搬家的人",
+"figures": [
+"blue",
+"ivory"
+]
+},
+{
+"at": "cost",
+"name": "钱花在哪",
+"text": "木料最多，其次是工钱和运费"
+},
+{
+"at": "income",
+"name": "钱从哪来",
+"text": "整把椅子 399 元，也单卖一块木头"
+}
+]
+},
+"bridge": {
+"layout": "bridge",
+"title": "想一周做六十把，\n还差三块板",
+"start": [
+{
+"name": "现在",
+"value": "30 把",
+"text": "一周做得出"
+}
+],
+"goal": [
+{
+"name": "明年",
+"value": "60 把",
+"text": "一周要做到"
+}
+],
+"items": [
+{
+"name": "人手",
+"text": "再招三个木匠"
+},
+{
+"name": "木料",
+"text": "提前两年备好"
+},
+{
+"name": "机器",
+"text": "添一台刨床"
+}
+]
+},
+"pyramid": {
+"layout": "pyramid",
+"title": "改好这把椅子的，\n是这三十六个人",
+"sub": "从下往上，人越来越少，也越来越懂它",
+"items": [
+{
+"name": "36 人",
+"text": "陪我们改图纸"
+},
+{
+"name": "158 人",
+"text": "带朋友来买"
+},
+{
+"name": "236 人",
+"text": "又买了一把"
+},
+{
+"name": "1,284 人",
+"text": "买过一把"
+}
+]
+},
+"expanding-rack": {
+"layout": "expanding-rack",
+"title": "问了四十个人，\n只为改好一处",
+"sub": "先放开想，再收拢定，这样来两遍",
+"items": [
+{
+"name": "放开问",
+"value": "40 位",
+"text": "哪里不舒服"
+},
+{
+"name": "收拢",
+"value": "1 处",
+"text": "扶手硌手"
+},
+{
+"name": "放开画",
+"value": "12 版",
+"text": "扶手该怎么弯"
+},
+{
+"name": "收拢",
+"value": "1 版",
+"text": "摸着最顺手的"
+}
+]
+},
+"balance": {
+"layout": "balance",
+"title": "第二间工坊，\n明年先不开",
+"left": "明年就开",
+"right": "先不开",
+"left_items": [
+{
+"name": "南方客人收货快",
+"weight": 2
+},
+{
+"name": "运费能省三成",
+"weight": 1
+},
+{
+"name": "能多招几个人",
+"weight": 1
+}
+],
+"right_items": [
+{
+"name": "房租一年三十万",
+"weight": 3
+},
+{
+"name": "好木匠难找",
+"weight": 2
+},
+{
+"name": "这一间还没做满",
+"weight": 2
+}
+]
+},
+"mind-tree": {
+"layout": "mind-tree",
+"title": "一把椅子，\n还能当什么",
+"sub": "问了 36 位客人",
+"items": [
+{
+"name": "小梯子",
+"text": "够得着柜顶"
+},
+{
+"name": "床头柜",
+"text": "放台灯和书"
+},
+{
+"name": "花架",
+"text": "摆在窗边晒太阳"
+},
+{
+"name": "换鞋凳",
+"text": "说的人最多"
+},
+{
+"name": "衣架",
+"text": "搭明天穿的"
+},
+{
+"name": "猫窝",
+"text": "铺条毯子就行"
+}
+],
+"hot": "换鞋凳"
+},
+"arrow": {
+"layout": "arrow",
+"title": "一把椅子，\n最赚的是榫头",
+"sub": "卖出一把，每一步各赚多少",
+"items": [
+{
+"name": "选木料",
+"value": "12 元",
+"text": "木头明码标价，压不下来"
+},
+{
+"name": "锯零件",
+"value": "18 元",
+"text": "一次锯十把的料"
+},
+{
+"name": "开榫头",
+"value": "64 元",
+"text": "别人用螺丝，我们不用"
+},
+{
+"name": "上漆",
+"value": "15 元",
+"text": "六种颜色一个价"
+},
+{
+"name": "寄出去",
+"value": "6 元",
+"text": "拆开寄，只占一个小箱子"
+}
+],
+"total": [
+{
+"name": "一把赚",
+"value": "115 元"
+}
+]
+},
+"smile": {
+"layout": "smile",
+"title": "客人只记得，\n开头和结尾",
+"sub": "装完一个月再问，每一步还有多少人记得",
+"items": [
+{
+"name": "拆开纸箱",
+"value": "92%"
+},
+{
+"name": "认零件",
+"value": "45%"
+},
+{
+"name": "敲榫头",
+"value": "28%"
+},
+{
+"name": "擦木粉",
+"value": "39%"
+},
+{
+"name": "第一次坐上去",
+"value": "97%"
+}
+],
+"hot": [
+"拆开纸箱",
+"第一次坐上去"
+]
+},
+"target": {
+"layout": "target",
+"title": "只有一个目标：\n坏了三天修好",
+"sub": "箭离红心越近，做得越满",
+"items": [
+{
+"name": "零件当天寄出去",
+"value": 92
+},
+{
+"name": "旧木板收回 240 公斤",
+"value": 77
+},
+{
+"name": "客人自己就能换好",
+"value": 61
+}
+]
+},
+"letter": {
+"layout": "letter",
+"title": "多出来的\n那块小木楔",
+"paragraphs": [
+"第一把椅子寄出去那天，我们谁也没睡好。怕路上碰坏，怕客人不会装，怕半夜有人打电话来。",
+"后来电话真的来了，是一位姓周的老人。老人说椅子装好了，坐着很稳，就是想问问，多出来的那块小木楔是干什么用的。",
+"那是我们怕松，偷偷多放的一块。老人说：“用不着，很紧。”",
+"从那天起，箱子里再也没多放过东西。但每一个榫头，我们都多敲一遍。"
+],
+"sign": "林舟，二〇二七年春天"
+},
+"folding-screen": {
+"layout": "folding-screen",
+"title": "坐过的人\n这么说",
+"items": [
+{
+"text": "一年搬了三次家，拆开再装上，一次比一次快。",
+"name": "许晴",
+"role": "租房，一月买的"
+},
+{
+"text": "孩子画了一只猫，就在坐板上，我没舍得擦。",
+"name": "陆远",
+"role": "家里有两个孩子"
+},
+{
+"text": "断了一条腿，打个电话，四天就换好了。",
+"name": "方老师",
+"role": "退休以后天天坐着看书"
+}
+]
+},
+"circled": {
+"layout": "circled",
+"title": "椅子做得好不好，\n别看新的时候，\n要看*十年以后*。",
+"by": "乔木，在工坊开榫头"
+},
+"portrait": {
+"layout": "portrait",
+"title": "林舟，\n画图的人",
+"sub": "椅子上每一处弯，都先在林舟的纸上画过几十遍",
+"items": [
+{
+"value": "214 张",
+"name": "画过的图，最后只用了一张"
+},
+{
+"value": "9 次",
+"name": "改榫头，差半毫米就会晃"
+},
+{
+"value": "21 个月",
+"name": "从第一张图，到寄出 1284 把"
+}
+],
+"doll": 2
+},
+"windows": {
+"layout": "windows",
+"title": "下单以前，\n都会问这四件事",
+"items": [
+{
+"name": "自己不会装，怎么办？",
+"text": "打电话来，我们陪着你装完。"
+},
+{
+"name": "能用多少年？",
+"text": "至少十年。哪块坏了，就换哪块。"
+},
+{
+"name": "胖一点的人能坐吗？",
+"text": "两个大人一起坐，也不晃。"
+},
+{
+"name": "买回去不喜欢，能退吗？",
+"text": "三十天内都能退。装过了也没关系，拆开放回纸箱就行。"
+}
+]
+},
+"two-words": {
+"layout": "two-words",
+"title": "两块木头自己扣住，\n不用钉子，也不用胶",
+"sub": "凸出来的那头叫榫，凹进去的那头叫卯。推进去就咬住，越坐越紧；想换零件，反着敲几下就能拆开。",
+"items": [
+{
+"name": "榫",
+"text": "sǔn"
+},
+{
+"name": "卯",
+"text": "mǎo"
+}
+]
+},
+"fence": {
+"layout": "fence",
+"title": "进工坊的人，\n先答应这五条",
+"items": [
+{
+"name": "先量两遍",
+"text": "锯短了，就接不回去"
+},
+{
+"name": "拿不准就问",
+"text": "问一句，比锯坏一块便宜"
+},
+{
+"name": "用完放回去",
+"text": "下一个人正等着用"
+},
+{
+"name": "错了当天说",
+"text": "过了夜，可能已经装箱"
+},
+{
+"name": "累了就停手",
+"text": "最后一把，明天再做"
+}
+]
+},
+"stalls": {
+"layout": "stalls",
+"title": "买得越多，\n每把越便宜",
+"items": [
+{
+"name": "买一把",
+"price": "399 元",
+"texts": [
+"自己装，18 分钟",
+"三十天内能退"
+]
+},
+{
+"name": "买四把",
+"price": "1480 元",
+"texts": [
+"每把便宜 29 元",
+"四把可以四种颜色"
+]
+},
+{
+"name": "买十把",
+"price": "3600 元",
+"texts": [
+"每把便宜 39 元",
+"派人上门装好"
+]
+}
+],
+"hot": "买四把"
+},
+"lattice-table": {
+"layout": "lattice-table",
+"title": "哪块坏了，\n单买哪块",
+"sub": "红的这一行换得最多",
+"columns": [
+"哪一块",
+"单买一块",
+"有多重",
+"自己换要多久",
+"今年换了"
+],
+"items": [
+{
+"cells": [
+"坐板",
+"88 元",
+"1.6 公斤",
+"6 分钟",
+"92 块"
+]
+},
+{
+"cells": [
+"靠背",
+"76 元",
+"1.1 公斤",
+"5 分钟",
+"76 块"
+]
+},
+{
+"cells": [
+"扶手",
+"42 元",
+"0.4 公斤",
+"8 分钟",
+"57 块"
+]
+},
+{
+"cells": [
+"后腿",
+"36 元",
+"0.5 公斤",
+"10 分钟",
+"41 块"
+]
+},
+{
+"cells": [
+"前腿",
+"32 元",
+"0.4 公斤",
+"9 分钟",
+"30 块"
+]
+},
+{
+"cells": [
+"横撑",
+"18 元",
+"0.2 公斤",
+"12 分钟",
+"18 块"
+]
+}
+],
+"hot": "坐板"
+},
+"tool-wall": {
+"layout": "tool-wall",
+"title": "少了哪样，\n一眼就看得出来",
+"sub": "每样工具，都有自己的白影子",
+"items": [
+{
+"tool": "mallet",
+"name": "木槌",
+"text": "敲榫头"
+},
+{
+"tool": "saw",
+"name": "手锯",
+"text": "锯零件"
+},
+{
+"tool": "square",
+"name": "直角尺",
+"text": "量直角"
+},
+{
+"tool": "plane",
+"name": "刨子",
+"text": "乔木借走了",
+"missing": "yes"
+},
+{
+"tool": "chisel",
+"name": "凿子",
+"text": "修榫眼"
+},
+{
+"tool": "brush",
+"name": "刷子",
+"text": "刷漆"
+},
+{
+"tool": "pencil",
+"name": "铅笔",
+"text": "画线"
+},
+{
+"tool": "clamp",
+"name": "木夹",
+"text": "夹住木料"
+},
+{
+"tool": "tape",
+"name": "卷尺",
+"text": "量长短"
+},
+{
+"tool": "drill",
+"name": "手摇钻",
+"text": "钻销孔"
+}
+]
+},
+"lamp-parts": {
+"layout": "lamp-parts",
+"title": "一盏台灯，\n也能拆成七块",
+"sub": "桌子做完就轮到它，现在还在试做",
+"items": [
+{
+"part": "base",
+"name": "底座",
+"text": "压得住，碰一下不倒"
+},
+{
+"part": "stem",
+"name": "灯杆",
+"text": "一根白蜡木，三十厘米"
+},
+{
+"part": "ball",
+"name": "圆球",
+"text": "想照哪儿，就转到哪儿"
+},
+{
+"part": "ring",
+"name": "木环",
+"text": "拧紧它，灯头不往下掉"
+},
+{
+"part": "cup",
+"name": "托碗",
+"text": "灯泡坐在里面"
+},
+{
+"part": "bulb",
+"name": "灯泡",
+"text": "坏了自己换"
+},
+{
+"part": "shade",
+"name": "灯罩",
+"text": "光往下走，不刺眼"
+}
+]
+},
+"blueprint": {
+"layout": "blueprint",
+"title": "买之前，先量一量\n家里放不放得下",
+"sub": "装好以后量的，单位都是厘米",
+"items": [
+{
+"at": "h",
+"value": "80",
+"name": "总高"
+},
+{
+"at": "w",
+"value": "77",
+"name": "总宽"
+},
+{
+"at": "sh",
+"value": "37",
+"name": "坐高"
+},
+{
+"at": "d",
+"value": "77",
+"name": "总深"
+},
+{
+"at": "ah",
+"value": "55",
+"name": "扶手高"
+},
+{
+"at": "sw",
+"value": "59",
+"name": "坐板宽"
+},
+{
+"at": "sd",
+"value": "55",
+"name": "坐板深"
+}
+],
+"notes": [
+{
+"name": "画图的人",
+"text": "林舟"
+},
+{
+"name": "木料",
+"text": "白蜡木"
+},
+{
+"name": "一把多重",
+"text": "6 公斤"
+}
+]
+},
+"line-up": {
+"layout": "line-up",
+"title": "同一把椅子，\n一年半改了三回",
+"items": [
+{
+"name": "去年六月",
+"texts": [
+"整把寄，十把坏了三把",
+"一处坏，整把都得换"
+],
+"chair": "a"
+},
+{
+"name": "去年十月",
+"texts": [
+"拆成七块寄，坏得少了",
+"还要拧四颗螺丝"
+],
+"chair": "b"
+},
+{
+"name": "现在这把",
+"texts": [
+"一颗螺丝都不用",
+"哪块坏了，就换哪块"
+],
+"chair": "c"
+}
+],
+"hot": "现在这把"
+},
+"plinths": {
+"layout": "plinths",
+"title": "锯剩下的木头，\n做成六样小东西",
+"sub": "一块都没扔",
+"items": [
+{
+"toy": "top",
+"name": "陀螺",
+"text": "9 元"
+},
+{
+"toy": "pot",
+"name": "笔筒",
+"text": "19 元"
+},
+{
+"toy": "whale",
+"name": "鲸鱼",
+"text": "29 元"
+},
+{
+"toy": "bird",
+"name": "胖小鸟",
+"text": "59 元，卖得最好"
+},
+{
+"toy": "mush",
+"name": "蘑菇",
+"text": "15 元"
+},
+{
+"toy": "duck",
+"name": "拖拉鸭",
+"text": "45 元"
+}
+],
+"hot": "胖小鸟"
+},
+"shavings": {
+"layout": "shavings",
+"title": "好椅子，\n是一层一层刨出来的",
+"sub": "刨到手摸上去不扎，才拿去上漆"
+},
+"hourglass": {
+"layout": "hourglass",
+"title": "请十位客人\n来试装新桌子",
+"sub": "就在三月二十日。木料三天前已经送到，正赶着做样品。",
+"value": 12,
+"unit": "天后",
+"all": 15
+},
+"block-tower": {
+"layout": "block-tower",
+"title": "这三块一抽走，\n明年就悬了",
+"sub": "每一条都先想好了怎么办",
+"items": [
+{
+"name": "木料又涨价",
+"text": "先和两家木料行谈好两年的价"
+},
+{
+"name": "招不到木匠",
+"text": "先做五十把，人齐了再加"
+},
+{
+"name": "桌子试装不过关",
+"text": "四月留出一周，专门拿来改"
+}
+]
+},
+"telescope": {
+"layout": "telescope",
+"title": "往远处看，\n先后排好了三件事",
+"sub": "越往后，事情越大",
+"items": [
+{
+"name": "明年春天",
+"text": "桌子开卖"
+},
+{
+"name": "明年年底",
+"text": "一周做六十把"
+},
+{
+"name": "三年以后",
+"text": "开第二间工坊"
+}
+]
+},
+"question-mark": {
+"layout": "question-mark",
+"title": "换你来说，\n有三件事想问",
+"items": [
+"家里坐得最久的那把椅子，是哪儿来的？",
+"桌子和椅子，你会一起买吗？",
+"试坐的椅子，放在哪儿你会去？"
+]
+},
+"stamp": {
+"layout": "stamp",
+"title": "想来坐一坐，\n先扫这个码",
+"sub": "说好哪天来，我们把椅子擦干净等你",
+"url": "https://example.com",
+"under": "手机扫一扫，约个时间",
+"items": [
+{
+"name": "工坊",
+"text": "河边路 18 号，木料行对面"
+},
+{
+"name": "开门",
+"text": "周二到周日，十点到六点"
+}
+]
+},
+"packing-crate": {
+"layout": "packing-crate",
+"title": "第 1285 把，寄给你",
+"sub": "谢谢你听到最后",
+"label": [
+{
+"name": "收件人：你",
+"text": "一箱七块，轻拿轻放"
+}
+]
+},
+"closing": {
+"layout": "closing",
+"title": "让下一步\n真正发生",
+"sub": "把已经验证的部分，\n带入下一次创造"
+}
+},
+"en": {
+"cover": {
+"layout": "cover",
+"title": "Evolution\nbegins with\nreassembly",
+"sub": "Turn independent parts\ninto a working whole"
+},
+"steps-up": {
+"layout": "steps-up",
+"title": "Turn fragments into\na clear structure",
+"sub": "See the value in each part,\nthen discover how they connect",
+"items": [
+{
+"name": "Keep the material",
+"text": "Find what matters\nin real records"
+},
+{
+"name": "Make connections",
+"text": "Clarify sequence\nand dependencies"
+},
+{
+"name": "Shape the whole",
+"text": "Bring the parts into\none clear expression"
+}
+]
+},
+"beams": {
+"layout": "beams",
+"title": "Less friction,\nmore progress",
+"sub": "Compare the same tasks before and after reorganization.",
+"before": "Before",
+"after": "After",
+"unit": "min",
+"total": "Average time",
+"items": [
+{
+"name": "Find info",
+"before": 12,
+"after": 8
+},
+{
+"name": "Understand",
+"before": 18,
+"after": 12
+},
+{
+"name": "Take action",
+"before": 24,
+"after": 16
+},
+{
+"name": "Confirm",
+"before": 30,
+"after": 20
+}
+]
+},
+"trend": {
+"layout": "trend",
+"title": "Make progress\nvisible",
+"sub": "The same tasks, 100 tests per round,\nacross six rounds.",
+"unit": "%",
+"goal": 80,
+"goal_text": "Target 80%",
+"items": [
+{
+"name": "Baseline",
+"value": 42
+},
+{
+"name": "Round 1",
+"value": 51
+},
+{
+"name": "Round 2",
+"value": 63,
+"note": "Restructure"
+},
+{
+"name": "Round 3",
+"value": 70
+},
+{
+"name": "Round 4",
+"value": 81
+},
+{
+"name": "Round 5",
+"value": 88,
+"note": "Task completion rate"
+}
+]
+},
+"round-table": {
+"layout": "round-table",
+"title": "Let priorities shape\ninvestment",
+"sub": "Divide one time budget among\nthree kinds of work",
+"items": [
+{
+"name": "Production",
+"value": 50,
+"text": "Spend time making it work\nTurn ideas into results"
+},
+{
+"name": "Research",
+"value": 30,
+"text": "Understand the real problem\nGive each choice a reason"
+},
+{
+"name": "Feedback",
+"value": 20,
+"text": "Leave room to review\nand refine the result"
+}
+]
+},
+"tray": {
+"layout": "tray",
+"title": "Start with what is worth doing",
+"sub": "Compare effort and expected value; start where progress is practical.",
+"x": "Effort",
+"y": "Value",
+"cells": [
+"Test first",
+"Phase the work",
+"Small improvements",
+"Defer for now"
+],
+"items": [
+{
+"name": "Clarify copy",
+"x": 2,
+"y": 8.1
+},
+{
+"name": "Improve entry",
+"x": 3.65,
+"y": 6.55
+},
+{
+"name": "Rework flow",
+"x": 7,
+"y": 8
+},
+{
+"name": "Add features",
+"x": 8.4,
+"y": 6.2
+},
+{
+"name": "Refine details",
+"x": 2.7,
+"y": 2.6
+},
+{
+"name": "Full rebuild",
+"x": 7.3,
+"y": 2.2
+}
+]
+},
+"schedule": {
+"layout": "schedule",
+"title": "Give the plan\na workable rhythm",
+"sub": "Six weeks of research, production\nand validation, with clear handoffs.",
+"periods": [
+"Week 1",
+"Week 2",
+"Week 3",
+"Week 4",
+"Week 5",
+"Week 6"
+],
+"unit": "wk/wks",
+"items": [
+{
+"name": "Research",
+"start": 1,
+"end": 2
+},
+{
+"name": "Structure",
+"start": 2,
+"end": 3
+},
+{
+"name": "Production",
+"start": 3,
+"end": 5
+},
+{
+"name": "Test & refine",
+"start": 5,
+"end": 6
+},
+{
+"name": "Handoff",
+"start": 6,
+"end": 6
+}
+],
+"milestone": "Direction agreed",
+"after": 2
+},
+"saw": {
+"layout": "saw",
+"title": "Every change shortens the path",
+"sub": "Total time from preparation to delivery falls from 120 to 78 minutes",
+"start": 120,
+"unit": "min",
+"before": "Before",
+"after": "After",
+"saved": "Total time saved",
+"items": [
+{
+"name": "Less waiting",
+"value": -18
+},
+{
+"name": "Simpler handoffs",
+"value": -14
+},
+{
+"name": "Auto-sort",
+"value": -16
+},
+{
+"name": "Extra review",
+"value": 6
+}
+]
+},
+"barrel": {
+"layout": "barrel",
+"title": "See strengths.\nSpot the gaps.",
+"sub": "Each dimension is scored out of 100",
+"before": "Initial",
+"items": [
+{
+"name": "Clarity",
+"before": 58,
+"value": 86
+},
+{
+"name": "Efficiency",
+"before": 48,
+"value": 78
+},
+{
+"name": "Consistency",
+"before": 64,
+"value": 82
+},
+{
+"name": "Adaptability",
+"before": 42,
+"value": 70
+},
+{
+"name": "Maintainability",
+"before": 50,
+"value": 76
+},
+{
+"name": "Completion",
+"before": 60,
+"value": 88
+}
+]
+},
+"drawers": {
+"layout": "drawers",
+"title": "Find the problems that repeat",
+"sub": "Review 20 collaboration records per project across six stages",
+"unit": "%",
+"columns": [
+"Requirements",
+"Materials",
+"Handoffs",
+"Production",
+"Testing",
+"Delivery"
+],
+"items": [
+{
+"name": "Project A",
+"values": [
+10,
+15,
+30,
+10,
+20,
+5
+]
+},
+{
+"name": "Project B",
+"values": [
+5,
+10,
+25,
+15,
+10,
+5
+]
+},
+{
+"name": "Project C",
+"values": [
+15,
+20,
+40,
+25,
+15,
+10
+]
+},
+{
+"name": "Project D",
+"values": [
+10,
+10,
+35,
+20,
+15,
+5
+]
+},
+{
+"name": "Project E",
+"values": [
+5,
+15,
+30,
+10,
+20,
+10
+]
+}
+],
+"callout": "Average issue rate at handoffs"
+},
+"bentwood": {
+"layout": "bentwood",
+"title": "Trace every signal to its destination",
+"sub": "Follow 100 raw signals through sorting and validation",
+"columns": [
+{
+"name": "Sources",
+"items": [
+"Interviews",
+"Fieldwork",
+"Archives"
+]
+},
+{
+"name": "Sorting",
+"items": [
+"Open questions",
+"Opportunities"
+]
+},
+{
+"name": "Validated",
+"items": [
+"Into the plan",
+"Keep watching"
+]
+}
+],
+"flows": [
+{
+"source": "Interviews",
+"target": "Open questions",
+"value": 30
+},
+{
+"source": "Interviews",
+"target": "Opportunities",
+"value": 15
+},
+{
+"source": "Fieldwork",
+"target": "Open questions",
+"value": 20
+},
+{
+"source": "Fieldwork",
+"target": "Opportunities",
+"value": 15
+},
+{
+"source": "Archives",
+"target": "Open questions",
+"value": 10
+},
+{
+"source": "Archives",
+"target": "Opportunities",
+"value": 10
+},
+{
+"source": "Open questions",
+"target": "Into the plan",
+"value": 40
+},
+{
+"source": "Open questions",
+"target": "Keep watching",
+"value": 20
+},
+{
+"source": "Opportunities",
+"target": "Into the plan",
+"value": 15
+},
+{
+"source": "Opportunities",
+"target": "Keep watching",
+"value": 25
+}
+]
+},
+"hills": {
+"layout": "hills",
+"title": "Beyond averages, seek consistency",
+"sub": "Compare completion-time distributions across 20 runs of each process",
+"unit": "min",
+"items": [
+{
+"name": "Original",
+"min": 10,
+"q1": 18,
+"median": 24,
+"q3": 30,
+"max": 38
+},
+{
+"name": "Adjusted",
+"min": 9,
+"q1": 13,
+"median": 17,
+"q3": 21,
+"max": 29
+},
+{
+"name": "Standardized",
+"min": 8,
+"q1": 11,
+"median": 14,
+"q3": 16,
+"max": 22
+}
+],
+"callout": "Median down {diff} min"
+},
+"pounding-bench": {
+"layout": "pounding-bench",
+"title": "Put progress beside the target",
+"sub": "Compare current completion and this round's target on one scale",
+"items": [
+{
+"name": "Content prep",
+"value": 92,
+"goal": 90
+},
+{
+"name": "Structure",
+"value": 86,
+"goal": 90
+},
+{
+"name": "Production",
+"value": 73,
+"goal": 85
+},
+{
+"name": "Final checks",
+"value": 65,
+"goal": 80
+}
+]
+},
+"seesaw": {
+"layout": "seesaw",
+"title": "Tackle the biggest causes first",
+"sub": "Of 100 issue records, the top {n} causes account for {pct}",
+"heavy": "Top {n} causes",
+"light": "Other {n} causes",
+"items": [
+{
+"name": "Poor handoffs",
+"value": 35
+},
+{
+"name": "Scope changes",
+"value": 27
+},
+{
+"name": "Missing info",
+"value": 18
+},
+{
+"name": "Reconfirming",
+"value": 10
+},
+{
+"name": "Tool friction",
+"value": 6
+},
+{
+"name": "Other",
+"value": 4
+}
+]
+},
+"stacks": {
+"layout": "stacks",
+"title": "Make more time for creation",
+"sub": "Keep total hours constant and compare the share of three types of work",
+"series": [
+"Production",
+"Research",
+"Coordination"
+],
+"items": [
+{
+"name": "Baseline",
+"values": [
+40,
+25,
+35
+]
+},
+{
+"name": "Round 1",
+"values": [
+50,
+25,
+25
+]
+},
+{
+"name": "Round 2",
+"values": [
+60,
+22,
+18
+]
+},
+{
+"name": "Round 3",
+"values": [
+70,
+20,
+10
+]
+}
+]
+},
+"pegboard": {
+"layout": "pegboard",
+"title": "Compare effort with outcomes",
+"sub": "Six options compared; disc size and number show trial participants",
+"x": "Effort / person-days",
+"y": "Completion",
+"hot": "D",
+"items": [
+{
+"name": "A",
+"x": 2,
+"y": 48,
+"size": 20
+},
+{
+"name": "B",
+"x": 4,
+"y": 72,
+"size": 40
+},
+{
+"name": "C",
+"x": 6,
+"y": 63,
+"size": 30
+},
+{
+"name": "D",
+"x": 7.5,
+"y": 86,
+"size": 80
+},
+{
+"name": "E",
+"x": 9.5,
+"y": 77,
+"size": 50
+},
+{
+"name": "F",
+"x": 11,
+"y": 89,
+"size": 60
+}
+],
+"callout": "Option {name} completion at {x} person-days"
+},
+"spinning-top": {
+"layout": "spinning-top",
+"title": "See each step. Keep people moving.",
+"sub": "Follow the same {first} people from awareness to continued use",
+"items": [
+{
+"name": "Awareness",
+"value": 800
+},
+{
+"name": "Start trial",
+"value": 520
+},
+{
+"name": "Finish trial",
+"value": 260
+},
+{
+"name": "Keep using",
+"value": 156
+}
+],
+"total": "Overall retention"
+},
+"cabinet": {
+"layout": "cabinet",
+"title": "Where resources go, priorities follow",
+"sub": "100 hours across six work areas; the size of each door is its share",
+"items": [
+{
+"name": "Structure design",
+"value": 40
+},
+{
+"name": "Content production",
+"value": 25
+},
+{
+"name": "Research & testing",
+"value": 15
+},
+{
+"name": "Coordination",
+"value": 10
+},
+{
+"name": "Checks",
+"value": 6
+},
+{
+"name": "Delivery",
+"value": 4
+}
+]
+},
+"signpost": {
+"layout": "signpost",
+"title": "Gains and losses point the way",
+"sub": "Changes since the previous version across six dimensions, each scored out of 100",
+"unit": "points",
+"items": [
+{
+"name": "Clarity",
+"value": 18
+},
+{
+"name": "Usability",
+"value": 12
+},
+{
+"name": "Completion",
+"value": 9
+},
+{
+"name": "Response speed",
+"value": -4
+},
+{
+"name": "Consistency",
+"value": -6
+},
+{
+"name": "Stability",
+"value": -10
+}
+],
+"callout": "{name} dropped most; check it first"
+},
+"bead-tray": {
+"layout": "bead-tray",
+"title": "Beyond the average, see the spread",
+"sub": "Completion time across {total} task runs",
+"bead": "each bead = {k} runs",
+"items": [
+{
+"name": "0–2 min",
+"value": 6
+},
+{
+"name": "2–4 min",
+"value": 18
+},
+{
+"name": "4–6 min",
+"value": 36
+},
+{
+"name": "6–8 min",
+"value": 30
+},
+{
+"name": "8–10 min",
+"value": 20
+},
+{
+"name": "10–12 min",
+"value": 10
+}
+],
+"callout": "{count} runs finish in 4–8 min"
+},
+"racetrack": {
+"layout": "racetrack",
+"title": "Measure change on the same scale",
+"sub": "Task times: blocks are the last round, carts this round; farther left is faster",
+"unit": "min",
+"items": [
+{
+"name": "Find material",
+"before": 24,
+"after": 15
+},
+{
+"name": "Organize content",
+"before": 28,
+"after": 18
+},
+{
+"name": "Build structure",
+"before": 20,
+"after": 14
+},
+{
+"name": "Review feedback",
+"before": 16,
+"after": 10
+},
+{
+"name": "Final checks",
+"before": 12,
+"after": 9
+}
+],
+"callout": "Biggest saving: {name}"
+},
+"railway": {
+"layout": "railway",
+"title": "Every decision leads to action",
+"sub": "Add missing evidence, refine underperforming trials and act on feedback",
+"items": [
+{
+"name": "Gather clues",
+"text": "Name the issue"
+},
+{
+"ask": "Evidence\nready?",
+"fix": "Add evidence",
+"fix_text": "Keep observing"
+},
+{
+"name": "Prototype",
+"text": "Test the basics"
+},
+{
+"name": "Run a trial",
+"text": "Log feedback"
+},
+{
+"ask": "Target\nmet?",
+"fix": "Refine and retest",
+"back": "Prototype"
+},
+{
+"name": "Finalize",
+"text": "Save the steps"
+}
+]
+},
+"layers": {
+"layout": "layers",
+"title": "Shared contributions build results",
+"sub": "Cumulative outputs at the end of each week, grouped by type of work",
+"unit": "items",
+"periods": [
+"Week 1",
+"Week 2",
+"Week 3",
+"Week 4",
+"Week 5",
+"Week 6"
+],
+"items": [
+{
+"name": "Research",
+"values": [
+18,
+20,
+22,
+24,
+26,
+28
+]
+},
+{
+"name": "Production",
+"values": [
+8,
+16,
+27,
+40,
+50,
+62
+]
+},
+{
+"name": "Validation",
+"values": [
+4,
+8,
+15,
+22,
+32,
+40
+]
+}
+],
+"callout": "Total by week 6"
+},
+"bead-maze": {
+"layout": "bead-maze",
+"title": "Priorities keep evolving",
+"sub": "Four feedback themes across three reviews; higher rank means higher priority",
+"rounds": [
+"Round 1",
+"Round 2",
+"Round 3"
+],
+"items": [
+{
+"name": "Stability",
+"ranks": [
+1,
+1,
+2
+]
+},
+{
+"name": "Clarity",
+"ranks": [
+2,
+3,
+3
+]
+},
+{
+"name": "Usability",
+"ranks": [
+3,
+2,
+1
+]
+},
+{
+"name": "Coverage",
+"ranks": [
+4,
+4,
+4
+]
+}
+]
+},
+"score-slats": {
+"layout": "score-slats",
+"title": "Give every choice a common standard",
+"sub": "Scores out of 100; wider boards weigh more, discs mark the best",
+"options": [
+"Option A",
+"Option B",
+"Option C"
+],
+"items": [
+{
+"name": "Quality",
+"weight": 35,
+"scores": [
+92,
+86,
+78
+]
+},
+{
+"name": "Cost control",
+"weight": 25,
+"scores": [
+64,
+84,
+92
+]
+},
+{
+"name": "Speed",
+"weight": 25,
+"scores": [
+80,
+88,
+82
+]
+},
+{
+"name": "Maintenance",
+"weight": 15,
+"scores": [
+72,
+86,
+94
+]
+}
+]
+},
+"hangtags": {
+"layout": "hangtags",
+"title": "Break the goal into workable steps",
+"sub": "Move from the final outcome to modules and concrete deliverables",
+"root": "Full plan",
+"items": [
+{
+"name": "Content",
+"items": [
+{
+"name": "Core story",
+"text": "Make the idea clear"
+},
+{
+"name": "Archive",
+"text": "Keep evidence traceable"
+}
+]
+},
+{
+"name": "Experience",
+"items": [
+{
+"name": "User flow",
+"text": "Connect the steps"
+},
+{
+"name": "Prototype",
+"text": "Test the key actions"
+}
+]
+},
+{
+"name": "Delivery",
+"items": [
+{
+"name": "Checklist",
+"text": "Agree on acceptance"
+},
+{
+"name": "Reuse guide",
+"text": "Make the method last"
+}
+]
+}
+]
+},
+"fishbone": {
+"layout": "fishbone",
+"title": "Start with the outcome. Find the causes.",
+"sub": "Explore possible causes in goals, process, information and collaboration",
+"head": "Rework",
+"head_text": "The outcome to explain",
+"items": [
+{
+"name": "Goals",
+"causes": [
+"Vague criteria",
+"Scope changes"
+]
+},
+{
+"name": "Process",
+"causes": [
+"Late feedback",
+"Missed checks"
+]
+},
+{
+"name": "Information",
+"causes": [
+"Scattered files",
+"Mixed versions"
+]
+},
+{
+"name": "Teamwork",
+"causes": [
+"Role overlap",
+"Slow decisions"
+]
+}
+]
+},
+"statement": {
+"layout": "statement",
+"title": "Make one thing work.\nThen let the\nsystem grow.",
+"sub": "Start with a reliable part.\nBuild a whole that keeps working."
+},
+"workbench": {
+"layout": "workbench",
+"title": "Four moves turn ideas into action",
+"sub": "Make each step count, then connect the results",
+"items": [
+{
+"name": "Collect",
+"text": "Organize real records\nKeep a clear record"
+},
+{
+"name": "Combine",
+"text": "Find key relationships\nBuild a working structure"
+},
+{
+"name": "Validate",
+"text": "Run a focused trial\nTest the core assumptions"
+},
+{
+"name": "Deliver",
+"text": "Share results and method\nPrepare the next iteration"
+}
+]
+},
+"folding-ruler": {
+"layout": "folding-ruler",
+"title": "This chair,\nin five chapters",
+"sub": "It ships in parts, and anyone\ncan put it together at home",
+"items": [
+{
+"name": "Why change it",
+"text": "3 in 10 came broken"
+},
+{
+"name": "Seven parts",
+"text": "They all fit in one box"
+},
+{
+"name": "No screws",
+"text": "Joints hold it tight"
+},
+{
+"name": "Build it yourself",
+"text": "Takes 18 minutes"
+},
+{
+"name": "Next year",
+"text": "A table to match"
+}
+]
+},
+"chapter-number": {
+"layout": "chapter-number",
+"title": "One chair,\nseven parts",
+"sub": "Each part can be shipped,\nand replaced, on its own",
+"number": 2
+},
+"rowboat": {
+"layout": "rowboat",
+"title": "Five people,\none boat",
+"sub": "From the first sketch to the last box, someone looks after every step",
+"items": [
+{
+"name": "Leo",
+"text": "Draws the plans"
+},
+{
+"name": "Nina",
+"text": "Picks the wood"
+},
+{
+"name": "Owen",
+"text": "Cuts the joints"
+},
+{
+"name": "Mia",
+"text": "Tests the build"
+},
+{
+"name": "Evan",
+"text": "Packs and ships"
+}
+]
+},
+"quote-marks": {
+"layout": "quote-marks",
+"title": "I built the whole chair\nwithout a single screw",
+"by": "Mia, on her first test build. It took 18 minutes"
+},
+"counter": {
+"layout": "counter",
+"title": "Chairs we shipped\nin parts this year",
+"sub": "Only two were damaged on the way, and one new part fixed each of them",
+"value": 1284,
+"unit": "chairs"
+},
+"two-chairs": {
+"layout": "two-chairs",
+"title": "First-time buyers\nask the same two things",
+"sub": "They worry about building it wrong, and about not being able to undo it",
+"items": [
+"I have never built furniture. Can I do it?",
+"Yes. Line up seven parts and push. It takes about 18 minutes.",
+"If I get it wrong, can I undo it?",
+"Yes. Tap the joints loose, pull them out and start again."
+],
+"left": "The buyer",
+"right": "The maker"
+},
+"weights": {
+"layout": "weights",
+"title": "Four numbers\ntell you about this chair",
+"sub": "They are also what first-time buyers ask about most",
+"items": [
+{
+"value": "7",
+"unit": "parts",
+"text": "All packed in one box"
+},
+{
+"value": "18",
+"unit": "min",
+"text": "To build it the first time"
+},
+{
+"value": "6",
+"unit": "kg",
+"text": "One person can carry it"
+},
+{
+"value": "0",
+"unit": "screws",
+"text": "Joints hold it all"
+}
+]
+},
+"easel": {
+"layout": "easel",
+"title": "The manual is\none drawing",
+"sub": "There are seven parts.\nFollow the numbers and push",
+"photo": "media/chair-plan.webp",
+"alt": "Assembly drawing of the chair: seven wooden parts drawn apart, numbered 1 to 7"
+},
+"photo-shelf": {
+"layout": "photo-shelf",
+"title": "Six color pairings\nfor the seat and back",
+"sub": "Pick one when you order. To change it later, just buy a new panel",
+"items": [
+{
+"name": "Red back, blue seat",
+"photo": "media/chair-color-1.webp"
+},
+{
+"name": "All red",
+"photo": "media/chair-color-2.webp"
+},
+{
+"name": "All blue",
+"photo": "media/chair-color-3.webp"
+},
+{
+"name": "Ivory",
+"photo": "media/chair-color-4.webp"
+},
+{
+"name": "Black",
+"photo": "media/chair-color-5.webp"
+},
+{
+"name": "Natural",
+"photo": "media/chair-color-6.webp"
+}
+]
+},
+"sliding-door": {
+"layout": "sliding-door",
+"title": "The same space\nnow fits six chairs",
+"sub": "When we shipped chairs whole, most of each box was empty",
+"items": [
+{
+"name": "Before",
+"text": "Shipped whole, only one fits",
+"photo": "media/box-before.webp"
+},
+{
+"name": "Now",
+"text": "Shipped in parts, six fit",
+"photo": "media/box-after.webp"
+}
+]
+},
+"hooks": {
+"layout": "hooks",
+"title": "From first sketch\nto 1,284 chairs shipped",
+"sub": "It took one year and nine months",
+"items": [
+{
+"when": "Last year",
+"value": "Mar",
+"text": "First sketch, at dinner"
+},
+{
+"when": "Last year",
+"value": "Jun",
+"text": "Sent whole, 3 in 10 broke"
+},
+{
+"when": "Last year",
+"value": "Oct",
+"text": "Now sent in seven parts"
+},
+{
+"when": "This year",
+"value": "Feb",
+"text": "The last screw is gone"
+},
+{
+"when": "This year",
+"value": "May",
+"text": "First builds take 18 min"
+},
+{
+"when": "This year",
+"value": "Dec",
+"text": "1,284 shipped, two damaged"
+}
+]
+},
+"ring": {
+"layout": "ring",
+"title": "Replace one part,\nkeep the chair",
+"sub": "From photo to new part,\nfour days on average",
+"core": "No old wood\ngoes to waste",
+"items": [
+{
+"name": "Photo",
+"text": "Show both sides of the broken part"
+},
+{
+"name": "New part",
+"text": "Only the part that broke"
+},
+{
+"name": "Swap",
+"text": "Old part out, new part in"
+},
+{
+"name": "Return",
+"text": "Send the old part back in the same box"
+},
+{
+"name": "Repaint",
+"text": "We sand and paint it for the next person"
+}
+]
+},
+"gears": {
+"layout": "gears",
+"title": "We changed one thing\nand cut ¥60 off the price",
+"sub": "Once the chair came apart, the rest followed",
+"items": [
+{
+"name": "Comes apart",
+"text": "Seven parts"
+},
+{
+"name": "Smaller box",
+"text": "Six fit where one did"
+},
+{
+"name": "Cheaper to ship",
+"text": "¥42 less per chair"
+},
+{
+"name": "¥399",
+"text": "It used to be ¥459"
+}
+]
+},
+"bowls": {
+"layout": "bowls",
+"title": "Look after owners\nbefore anyone else",
+"sub": "One good word from them beats ten from us",
+"items": [
+{
+"name": "Owners",
+"text": "1,284 people; new parts arrive in four days"
+},
+{
+"name": "Their friends",
+"text": "They sit in it once, then ask where to buy it"
+},
+{
+"name": "People who move a lot",
+"text": "It comes apart and goes back in its box"
+},
+{
+"name": "People new to us",
+"text": "Invite them to the store to try it"
+}
+]
+},
+"overlap": {
+"layout": "overlap",
+"title": "Renters and owners\nboth want easy repairs",
+"sub": "We asked 126 customers what matters most when they buy a chair",
+"items": [
+{
+"name": "Renters",
+"texts": [
+"Light enough for one",
+"Comes apart to move",
+"Not too expensive"
+]
+},
+{
+"name": "Homeowners",
+"texts": [
+"Lasts over ten years",
+"Color suits the room",
+"Comfortable for hours"
+]
+}
+],
+"both": [
+{
+"name": "Both",
+"texts": [
+"Easy to fix",
+"Easy to build"
+]
+}
+]
+},
+"rainbow": {
+"layout": "rainbow",
+"title": "Make it strong first,\nthen good-looking",
+"sub": "Each layer starts only when the one inside it is right",
+"items": [
+{
+"name": "Wood",
+"text": "Ash, dried two years"
+},
+{
+"name": "Joints",
+"text": "No wobble, no screws"
+},
+{
+"name": "Comfort",
+"text": "36 people tried it, nine changes"
+},
+{
+"name": "Color",
+"text": "Six pairings, change any time"
+}
+]
+},
+"float": {
+"layout": "float",
+"title": "You see the price,\nnot the work",
+"sub": "Most of our effort goes where customers never look",
+"above": [
+{
+"name": "¥399",
+"text": "What customers see first"
+}
+],
+"items": [
+{
+"name": "214 drawings",
+"text": "We used just one"
+},
+{
+"name": "36 people tried it",
+"text": "Tall, short, light and heavy"
+},
+{
+"name": "Nine joint designs",
+"text": "Half a millimeter off and it wobbles"
+},
+{
+"name": "Two years of drying",
+"text": "Fully dry wood does not crack"
+}
+]
+},
+"sliders": {
+"layout": "sliders",
+"title": "We wanted both,\nbut had to pick a side",
+"sub": "Four choices we made while designing this chair",
+"items": [
+{
+"left": "Looks",
+"right": "Comfort",
+"value": 78,
+"text": "3 hours, no sore back"
+},
+{
+"left": "Low price",
+"right": "Long life",
+"value": 86,
+"text": "Lasts at least ten years"
+},
+{
+"left": "More styles",
+"right": "Easy repairs",
+"value": 66,
+"text": "Swap only what broke"
+},
+{
+"left": "Made well",
+"right": "Made fast",
+"value": 22,
+"text": "Just thirty chairs a week"
+}
+]
+},
+"two-crates": {
+"layout": "two-crates",
+"title": "Ship in parts, save money,\nspend 18 minutes",
+"left": "Shipped whole",
+"right": "Shipped in parts",
+"items": [
+{
+"name": "Same space",
+"left": "Fits one chair",
+"right": "Fits six chairs",
+"better": "right"
+},
+{
+"name": "Damaged",
+"left": "3 in 10 chairs",
+"right": "2 in 1,284 chairs",
+"better": "right"
+},
+{
+"name": "Shipping",
+"left": "¥78 per chair",
+"right": "¥36 per chair",
+"better": "right"
+},
+{
+"name": "On arrival",
+"left": "Ready to sit in",
+"right": "18 min to build",
+"better": "left"
+}
+]
+},
+"switches": {
+"layout": "switches",
+"title": "Before we seal the box,\ntwo things are missing",
+"sub": "For every chair we ship, the packer checks off all eight switches",
+"items": [
+{
+"name": "Parts",
+"done": "yes"
+},
+{
+"name": "Color",
+"done": "yes"
+},
+{
+"name": "Joints",
+"done": "yes"
+},
+{
+"name": "Manual",
+"done": "no"
+},
+{
+"name": "Dividers",
+"done": "yes"
+},
+{
+"name": "Corners",
+"done": "yes"
+},
+{
+"name": "Address",
+"done": "yes"
+},
+{
+"name": "Mallet",
+"done": "no"
+}
+]
+},
+"pencils": {
+"layout": "pencils",
+"title": "The closer to year-end,\nthe more chairs we ship",
+"sub": "Chairs shipped each month this year, 1,284 in all",
+"items": [
+{
+"name": "Jan",
+"value": 48
+},
+{
+"name": "Feb",
+"value": 62
+},
+{
+"name": "Mar",
+"value": 70
+},
+{
+"name": "Apr",
+"value": 74
+},
+{
+"name": "May",
+"value": 92
+},
+{
+"name": "Jun",
+"value": 110
+},
+{
+"name": "Jul",
+"value": 104
+},
+{
+"name": "Aug",
+"value": 118
+},
+{
+"name": "Sep",
+"value": 132
+},
+{
+"name": "Oct",
+"value": 146
+},
+{
+"name": "Nov",
+"value": 186
+},
+{
+"name": "Dec",
+"value": 142
+}
+]
+},
+"staircase": {
+"layout": "staircase",
+"title": "Who bought\nour 1,284 chairs",
+"sub": "Customers ordered 1,402\nand canceled 118",
+"items": [
+{
+"name": "Repeat buyers",
+"value": 236
+},
+{
+"name": "Word of mouth",
+"value": 438
+},
+{
+"name": "Tried in store",
+"value": 372
+},
+{
+"name": "Online orders",
+"value": 356
+},
+{
+"name": "Canceled",
+"value": -118
+}
+],
+"total": "Total shipped"
+},
+"xylophone": {
+"layout": "xylophone",
+"title": "The seat is the part\npeople replace most",
+"sub": "We sold 314 single parts this year, ranked here by type",
+"items": [
+{
+"name": "Seat",
+"value": 92
+},
+{
+"name": "Backrest",
+"value": 76
+},
+{
+"name": "Armrest",
+"value": 57
+},
+{
+"name": "Rear leg",
+"value": 41
+},
+{
+"name": "Front leg",
+"value": 30
+},
+{
+"name": "Crossbar",
+"value": 18
+}
+]
+},
+"yarn-board": {
+"layout": "yarn-board",
+"title": "Nine redesigns\nmade it easy to build",
+"sub": "After each one, 36 people tried the chair and scored it out of 10",
+"points": [
+"Round 1",
+"Round 2",
+"Round 3",
+"Round 4",
+"Round 5",
+"Round 6",
+"Round 7",
+"Round 8",
+"Round 9"
+],
+"items": [
+{
+"name": "Assembly",
+"values": [
+3.1,
+3.6,
+4.2,
+5.3,
+5.8,
+6.9,
+7.7,
+8.9,
+9.6
+]
+},
+{
+"name": "Comfort",
+"values": [
+5.6,
+5.9,
+5.7,
+6.4,
+6.8,
+7.4,
+7.9,
+8.2,
+8.6
+]
+},
+{
+"name": "Looks",
+"values": [
+7.1,
+6.9,
+7.2,
+7,
+7.3,
+7.2,
+7.5,
+7.4,
+7.6
+]
+}
+]
+},
+"hundred": {
+"layout": "hundred",
+"title": "71 out of 100 people\nbuilt it right first time",
+"sub": "We asked 100 first-time builders. Each figure is one person",
+"items": [
+{
+"name": "Right first time",
+"value": 71
+},
+{
+"name": "Redid one part",
+"value": 22
+},
+{
+"name": "Called us",
+"value": 7
+}
+]
+},
+"kitchen-scale": {
+"layout": "kitchen-scale",
+"title": "Old wood returned\nis still short of target",
+"sub": "Returned parts are sanded, repainted and used again",
+"value": 186,
+"goal": 240,
+"unit": "kg",
+"name": "kg collected so far",
+"goal_text": "Target this year"
+},
+"spools": {
+"layout": "spools",
+"title": "The matching table:\nits top is almost done",
+"sub": "It goes on sale next year. This is how far along each part is",
+"items": [
+{
+"name": "Tabletop",
+"value": 96
+},
+{
+"name": "Legs",
+"value": 82
+},
+{
+"name": "Joints",
+"value": 64
+},
+{
+"name": "Manual",
+"value": 35
+},
+{
+"name": "Box",
+"value": 18
+}
+]
+},
+"shuttles": {
+"layout": "shuttles",
+"title": "New buyers look at price,\nowners at repairs",
+"sub": "What matters most in a chair? We asked 100 people in each group",
+"left": "First-time buyers",
+"right": "Owners",
+"items": [
+{
+"name": "Price",
+"left": 38,
+"right": 12
+},
+{
+"name": "Looks",
+"left": 26,
+"right": 14
+},
+{
+"name": "Easy to build",
+"left": 18,
+"right": 10
+},
+{
+"name": "Comfort",
+"left": 12,
+"right": 28
+},
+{
+"name": "Easy to fix",
+"left": 6,
+"right": 36
+}
+]
+},
+"island": {
+"layout": "island",
+"title": "Try it before you buy,\nat five places",
+"sub": "Two chairs are waiting at each one, no booking needed",
+"items": [
+{
+"name": "Old Street Books",
+"text": "128 sat here",
+"x": 14,
+"y": 44
+},
+{
+"name": "Riverside Tea",
+"text": "96 sat here",
+"x": 41,
+"y": 91
+},
+{
+"name": "City Library",
+"text": "214 sat here",
+"x": 62,
+"y": 25
+},
+{
+"name": "Hillside Inn",
+"text": "57 sat here",
+"x": 43,
+"y": 30
+},
+{
+"name": "Park Mall",
+"text": "163 sat here",
+"x": 82,
+"y": 74
+}
+],
+"hot": "City Library"
+},
+"calendar": {
+"layout": "calendar",
+"title": "Mark four days\nin March",
+"year": 2027,
+"month": 3,
+"items": [
+{
+"day": 5,
+"text": "Wood arrives"
+},
+{
+"day": 12,
+"text": "First table built"
+},
+{
+"day": 20,
+"text": "Ten customers test it"
+},
+{
+"day": 31,
+"text": "We set the price"
+}
+],
+"hot": 20
+},
+"tree-rings": {
+"layout": "tree-rings",
+"title": "Next year",
+"sub": "A table to match the chair",
+"number": 5
+},
+"card-rack": {
+"layout": "card-rack",
+"title": "Thirty chairs a week,\none job a day",
+"sub": "Five people in the workshop, Monday to Friday",
+"items": [
+{
+"day": "Monday",
+"value": "210 boards",
+"name": "Pick wood",
+"text": "Boards with knots are set aside"
+},
+{
+"day": "Tuesday",
+"value": "7 shapes",
+"name": "Cut parts",
+"text": "There is one template for each part"
+},
+{
+"day": "Wednesday",
+"value": "0.5 mm",
+"name": "Cut joints",
+"text": "Any wider gap makes the chair wobble"
+},
+{
+"day": "Thursday",
+"value": "6 colors",
+"name": "Paint",
+"text": "Each color dries on its own rack"
+},
+{
+"day": "Friday",
+"value": "30 chairs",
+"name": "Ship",
+"text": "Every chair is test-built before packing"
+}
+],
+"hot": "Friday"
+},
+"sundial": {
+"layout": "sundial",
+"title": "Spend March 20\nat our workshop",
+"sub": "For ten customers only, from 10 in the morning to 5 in the afternoon",
+"items": [
+{
+"time": "10:00",
+"text": "Try the chair"
+},
+{
+"time": "11:30",
+"text": "Build your own"
+},
+{
+"time": "13:00",
+"text": "Lunch together"
+},
+{
+"time": "14:00",
+"text": "See the wood"
+},
+{
+"time": "15:30",
+"text": "Test the table"
+},
+{
+"time": "17:00",
+"text": "Take one home"
+}
+],
+"hot": "11:30"
+},
+"climbing-wall": {
+"layout": "climbing-wall",
+"title": "From ten tables\nto one thousand",
+"items": [
+{
+"name": "Make ten",
+"text": "For ourselves and friends"
+},
+{
+"name": "Ask for tests",
+"text": "See where people get stuck"
+},
+{
+"name": "Make it easy",
+"text": "Nine in ten build it right first time"
+},
+{
+"name": "Set the price",
+"text": "Slightly more than the chair"
+},
+{
+"name": "Take orders",
+"text": "One hundred in the first month"
+},
+{
+"name": "Ship 1,000",
+"text": "By the end of next year"
+}
+]
+},
+"marble-run": {
+"layout": "marble-run",
+"title": "Mid-build is when\ncustomers feel worst",
+"sub": "36 customers scored each step out of 10. These are the averages",
+"items": [
+{
+"name": "Order",
+"value": 7
+},
+{
+"name": "Delivery",
+"value": 5
+},
+{
+"name": "Unboxing",
+"value": 8
+},
+{
+"name": "Manual",
+"value": 6
+},
+{
+"name": "Mid-build",
+"value": 3
+},
+{
+"name": "Finished",
+"value": 9
+},
+{
+"name": "First sit",
+"value": 10
+}
+],
+"max": 10
+},
+"fork": {
+"layout": "fork",
+"title": "Four chair problems,\nfour simple fixes",
+"sub": "Find yours first. The red one is the most common",
+"items": [
+{
+"name": "It wobbles",
+"text": "Tap the joints tighter"
+},
+{
+"name": "A part broke",
+"text": "Buy just that part, it arrives in four days"
+},
+{
+"name": "Paint chipped",
+"text": "Send it back, we repaint it for free"
+},
+{
+"name": "Built wrong",
+"text": "Tap it loose and build it again"
+}
+],
+"hot": "A part broke"
+},
+"shelf-plan": {
+"layout": "shelf-plan",
+"title": "Four teams at once,\n100 tables by May",
+"sub": "The matching table, January to May next year",
+"periods": [
+"Jan",
+"Feb",
+"Mar",
+"Apr",
+"May"
+],
+"items": [
+{
+"name": "Design",
+"jobs": [
+{
+"name": "Draw the plans",
+"start": 0,
+"end": 1.5
+},
+{
+"name": "Fix what testers found",
+"start": 2.7,
+"end": 4
+}
+]
+},
+{
+"name": "Workshop",
+"jobs": [
+{
+"name": "Pick the wood",
+"start": 0.8,
+"end": 2.1
+},
+{
+"name": "Ten samples",
+"start": 2.1,
+"end": 3
+},
+{
+"name": "Build the first 100",
+"start": 3,
+"end": 5
+}
+]
+},
+{
+"name": "Packing",
+"jobs": [
+{
+"name": "Design the box",
+"start": 1,
+"end": 2.5
+},
+{
+"name": "Drop it from one meter",
+"start": 2.7,
+"end": 4.2
+}
+]
+},
+{
+"name": "Service",
+"jobs": [
+{
+"name": "Invite ten testers",
+"start": 1.5,
+"end": 2.64
+},
+{
+"name": "Set the price, take orders",
+"start": 3,
+"end": 5
+}
+]
+}
+],
+"hot": "Build the first 100"
+},
+"funnel": {
+"layout": "funnel",
+"title": "Once they sit down,\nover half buy",
+"sub": "Chairs stand in five places. This is how this year went, step by step",
+"items": [
+{
+"name": "Saw it",
+"value": 4600
+},
+{
+"name": "Stopped",
+"value": 1840
+},
+{
+"name": "Sat down",
+"value": 658
+},
+{
+"name": "Bought it",
+"value": 372
+}
+]
+},
+"swot": {
+"layout": "swot",
+"title": "Great craft,\ntoo few hands",
+"items": [
+{
+"name": "Strengths",
+"texts": [
+"No screws, built in 18 minutes",
+"If one part breaks, replace one part"
+]
+},
+{
+"name": "Weaknesses",
+"texts": [
+"Five people make only 30 chairs a week",
+"Wood must dry for two years first"
+]
+},
+{
+"name": "Opportunities",
+"texts": [
+"Renters want chairs that move with them",
+"Old boards can be taken back and reused"
+]
+},
+{
+"name": "Threats",
+"texts": [
+"Wood costs 12% more than last year",
+"Big brands now sell flat-pack chairs too"
+]
+}
+]
+},
+"pressure": {
+"layout": "pressure",
+"title": "Five forces push in,\nwood costs push hardest",
+"sub": "The thicker the timber, the harder the push",
+"items": [
+{
+"name": "Rivals",
+"text": "Six more this year",
+"value": 3
+},
+{
+"name": "Newcomers",
+"text": "A drawing is enough to start",
+"value": 2
+},
+{
+"name": "Customers",
+"text": "They compare three shops first",
+"value": 3
+},
+{
+"name": "Folding chairs",
+"text": "Only ¥99 each",
+"value": 4
+},
+{
+"name": "Wood suppliers",
+"text": "Wood costs 12% more than last year",
+"value": 5
+}
+]
+},
+"toy-house": {
+"layout": "toy-house",
+"title": "Sell one chair,\nfix it for life",
+"items": [
+{
+"at": "partners",
+"name": "Partners",
+"text": "Two sawmills, one shipper",
+"figures": [
+"wood",
+"dark"
+]
+},
+{
+"at": "work",
+"name": "Daily work",
+"text": "Pick wood, cut joints, pack"
+},
+{
+"at": "assets",
+"name": "What we have",
+"text": "Five makers, one workshop"
+},
+{
+"at": "value",
+"name": "Why buy",
+"text": "If one part breaks, swap one part",
+"figures": [
+"chair"
+]
+},
+{
+"at": "care",
+"name": "Aftercare",
+"text": "Spare parts in four days"
+},
+{
+"at": "shops",
+"name": "Where we sell",
+"text": "Online and in five places"
+},
+{
+"at": "buyers",
+"name": "Who buys",
+"text": "Renters who move often",
+"figures": [
+"blue",
+"ivory"
+]
+},
+{
+"at": "cost",
+"name": "Where money goes",
+"text": "Mostly wood, then wages and shipping"
+},
+{
+"at": "income",
+"name": "Where money comes from",
+"text": "Whole chairs at ¥399, and single parts"
+}
+]
+},
+"bridge": {
+"layout": "bridge",
+"title": "To reach sixty a week,\nwe need three planks",
+"start": [
+{
+"name": "Now",
+"value": "30",
+"text": "chairs a week"
+}
+],
+"goal": [
+{
+"name": "Next year",
+"value": "60",
+"text": "chairs a week"
+}
+],
+"items": [
+{
+"name": "People",
+"text": "Hire three more makers"
+},
+{
+"name": "Wood",
+"text": "Stock it two years early"
+},
+{
+"name": "Machines",
+"text": "Add one planer"
+}
+]
+},
+"pyramid": {
+"layout": "pyramid",
+"title": "Thirty-six people\nshaped this chair",
+"sub": "Going up, there are fewer people, and they know it better",
+"items": [
+{
+"name": "36",
+"text": "helped redesign"
+},
+{
+"name": "158",
+"text": "brought a friend"
+},
+{
+"name": "236",
+"text": "bought another one"
+},
+{
+"name": "1,284",
+"text": "bought one chair"
+}
+]
+},
+"expanding-rack": {
+"layout": "expanding-rack",
+"title": "We asked forty people\nto fix one thing",
+"sub": "Open up, then narrow down. Do it twice.",
+"items": [
+{
+"name": "Ask",
+"value": "40",
+"text": "people what hurts"
+},
+{
+"name": "Choose",
+"value": "1",
+"text": "sore spot: the arms"
+},
+{
+"name": "Draw",
+"value": "12",
+"text": "ways to bend them"
+},
+{
+"name": "Choose",
+"value": "1",
+"text": "that feels best"
+}
+]
+},
+"balance": {
+"layout": "balance",
+"title": "No second workshop\nnext year",
+"left": "Open now",
+"right": "Wait",
+"left_items": [
+{
+"name": "Faster delivery in the south",
+"weight": 2
+},
+{
+"name": "30% less shipping",
+"weight": 1
+},
+{
+"name": "Room to hire",
+"weight": 1
+}
+],
+"right_items": [
+{
+"name": "Rent is ¥300,000 a year",
+"weight": 3
+},
+{
+"name": "Good makers are rare",
+"weight": 2
+},
+{
+"name": "This shop still has room",
+"weight": 2
+}
+]
+},
+"mind-tree": {
+"layout": "mind-tree",
+"title": "What else can\na chair be?",
+"sub": "We asked 36 customers",
+"items": [
+{
+"name": "Step stool",
+"text": "for high shelves"
+},
+{
+"name": "Nightstand",
+"text": "lamp and book"
+},
+{
+"name": "Plant stand",
+"text": "by a sunny window"
+},
+{
+"name": "Shoe bench",
+"text": "most votes"
+},
+{
+"name": "Clothes rack",
+"text": "tomorrow's outfit"
+},
+{
+"name": "Cat bed",
+"text": "add a blanket"
+}
+],
+"hot": "Shoe bench"
+},
+"arrow": {
+"layout": "arrow",
+"title": "In one chair,\nthe joints earn most",
+"sub": "What each step earns when we sell one chair",
+"items": [
+{
+"name": "Timber",
+"value": "¥12",
+"text": "The price is fixed"
+},
+{
+"name": "Sawing",
+"value": "¥18",
+"text": "Ten chairs in one go"
+},
+{
+"name": "Joints",
+"value": "¥64",
+"text": "Others use screws"
+},
+{
+"name": "Paint",
+"value": "¥15",
+"text": "Six colors, one price"
+},
+{
+"name": "Shipping",
+"value": "¥6",
+"text": "Flat in a small box"
+}
+],
+"total": [
+{
+"name": "One chair",
+"value": "¥115"
+}
+]
+},
+"smile": {
+"layout": "smile",
+"title": "People remember\nthe start and the end",
+"sub": "A month later, how many still remember each step",
+"items": [
+{
+"name": "Opening the box",
+"value": "92%"
+},
+{
+"name": "Sorting parts",
+"value": "45%"
+},
+{
+"name": "Tapping joints",
+"value": "28%"
+},
+{
+"name": "Wiping dust",
+"value": "39%"
+},
+{
+"name": "Sitting down",
+"value": "97%"
+}
+],
+"hot": [
+"Opening the box",
+"Sitting down"
+]
+},
+"target": {
+"layout": "target",
+"title": "One goal: fix it\nwithin three days",
+"sub": "The closer to the red, the more is done",
+"items": [
+{
+"name": "Parts ship the same day",
+"value": 92
+},
+{
+"name": "240 kg of old wood back",
+"value": 77
+},
+{
+"name": "Owners can swap a part",
+"value": 61
+}
+]
+},
+"letter": {
+"layout": "letter",
+"title": "The one\nspare wedge",
+"paragraphs": [
+"The day our first chair shipped, none of us slept well. We feared it would break on the road, or that nobody could put it together.",
+"Then the phone did ring. An old customer named Zhou said the chair was up and steady, but what was the extra little wedge for?",
+"We had slipped it in, just in case the joints came loose. \"No need,\" Zhou said. \"They are tight.\"",
+"Since that day, we never pack a spare. But we tap every joint one more time."
+],
+"sign": "Leo, spring 2027"
+},
+"folding-screen": {
+"layout": "folding-screen",
+"title": "What owners\ntell us",
+"items": [
+{
+"text": "I moved three times this year. Each time, it went back together faster.",
+"name": "Qing Xu",
+"role": "Rents, bought it in January"
+},
+{
+"text": "My kid drew a cat on the seat. I could not bring myself to wipe it off.",
+"name": "Yuan Lu",
+"role": "Two kids at home"
+},
+{
+"text": "One leg broke. I made a call, and four days later it was fixed.",
+"name": "Ms. Fang",
+"role": "Retired, reads in it every day"
+}
+]
+},
+"circled": {
+"layout": "circled",
+"title": "Judge a chair\nnot when it is new,\nbut *ten years on*.",
+"by": "Owen, who cuts our joints"
+},
+"portrait": {
+"layout": "portrait",
+"title": "Leo draws\nthe chairs",
+"sub": "Every curve was drawn on paper dozens of times before we cut it",
+"items": [
+{
+"value": "214",
+"name": "drawings made, one of them used"
+},
+{
+"value": "9",
+"name": "joint redesigns to stop a wobble"
+},
+{
+"value": "21",
+"name": "months since the first sketch"
+}
+],
+"doll": 2
+},
+"windows": {
+"layout": "windows",
+"title": "Four things\npeople ask first",
+"items": [
+{
+"name": "What if I get stuck building it?",
+"text": "Call us. We will stay on the line until it stands."
+},
+{
+"name": "How long will it last?",
+"text": "Ten years at least. If a part breaks, swap that part."
+},
+{
+"name": "Can it take a heavy person?",
+"text": "Yes. Two adults can sit on it and it will not wobble."
+},
+{
+"name": "Can I send it back?",
+"text": "Any time in the first 30 days. Even if you built it, just take it apart and box it up."
+}
+]
+},
+"two-words": {
+"layout": "two-words",
+"title": "Two pieces hold each other,\nno nails and no glue",
+"sub": "The part that sticks out is the tenon. The slot it slides into is the mortise. Push them together and they lock. Tap the other way to swap a part.",
+"items": [
+{
+"name": "Tenon",
+"text": "the part that sticks out"
+},
+{
+"name": "Mortise",
+"text": "the slot it fits into"
+}
+]
+},
+"fence": {
+"layout": "fence",
+"title": "Five promises\nin our workshop",
+"items": [
+{
+"name": "Measure twice",
+"text": "A short board stays short."
+},
+{
+"name": "Ask if unsure",
+"text": "A question costs less than a board."
+},
+{
+"name": "Put tools back",
+"text": "Someone is waiting for them."
+},
+{
+"name": "Own it today",
+"text": "By morning it may be in a box."
+},
+{
+"name": "Stop when tired",
+"text": "The last chair can wait for tomorrow."
+}
+]
+},
+"stalls": {
+"layout": "stalls",
+"title": "Buy more,\npay less for each",
+"items": [
+{
+"name": "One chair",
+"price": "¥399",
+"texts": [
+"Build it in 18 minutes",
+"30 days to return it"
+]
+},
+{
+"name": "Four chairs",
+"price": "¥1,480",
+"texts": [
+"¥29 off each chair",
+"Mix up to four colors"
+]
+},
+{
+"name": "Ten chairs",
+"price": "¥3,600",
+"texts": [
+"¥39 off each chair",
+"We build them for you"
+]
+}
+],
+"hot": "Four chairs"
+},
+"lattice-table": {
+"layout": "lattice-table",
+"title": "Swap one part,\nkeep the chair",
+"sub": "The red row is swapped the most",
+"columns": [
+"Part",
+"Price",
+"Weight",
+"Time to swap",
+"Swapped this year"
+],
+"items": [
+{
+"cells": [
+"Seat",
+"¥88",
+"1.6 kg",
+"6 min",
+"92"
+]
+},
+{
+"cells": [
+"Back",
+"¥76",
+"1.1 kg",
+"5 min",
+"76"
+]
+},
+{
+"cells": [
+"Arm",
+"¥42",
+"0.4 kg",
+"8 min",
+"57"
+]
+},
+{
+"cells": [
+"Back leg",
+"¥36",
+"0.5 kg",
+"10 min",
+"41"
+]
+},
+{
+"cells": [
+"Front leg",
+"¥32",
+"0.4 kg",
+"9 min",
+"30"
+]
+},
+{
+"cells": [
+"Rail",
+"¥18",
+"0.2 kg",
+"12 min",
+"18"
+]
+}
+],
+"hot": "Seat"
+},
+"tool-wall": {
+"layout": "tool-wall",
+"title": "You can see\nwhat is missing",
+"sub": "Every tool has its own white outline",
+"items": [
+{
+"tool": "mallet",
+"name": "Mallet",
+"text": "taps joints"
+},
+{
+"tool": "saw",
+"name": "Saw",
+"text": "cuts parts"
+},
+{
+"tool": "square",
+"name": "Square",
+"text": "checks corners"
+},
+{
+"tool": "plane",
+"name": "Plane",
+"text": "Owen has it",
+"missing": "yes"
+},
+{
+"tool": "chisel",
+"name": "Chisel",
+"text": "trims joints"
+},
+{
+"tool": "brush",
+"name": "Brush",
+"text": "paints"
+},
+{
+"tool": "pencil",
+"name": "Pencil",
+"text": "marks lines"
+},
+{
+"tool": "clamp",
+"name": "Clamp",
+"text": "holds wood"
+},
+{
+"tool": "tape",
+"name": "Tape",
+"text": "measures"
+},
+{
+"tool": "drill",
+"name": "Drill",
+"text": "drills holes"
+}
+]
+},
+"lamp-parts": {
+"layout": "lamp-parts",
+"title": "A desk lamp\nin seven parts",
+"sub": "It comes after the table. We are still testing it",
+"items": [
+{
+"part": "base",
+"name": "Base",
+"text": "Heavy enough to stay put"
+},
+{
+"part": "stem",
+"name": "Stem",
+"text": "One piece of ash, 30 cm"
+},
+{
+"part": "ball",
+"name": "Ball",
+"text": "Turn it to point the light"
+},
+{
+"part": "ring",
+"name": "Ring",
+"text": "Tighten it to hold the head"
+},
+{
+"part": "cup",
+"name": "Cup",
+"text": "The bulb sits in here"
+},
+{
+"part": "bulb",
+"name": "Bulb",
+"text": "Easy to change yourself"
+},
+{
+"part": "shade",
+"name": "Shade",
+"text": "Keeps glare out of your eyes"
+}
+]
+},
+"blueprint": {
+"layout": "blueprint",
+"title": "Measure first,\nthen order",
+"sub": "Measured after assembly, all in centimeters",
+"items": [
+{
+"at": "h",
+"value": "80",
+"name": "height"
+},
+{
+"at": "w",
+"value": "77",
+"name": "width"
+},
+{
+"at": "sh",
+"value": "37",
+"name": "seat height"
+},
+{
+"at": "d",
+"value": "77",
+"name": "depth"
+},
+{
+"at": "ah",
+"value": "55",
+"name": "arm height"
+},
+{
+"at": "sw",
+"value": "59",
+"name": "seat width"
+},
+{
+"at": "sd",
+"value": "55",
+"name": "seat depth"
+}
+],
+"notes": [
+{
+"name": "Drawn by",
+"text": "Leo"
+},
+{
+"name": "Wood",
+"text": "Ash"
+},
+{
+"name": "Weight",
+"text": "6 kg"
+}
+]
+},
+"line-up": {
+"layout": "line-up",
+"title": "One chair,\nthree versions",
+"items": [
+{
+"name": "Last June",
+"texts": [
+"Shipped whole, 3 in 10 broke",
+"One crack, replace the chair"
+],
+"chair": "a"
+},
+{
+"name": "Last October",
+"texts": [
+"Shipped in seven parts",
+"Still needed four screws"
+],
+"chair": "b"
+},
+{
+"name": "The one we sell now",
+"texts": [
+"No screws at all",
+"Swap only the broken part"
+],
+"chair": "c"
+}
+],
+"hot": "The one we sell now"
+},
+"plinths": {
+"layout": "plinths",
+"title": "Six small things\nfrom leftover wood",
+"sub": "Not one piece went to waste",
+"items": [
+{
+"toy": "top",
+"name": "Top",
+"text": "¥9"
+},
+{
+"toy": "pot",
+"name": "Pencil cup",
+"text": "¥19"
+},
+{
+"toy": "whale",
+"name": "Whale",
+"text": "¥29"
+},
+{
+"toy": "bird",
+"name": "Round bird",
+"text": "¥59, our best seller"
+},
+{
+"toy": "mush",
+"name": "Mushroom",
+"text": "¥15"
+},
+{
+"toy": "duck",
+"name": "Duck",
+"text": "¥45"
+}
+],
+"hot": "Round bird"
+},
+"shavings": {
+"layout": "shavings",
+"title": "A good chair is made\none thin layer at a time",
+"sub": "We plane until it feels smooth, and only then paint"
+},
+"hourglass": {
+"layout": "hourglass",
+"title": "until ten guests\ntest our new table",
+"sub": "They come on March 20. The wood arrived three days ago, and we are building the samples now.",
+"value": 12,
+"unit": "days left",
+"all": 15
+},
+"block-tower": {
+"layout": "block-tower",
+"title": "Pull out these three\nand next year wobbles",
+"sub": "We already have a plan for each one",
+"items": [
+{
+"name": "Wood costs more again",
+"text": "Agree on a two-year price with both mills"
+},
+{
+"name": "We cannot find carpenters",
+"text": "Start with 50 a week, then add more"
+},
+{
+"name": "The table fails its test",
+"text": "Keep one week in April just for fixes"
+}
+]
+},
+"telescope": {
+"layout": "telescope",
+"title": "Looking further ahead,\nthree things in order",
+"sub": "The further out, the bigger it gets",
+"items": [
+{
+"name": "Next spring",
+"text": "The table goes on sale"
+},
+{
+"name": "Late next year",
+"text": "Sixty chairs a week"
+},
+{
+"name": "In three years",
+"text": "Open a second workshop"
+}
+]
+},
+"question-mark": {
+"layout": "question-mark",
+"title": "Over to you:\nthree questions",
+"items": [
+"Where did your favorite chair at home come from?",
+"Would you buy the table and chair together?",
+"Where should we put one for you to try?"
+]
+},
+"stamp": {
+"layout": "stamp",
+"title": "Scan this first,\nthen come and sit",
+"sub": "Tell us the day, and a clean chair will be waiting",
+"url": "https://example.com",
+"under": "Scan to pick a time",
+"items": [
+{
+"name": "Workshop",
+"text": "18 River Road, across from the mill"
+},
+{
+"name": "Open",
+"text": "Tuesday to Sunday, 10 to 6"
+}
+]
+},
+"packing-crate": {
+"layout": "packing-crate",
+"title": "No. 1,285 is for you",
+"sub": "Thank you for staying to the end",
+"label": [
+{
+"name": "To: you",
+"text": "Seven pieces, handle with care"
+}
+]
+},
+"closing": {
+"layout": "closing",
+"title": "Make the\nnext step\nhappen",
+"sub": "Bring what you have validated\ninto the next act of creation"
+}
+}
+}

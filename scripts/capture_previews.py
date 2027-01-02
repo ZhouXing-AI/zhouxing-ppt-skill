@@ -49,7 +49,7 @@ STATE = r"""
   const slides = [...document.querySelectorAll('section.slide')];
   return JSON.stringify({x: r.x, y: r.y, w: r.width, h: r.height, slides: slides.length,
     active: slides.findIndex(e => e.classList.contains('active')) + 1,
-    running: document.getAnimations().filter(a => a.playState === 'running').length,
+    running: document.getAnimations().filter(a => a.playState === 'running').length + (document.querySelector('.slide.active img[data-key=""]') ? 1 : 0),  // Joinery draws its pictures after opening
     ready: document.readyState});
 })()
 """
